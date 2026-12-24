@@ -5,13 +5,15 @@ const I18N={
   overview:"会社概要",financials:"業績・財務サマリ",hq:"本社",founded:"設立",employees:"従業員数",capital:"資本金",representative:"代表",listing:"上場区分",industry:"業界",
   business:"事業内容",press:"プレスリリース一覧",jobs:"求人一覧",hiring:"採用情報",workstyle:"働き方指標",avgSalary:"平均年収",overtime:"残業",paidLeave:"有給",
   tech:"技術スタック・開発環境",memo:"面接対策メモ",links:"公式リンク集",corporate:"コーポレート",recruit:"採用",ir:"IR",pressLink:"プレスリリース",
-  sortName:"名前順",sortIndustry:"業界順",sortEmployees:"従業員数順",noData:"データがありません",source:"出典"},
+  sortName:"名前順",sortIndustry:"業界順",sortEmployees:"従業員数順",noData:"データがありません",source:"出典",
+  psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る"},
  en:{sort:"Sort",addCompany:"Add company",edit:"Edit",search:"Search companies",notObtained:"Not obtained",
   tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",links:"Official links"},
   overview:"Company profile",financials:"Financial summary",hq:"Headquarters",founded:"Founded",employees:"Employees",capital:"Capital",representative:"Representative",listing:"Listing",industry:"Industry",
   business:"Business",press:"Press releases",jobs:"Job listings",hiring:"Hiring",workstyle:"Work-style indicators",avgSalary:"Average salary",overtime:"Overtime",paidLeave:"Paid leave",
   tech:"Tech stack / development environment",memo:"Interview preparation memo",links:"Official links",corporate:"Corporate",recruit:"Recruiting",ir:"IR",pressLink:"Press releases",
-  sortName:"By name",sortIndustry:"By industry",sortEmployees:"By employees",noData:"No data",source:"Source"}
+  sortName:"By name",sortIndustry:"By industry",sortEmployees:"By employees",noData:"No data",source:"Source",
+  psSummary:"Summary",psOutlook:"Outlook",psUnique:"Unique approach",psSource:"View official page"}
 };
 const t=()=>I18N[lang];
 const loc=(o,f)=>lang==="en"&&o[f+"_en"]?o[f+"_en"]:(o[f]||"");
@@ -50,6 +52,8 @@ function renderList(){
       <span class="company-rank">${String(i+1).padStart(2,"0")}</span>
       <span><strong>${esc(loc(c,"name"))}</strong><small>${esc(loc(c,"industry"))}</small></span></button>`).join("");
   document.querySelectorAll(".company-button").forEach(b=>b.onclick=()=>{currentSlug=b.dataset.slug;render();});
+  const act=document.querySelector(".company-button.active");
+  if(act&&window.innerWidth<=768)act.scrollIntoView({block:"nearest",inline:"center"});
 }
 function kv(label,value){return `<div class="kv"><small>${esc(label)}</small><strong>${esc(value||t().notObtained)}</strong></div>`;}
 function panel(title,body){return `<section class="panel"><h2>${esc(title)}</h2>${body}</section>`;}
@@ -69,8 +73,14 @@ function renderContent(){
     el.innerHTML=textPanel(t().business,loc(c,"business"));
   }else if(currentTab==="press"){
     const items=c.press_releases||[];
-    el.innerHTML=panel(t().press,items.length?`<div class="list">${items.map(p=>
-      `<div class="list-item"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(loc(p,"title"))}</a><div class="meta">${esc(p.date||"")}</div></div>`).join("")}</div>`
+    el.innerHTML=panel(t().press,items.length?`<div class="list">${items.map(p=>{
+      const sum=loc(p,"summary"),out=loc(p,"outlook"),uni=loc(p,"unique_approach");
+      const body=sum?`<div class="press-summary">
+        <p><span class="ps-label">${esc(t().psSummary)}</span>${esc(sum)}</p>
+        ${out?`<p><span class="ps-label ps-outlook">${esc(t().psOutlook)}</span>${esc(out)}</p>`:""}
+        ${uni?`<p><span class="ps-label ps-unique">${esc(t().psUnique)}</span>${esc(uni)}</p>`:""}
+        </div>`:`<div class="press-summary"><p class="empty">${esc(t().notObtained)}</p></div>`;
+      return `<div class="list-item"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(loc(p,"title"))}</a><div class="meta">${esc(p.date||"")}</div>${body}<a class="press-source" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t().psSource)} ↗</a></div>`;}).join("")}</div>`
       :`<p class="empty">${t().noData}</p>`);
   }else if(currentTab==="jobs"){
     const items=c.jobs||[];

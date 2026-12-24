@@ -38,3 +38,13 @@ create policy "public read" on public.company_research_press for select using (t
 create policy "public read" on public.company_research_jobs for select using (true);
 create policy "public write" on public.company_research_companies for insert with check (true);
 create policy "public update" on public.company_research_companies for update using (true) with check (true);
+
+-- 2026-12-25 プレスリリース要約カラム
+alter table public.company_research_press add column if not exists summary text;
+alter table public.company_research_press add column if not exists summary_en text;
+alter table public.company_research_press add column if not exists outlook text;
+alter table public.company_research_press add column if not exists outlook_en text;
+alter table public.company_research_press add column if not exists unique_approach text;
+alter table public.company_research_press add column if not exists unique_approach_en text;
+drop policy if exists "public update" on public.company_research_press;
+create policy "public update" on public.company_research_press for update using (true) with check (true);
