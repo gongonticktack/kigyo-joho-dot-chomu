@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="企業情報どっとちょむ — 転職活動のための企業研究ポータル">
+<title>企業情報どっとちょむ</title>
+<link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="palette-stripe" aria-hidden="true"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#">
+      <span class="brand-mark">企</span>
+      <span><strong id="brand-name">企業情報どっとちょむ</strong><small>KIGYO JOHO DOT CHOMU</small></span>
+    </a>
+    <label class="sort-label"><span data-i18n="sort">並び順</span>
+      <select id="sort-select">
+        <option value="name">名前順</option>
+        <option value="industry">業界順</option>
+        <option value="employees">従業員数順</option>
+      </select>
+    </label>
+    <input id="search-input" type="search" placeholder="企業を検索">
+    <nav class="company-switcher" id="company-list" aria-label="企業一覧"></nav>
+    <button class="add-button" id="add-company" type="button">＋ <span data-i18n="addCompany">企業を追加</span></button>
+    <div class="sidebar-bottom"><small id="data-source">DATA SOURCE</small><strong id="source-name">Supabase / 公式サイト</strong></div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">COMPANY RESEARCH PORTAL</p>
+        <h1 id="company-title">—</h1>
+        <p class="subtitle" id="company-subtitle"></p>
+      </div>
+      <div class="topbar-actions">
+        <button class="edit-button" id="edit-company" type="button" data-i18n="edit">編集</button>
+        <button class="lang-button" id="lang-button" type="button"><span aria-hidden="true">🌐</span><span id="lang-button-name">English</span></button>
+      </div>
+    </header>
+    <nav class="tabs" id="tabs" role="tablist"></nav>
+    <section id="content" class="content"></section>
+  </main>
+</div>
+
+<dialog id="company-dialog">
+  <form id="company-form" method="dialog">
+    <h2 id="dialog-title">企業を追加</h2>
+    <div class="form-grid">
+      <label>企業名<input name="name" required></label>
+      <label>企業名（英語）<input name="name_en"></label>
+      <label>業界<input name="industry"></label>
+      <label>業界（英語）<input name="industry_en"></label>
+      <label>本社<input name="hq"></label>
+      <label>設立<input name="founded"></label>
+      <label>従業員数<input name="employees"></label>
+      <label>資本金<input name="capital"></label>
+      <label>代表<input name="representative"></label>
+      <label>上場区分<input name="listing"></label>
+      <label class="wide">事業内容<textarea name="business" rows="4"></textarea></label>
+      <label class="wide">事業内容（英語）<textarea name="business_en" rows="4"></textarea></label>
+      <label class="wide">業績・財務サマリ<textarea name="financials" rows="3"></textarea></label>
+      <label class="wide">業績・財務サマリ（英語）<textarea name="financials_en" rows="3"></textarea></label>
+      <label>平均年収<input name="avg_salary"></label>
+      <label>残業<input name="overtime"></label>
+      <label>有給<input name="paid_leave"></label>
+      <label class="wide">採用情報<textarea name="hiring" rows="3"></textarea></label>
+      <label class="wide">採用情報（英語）<textarea name="hiring_en" rows="3"></textarea></label>
+      <label class="wide">技術スタック<textarea name="tech_stack" rows="3"></textarea></label>
+      <label class="wide">技術スタック（英語）<textarea name="tech_stack_en" rows="3"></textarea></label>
+      <label class="wide">面接対策メモ<textarea name="interview_memo" rows="3"></textarea></label>
+      <label class="wide">面接対策メモ（英語）<textarea name="interview_memo_en" rows="3"></textarea></label>
+      <label>公式サイトURL<input name="url_corporate" type="url"></label>
+      <label>採用URL<input name="url_recruit" type="url"></label>
+      <label>IR URL<input name="url_ir" type="url"></label>
+      <label>プレスリリースURL<input name="url_press" type="url"></label>
+    </div>
+    <p class="form-note" id="form-note"></p>
+    <div class="form-actions">
+      <button type="button" id="dialog-cancel">キャンセル</button>
+      <button type="submit" class="primary">保存</button>
+    </div>
+  </form>
+</dialog>
+<script src="./data.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
