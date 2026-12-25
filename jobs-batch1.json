@@ -1,0 +1,511 @@
+{
+  "jobs": [
+    {
+      "slug": "ctc",
+      "title": "ソリューション営業 事業グループ不問",
+      "title_en": "Solution Sales, any business group",
+      "location": "東京都ほか愛知・大阪・広島・福岡",
+      "salary": "未取得",
+      "requirements": "法人営業経験とIT業界での営業経験。SI営業経験があれば尚可。",
+      "requirements_en": "Corporate sales experience and IT-industry sales experience; SI sales preferred.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=2"
+    },
+    {
+      "slug": "ctc",
+      "title": "ソリューション営業 産業ソリューション事業",
+      "title_en": "Solution Sales, Industrial Solutions",
+      "location": "東京都・愛知県・大阪府",
+      "salary": "未取得",
+      "requirements": "法人営業経験とIT業界での営業経験。SI営業経験があれば尚可。",
+      "requirements_en": "Corporate sales experience and IT-industry sales experience; SI sales preferred.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=38"
+    },
+    {
+      "slug": "ctc",
+      "title": "ソリューション営業 情報通信事業",
+      "title_en": "Solution Sales, Telecommunications",
+      "location": "東京都・大阪府",
+      "salary": "未取得",
+      "requirements": "IT法人営業経験3年以上。",
+      "requirements_en": "3+ years of IT corporate sales experience.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=40"
+    },
+    {
+      "slug": "ctc",
+      "title": "ソリューション営業 広域・社会インフラ事業",
+      "title_en": "Solution Sales, Public and Social Infrastructure",
+      "location": "東京都ほか愛知・大阪・広島・福岡",
+      "salary": "未取得",
+      "requirements": "法人営業経験とIT業界での営業経験。SI営業経験があれば尚可。",
+      "requirements_en": "Corporate sales experience and IT-industry sales experience; SI sales preferred.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=41"
+    },
+    {
+      "slug": "ctc",
+      "title": "ソリューション営業 金融事業",
+      "title_en": "Solution Sales, Finance",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "IT業界でのSI営業経験。",
+      "requirements_en": "SI sales experience in the IT industry.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=42"
+    },
+    {
+      "slug": "ctc",
+      "title": "インフラ分野 システムエンジニア 事業グループ不問",
+      "title_en": "Infrastructure Systems Engineer, any business group",
+      "location": "東京都ほか愛知・大阪・広島・福岡",
+      "salary": "未取得",
+      "requirements": "サーバー・ストレージ・仮想化・ネットワーク等のシステムインフラ知識と提案・設計・構築経験。",
+      "requirements_en": "Systems infrastructure knowledge covering servers, storage, virtualization and networks, plus proposal, design and build experience.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=265"
+    },
+    {
+      "slug": "ctc",
+      "title": "開発分野 システムエンジニア 事業グループ不問",
+      "title_en": "Application Systems Engineer, any business group",
+      "location": "東京都ほか愛知・大阪・広島・福岡",
+      "salary": "未取得",
+      "requirements": "言語を問わずプログラミング経験5年以上、サブリーダーとして指示・設計指導・品質チェックができること。",
+      "requirements_en": "5+ years of programming experience in any language; able to guide programmers, review designs and check quality as sub-leader.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=266"
+    },
+    {
+      "slug": "ctc",
+      "title": "ネットワーク分野 システムエンジニア 事業グループ不問",
+      "title_en": "Network Systems Engineer, any business group",
+      "location": "東京都ほか愛知・大阪・広島・福岡",
+      "salary": "未取得",
+      "requirements": "ネットワークインフラの設計・構築経験。",
+      "requirements_en": "Network infrastructure design and build experience.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=47"
+    },
+    {
+      "slug": "ctc",
+      "title": "インフラ分野 システムエンジニア 金融事業",
+      "title_en": "Infrastructure Systems Engineer, Finance",
+      "location": "東京都・大阪府",
+      "salary": "未取得",
+      "requirements": "サーバー・ストレージ・仮想化・ネットワーク等のシステムインフラ知識と提案・設計・構築経験。",
+      "requirements_en": "Systems infrastructure knowledge covering servers, storage, virtualization and networks, plus proposal, design and build experience.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=276"
+    },
+    {
+      "slug": "ctc",
+      "title": "ITコンサルタント 広域・社会インフラ事業",
+      "title_en": "IT Consultant, Public and Social Infrastructure",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "業務システムのアプリケーション開発経験とプロジェクトリーダー以上の経験、論理的思考と文章作成力。",
+      "requirements_en": "Business application development experience, project-leader or higher experience, logical thinking and writing skills.",
+      "url": "https://ctc.jposting.net/u/job.phtml?job_code=832"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "公共 税分野の社会基盤システム開発",
+      "title_en": "Public Sector Tax System Development",
+      "location": "東京都中央区勝どき",
+      "salary": "550万〜1,400万円",
+      "requirements": "アプリケーション開発経験。分野は問わない。",
+      "requirements_en": "Application development experience in any field.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=692"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "公共 地方税クラウドサービス導入リーダー",
+      "title_en": "Local Tax Cloud Service Implementation Lead",
+      "location": "東京都中央区晴海",
+      "salary": "700万〜1,400万円",
+      "requirements": "コミュニケーション、チームワーク、リーダーシップ、問題解決能力。",
+      "requirements_en": "Communication, teamwork, leadership and problem-solving skills.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=696"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "公共 宇宙・衛星データとデジタルツインの新規サービス企画・実証・開発",
+      "title_en": "Space and Satellite Data Digital Twin Service Planning and Development",
+      "location": "東京都江東区豊洲または東京都新宿区市ヶ谷",
+      "salary": "700万〜1,100万円",
+      "requirements": "宇宙・衛星領域の実務経験、研究経験、または準ずる知識。",
+      "requirements_en": "Practical or research experience, or equivalent knowledge, in space and satellites.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=1366"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "金融 メガバンクグループ向けシステムエンジニア 上流・開発リーダー",
+      "title_en": "Megabank Group Systems Engineer, Upstream and Development Lead",
+      "location": "東京都23区内 大崎・豊洲周辺中心",
+      "salary": "700万〜1,100万円",
+      "requirements": "社会人経験3年以上、システム部門での業務経験2年以上。",
+      "requirements_en": "3+ years of work experience and 2+ years in a systems department.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=104"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "金融 デジタルサービス開発プロダクトマネージャ",
+      "title_en": "Financial Digital Service Product Manager",
+      "location": "東京都港区田町周辺",
+      "salary": "550万〜1,400万円",
+      "requirements": "Web系またはスマホアプリのプロダクトマネージャ、プロジェクトマネージャ、ITアーキテクト経験3年以上、または金融機関向けサービス開発経験3年以上。",
+      "requirements_en": "3+ years as a web or mobile product manager, project manager or IT architect, or 3+ years developing services for financial institutions.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=642"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "金融 新規デジタルアセットプロジェクト推進",
+      "title_en": "New Digital Asset Project Delivery",
+      "location": "神奈川県横浜市 新横浜",
+      "salary": "700万〜1,400万円",
+      "requirements": "プロジェクトマネジメントスキルとオープン系基盤構築経験。",
+      "requirements_en": "Project management skills and open-systems infrastructure build experience.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=1406"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "法人 キャッシュレス決済PM・エンジニア",
+      "title_en": "Cashless Payment PM and Engineer",
+      "location": "東京都渋谷区",
+      "salary": "700万〜1,100万円",
+      "requirements": "キャッシュレス業界での開発経験、ITシステム開発経験、プロジェクトマネジメント経験、クラウド開発経験、アジャイル開発経験のいずれか。",
+      "requirements_en": "Experience in cashless payments development, IT systems development, project management, cloud development, or agile development.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=1577"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "法人 大手自動車向けプロジェクトマネージャ・リーダー",
+      "title_en": "Automotive Project Manager and Leader",
+      "location": "首都圏",
+      "salary": "700万〜1,400万円",
+      "requirements": "約1億円規模の開発プロジェクトのチームリーダー経験など、要件定義からリリースまでのマネジメント経験。",
+      "requirements_en": "Team-lead experience on development projects of around 100 million yen, or management experience from requirements definition to release.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=660"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "テクノロジー データドリブンDXデータサイエンティスト",
+      "title_en": "Data-Driven DX Data Scientist",
+      "location": "首都圏",
+      "salary": "700万〜1,400万円",
+      "requirements": "データ分析プロジェクトやデータ・BI・AI活用案件の経験3年以上、リーダーは5年以上。",
+      "requirements_en": "3+ years on data analysis or data, BI and AI projects; 5+ years for leader level.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=898"
+    },
+    {
+      "slug": "ntt-data",
+      "title": "テクノロジー AIエージェント社会実装プラットフォーム技術者",
+      "title_en": "AI Agent Platform Engineer",
+      "location": "東京都江東区豊洲",
+      "salary": "700万〜1,100万円",
+      "requirements": "クラウドプラットフォームの設計・構築経験とAI技術の専門知識・実務経験。",
+      "requirements_en": "Cloud platform design and build experience plus specialist AI knowledge and practical experience.",
+      "url": "https://nttdata-career.jposting.net/u/job.phtml?job_code=1553"
+    },
+    {
+      "slug": "softbank",
+      "title": "AI×セキュリティ診断サービス プリセールス SB OAI Japan出向",
+      "title_en": "AI Security Assessment Presales, SB OAI Japan",
+      "location": "東京都港区海岸 竹芝本社または都内事業所",
+      "salary": "未取得",
+      "requirements": "セキュリティまたはAIの社外向け提案経験2年以上。",
+      "requirements_en": "2+ years of external proposal experience in security or AI.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/005155/"
+    },
+    {
+      "slug": "softbank",
+      "title": "AI・クラウドプロダクト企画 法人事業",
+      "title_en": "AI and Cloud Product Planning, Enterprise",
+      "location": "東京都港区芝浦 芝浦事業所",
+      "salary": "未取得",
+      "requirements": "SIer営業、クラウドサービス企画、情報システム部門の企画・提案、PMOのいずれかの経験。",
+      "requirements_en": "Experience in SIer sales, cloud service planning, IT department planning and proposals, or PMO.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/005023/"
+    },
+    {
+      "slug": "softbank",
+      "title": "データサイエンティスト コンシューマー事業",
+      "title_en": "Data Scientist, Consumer Business",
+      "location": "東京都港区海岸 東京ポートシティ竹芝",
+      "salary": "未取得",
+      "requirements": "Pythonを用いたデータ分析経験3年以上とコンシューマー領域のデータ分析経験。",
+      "requirements_en": "3+ years of data analysis with Python and consumer-domain analytics experience.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/004915/"
+    },
+    {
+      "slug": "softbank",
+      "title": "OT・産業制御システム研究開発エンジニア",
+      "title_en": "OT and Industrial Control Systems R&D Engineer",
+      "location": "東京都港区海岸 竹芝本社",
+      "salary": "未取得",
+      "requirements": "OT・FA領域の知識と設備・機器選定などの導入実績、技術プロジェクトのマネジメント経験。",
+      "requirements_en": "OT/FA knowledge, equipment selection and deployment experience, and technical project management experience.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/005162/"
+    },
+    {
+      "slug": "softbank",
+      "title": "AI・MLソリューション開発エンジニア 次世代クラウド基盤",
+      "title_en": "AI/ML Solution Development Engineer, Next-Generation Cloud",
+      "location": "東京都港区海岸 竹芝本社",
+      "salary": "未取得",
+      "requirements": "Pythonによるチームソフトウェア開発経験2〜3年以上とOSS・クラウド・API活用の検証・実装経験。",
+      "requirements_en": "2-3+ years of team software development in Python and experience validating and implementing OSS, cloud services and APIs.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/004960/"
+    },
+    {
+      "slug": "softbank",
+      "title": "モバイルネットワーク安定運用Webアプリケーションエンジニア",
+      "title_en": "Web Application Engineer for Mobile Network Operations",
+      "location": "東京都品川区東品川 天王洲第二事業所",
+      "salary": "未取得",
+      "requirements": "Webアプリケーションの開発経験。フロントエンドまたはバックエンド。",
+      "requirements_en": "Web application development experience, frontend or backend.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/005163/"
+    },
+    {
+      "slug": "softbank",
+      "title": "AIプラットフォーム開発エンジニア 次世代分散AI基盤・Kubernetes",
+      "title_en": "AI Platform Engineer, Distributed AI and Kubernetes",
+      "location": "東京都港区海岸 竹芝本社",
+      "salary": "未取得",
+      "requirements": "Kubernetesを用いたシステム・基盤の設計、構築、開発、運用のいずれかの実務経験とGoまたはPythonの開発経験。",
+      "requirements_en": "Practical Kubernetes system or platform design, build, development or operations experience, plus Go or Python development.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/005148/"
+    },
+    {
+      "slug": "softbank",
+      "title": "放送向け映像伝送・産業向け5Gソリューションエンジニア",
+      "title_en": "Broadcast Video Transmission and Industrial 5G Solution Engineer",
+      "location": "東京都港区海岸 竹芝本社",
+      "salary": "未取得",
+      "requirements": "放送・中継向け映像伝送システムの設計、構築、運用、技術検証のいずれかの実務経験。",
+      "requirements_en": "Practical experience designing, building, operating or validating broadcast video transmission systems.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/005161/"
+    },
+    {
+      "slug": "softbank",
+      "title": "コアネットワークエンジニア C/U-Plane",
+      "title_en": "Core Network Engineer, C/U-Plane",
+      "location": "東京都港区海岸 竹芝本社",
+      "salary": "未取得",
+      "requirements": "モバイルネットワークの設計、構築、運用のいずれかの実務経験。",
+      "requirements_en": "Practical mobile network design, build or operations experience.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/005014/"
+    },
+    {
+      "slug": "softbank",
+      "title": "セールスエンジニア 法人事業",
+      "title_en": "Sales Engineer, Enterprise",
+      "location": "東京都港区芝浦 芝浦事業所",
+      "salary": "未取得",
+      "requirements": "ネットワーク・サーバインフラとクラウドサービスの顧客折衝、構築または運用経験。",
+      "requirements_en": "Customer-facing, build or operations experience with network and server infrastructure and cloud services.",
+      "url": "https://www.softbank.jp/recruit/career/positions/detail/005035/"
+    },
+    {
+      "slug": "furukawa",
+      "title": "横浜 サーマル製品 生産管理",
+      "title_en": "Thermal Products Production Management, Yokohama",
+      "location": "神奈川県横浜事業所、平塚事業所の可能性あり",
+      "salary": "未取得",
+      "requirements": "購買・調達業務5年以上または生産管理経験5年以上、TOEIC600点以上目安の英語力。",
+      "requirements_en": "5+ years in purchasing/procurement or production management; English around TOEIC 600+.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=437"
+    },
+    {
+      "slug": "furukawa",
+      "title": "本社 サーマル製品 調達",
+      "title_en": "Thermal Products Procurement, Head Office",
+      "location": "東京都千代田区 本社",
+      "salary": "未取得",
+      "requirements": "調達業務経験2年以上。",
+      "requirements_en": "2+ years of procurement experience.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=458"
+    },
+    {
+      "slug": "furukawa",
+      "title": "千葉 生産管理 古河電工メタルケーブル出向",
+      "title_en": "Production Management, Chiba",
+      "location": "千葉県 千葉事業所",
+      "salary": "未取得",
+      "requirements": "生産管理、工程管理、受注・出荷管理、在庫管理のいずれかの業務経験とExcelでの集計・資料作成。",
+      "requirements_en": "Experience in production, process, order/shipment or inventory management, plus Excel aggregation and document creation.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=670"
+    },
+    {
+      "slug": "furukawa",
+      "title": "本社 データセンタ対応サーマル製品PM業務",
+      "title_en": "Data Center Thermal Products PM, Head Office",
+      "location": "東京都千代田区 本社",
+      "salary": "未取得",
+      "requirements": "TOEIC800点以上と営業、PM、調達、生産管理、技術営業、設計、生産技術、品質保証、海外駐在のいずれかの経験。",
+      "requirements_en": "TOEIC 800+ and experience in sales, PM, procurement, production management, sales engineering, design, production engineering, quality assurance, or overseas assignment.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=300"
+    },
+    {
+      "slug": "furukawa",
+      "title": "千葉 量産設備開発・立ち上げ",
+      "title_en": "Mass-Production Equipment Development and Launch, Chiba",
+      "location": "千葉県 千葉事業所",
+      "salary": "未取得",
+      "requirements": "新規量産設備の開発または立ち上げ経験と機械・電気・制御ソフトのいずれかの専門知識・実務経験。",
+      "requirements_en": "Experience developing or launching new mass-production equipment, with specialist knowledge in machinery, electrical or control software.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=493"
+    },
+    {
+      "slug": "furukawa",
+      "title": "千葉 設備開発 新プロセス開発",
+      "title_en": "Equipment Development, New Process Development, Chiba",
+      "location": "千葉県 千葉事業所",
+      "salary": "未取得",
+      "requirements": "開発・設計業務経験、特に機械設計・電気設計の経験と大学理工学部レベルの知識。",
+      "requirements_en": "Development and design experience, especially mechanical or electrical design, with university science/engineering-level knowledge.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=495"
+    },
+    {
+      "slug": "furukawa",
+      "title": "平塚 次世代冷却技術の先行開発 AIデータセンター向け水冷",
+      "title_en": "Next-Generation Cooling Technology Development, Hiratsuka",
+      "location": "神奈川県 平塚事業所",
+      "salary": "未取得",
+      "requirements": "機械設計、製品開発または熱設計の実務経験、3D CAD・2D CAD設計経験、試作評価または開発テーマ推進経験。",
+      "requirements_en": "Practical mechanical design, product development or thermal design experience; 3D/2D CAD design; prototype evaluation or development-theme delivery.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=510"
+    },
+    {
+      "slug": "furukawa",
+      "title": "横浜 AIを活用した次世代ロボティクス技術の研究開発",
+      "title_en": "AI Robotics R&D, Yokohama",
+      "location": "神奈川県 横浜事業所",
+      "salary": "未取得",
+      "requirements": "プログラミングと3Dモデリングの技術スキル、機械・装置・設備・ソフトウェアの研究開発または製品開発経験、TOEIC600点以上相当。",
+      "requirements_en": "Programming and 3D modeling skills; R&D or product development experience with machinery, devices, equipment or software; English around TOEIC 600+.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=578"
+    },
+    {
+      "slug": "furukawa",
+      "title": "平塚 ネットワーク機器開発及びクラウドアプリ開発",
+      "title_en": "Network Equipment and Cloud App Development, Hiratsuka",
+      "location": "神奈川県 平塚事業所",
+      "salary": "未取得",
+      "requirements": "C言語経験とTOEIC600点以上。",
+      "requirements_en": "C language experience and TOEIC 600+.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=374"
+    },
+    {
+      "slug": "furukawa",
+      "title": "千葉 光半導体製品データ解析エンジニア・AI活用推進",
+      "title_en": "Optical Semiconductor Data Analysis and AI Engineer, Chiba",
+      "location": "千葉県 FFOD千葉事業所",
+      "salary": "未取得",
+      "requirements": "プログラミングを用いたデータ加工・分析および統計解析の実務経験。",
+      "requirements_en": "Practical data processing, analysis and statistical analysis experience using programming.",
+      "url": "https://js03.jposting.net/furukawa/u/job.phtml?job_code=672"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "国家安全保障向けインフラサービス企画・設計・構築導入・保守",
+      "title_en": "National Security Infrastructure Service Planning, Design, Build and Maintenance",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "必須スキルは特になしと公式記載。",
+      "requirements_en": "No mandatory skills stated officially.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5259/"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "防衛省・自衛隊向けデジタルサービス企画提案・設計・開発・運用支援",
+      "title_en": "Digital Services for the Ministry of Defense and Self-Defense Forces",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "必須スキルは特になしと公式記載。",
+      "requirements_en": "No mandatory skills stated officially.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5260/"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "外部パートナーからの製品・サービス調達",
+      "title_en": "Procurement of Products and Services from External Partners",
+      "location": "神奈川県",
+      "salary": "未取得",
+      "requirements": "TOEIC730点相当。",
+      "requirements_en": "English equivalent to TOEIC 730.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5328/"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "サポート業務特化型生成AIソリューション開発",
+      "title_en": "Generative AI Solution Development for Support Operations",
+      "location": "神奈川県",
+      "salary": "未取得",
+      "requirements": "プログラミング経験、AIとクラウドの基礎知識、生成AI活用経験、日常会話レベルの英語力。",
+      "requirements_en": "Programming experience, basic AI and cloud knowledge, generative AI use experience, conversational English.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5465/"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "Linux・OSS開発・サポート",
+      "title_en": "Linux and OSS Development and Support",
+      "location": "神奈川県",
+      "salary": "未取得",
+      "requirements": "Linux基礎知識、C言語、Python、TOEIC600点以上。",
+      "requirements_en": "Linux fundamentals, C, Python, TOEIC 600+.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5467/"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "サイバーセキュリティ グローバルな脅威への対応",
+      "title_en": "Cybersecurity Against Global Threats",
+      "location": "神奈川県",
+      "salary": "未取得",
+      "requirements": "必須ではないが包括的なIT知識とデータ分析技術が望ましいと公式記載。",
+      "requirements_en": "Comprehensive IT knowledge and data analysis skills are desirable but not mandatory, per the official listing.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5331/"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "AIソフトウェア基盤研究開発 自社プロセッサ・富岳Next",
+      "title_en": "AI Software Platform R&D for In-House Processors and Fugaku Next",
+      "location": "神奈川県",
+      "salary": "未取得",
+      "requirements": "C・C++・Pythonプログラミング、AI・HPC・データ分析に関する研究、TOEIC600点以上。",
+      "requirements_en": "C, C++ and Python programming; research in AI, HPC or data analysis; TOEIC 600+.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5250/"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "ミッションクリティカルプラットフォーム向けOSS開発",
+      "title_en": "OSS Development for Mission-Critical Platforms",
+      "location": "神奈川県",
+      "salary": "未取得",
+      "requirements": "プログラミング経験、Linux・OSS関連製品知識、リテラシーとしての英語レベル。",
+      "requirements_en": "Programming experience, Linux/OSS product knowledge, and English literacy.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5468/"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "次世代CPU対応システムソフトウェア開発",
+      "title_en": "System Software Development for Next-Generation CPUs",
+      "location": "神奈川県",
+      "salary": "未取得",
+      "requirements": "HPC技術の基礎知識、TOEIC600点以上、C・C++等のプログラミング言語。",
+      "requirements_en": "HPC fundamentals, TOEIC 600+, and programming languages such as C/C++.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5251/"
+    },
+    {
+      "slug": "fujitsu",
+      "title": "生成AI・HPC向けソフトウェア研究開発",
+      "title_en": "Software R&D for Generative AI and HPC",
+      "location": "神奈川県",
+      "salary": "未取得",
+      "requirements": "コンピューターアーキテクチャの基礎知識、HPCまたはAIソフトウェアの基礎知識、TOEIC600点以上。",
+      "requirements_en": "Computer architecture fundamentals, HPC or AI software fundamentals, TOEIC 600+.",
+      "url": "https://fujitsu.recruiting.jp.fujitsu.com/job-theme/theme-fjj5252/"
+    }
+  ],
+  "notes": {
+    "ctc": "公式個別求人に年収レンジ記載がないためsalaryは未取得。勤務地は東京を含む拠点併記が多い。",
+    "ntt-data": "公式待遇欄の年収レンジを記載。全件関東または首都圏。",
+    "softbank": "公式個別求人は月給レンジのみで年収レンジ記載がないためsalaryは未取得。",
+    "furukawa": "公式個別求人に年収レンジ記載がないためsalaryは未取得。本社は東京都千代田区。",
+    "fujitsu": "公式求人一覧・個別ページに年収レンジ記載がないためsalaryは未取得。新卒と明記された求人は除外。"
+  }
+}

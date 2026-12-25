@@ -218,6 +218,7 @@ dialog{border-radius:34px;background:#f4fafd;box-shadow:var(--clay)}
 /* --- clay shiba walker --- */
 .shiba-walker{position:fixed;left:0;bottom:6px;z-index:30;pointer-events:none;animation:shiba-roam 46s ease-in-out infinite;will-change:transform}
 .shiba{filter:drop-shadow(4px 6px 8px rgba(15,76,117,.28));animation:shiba-bob .55s ease-in-out infinite alternate}
+.shiba img{width:96px;height:auto;display:block}
 .shiba .leg{transform-origin:center top;animation:shiba-step .55s ease-in-out infinite alternate}
 .shiba .leg-b{animation-delay:-.275s}
 @keyframes shiba-bob{from{transform:translateY(0) rotate(-1deg)}to{transform:translateY(-3px) rotate(1deg)}}
@@ -234,7 +235,16 @@ dialog{border-radius:34px;background:#f4fafd;box-shadow:var(--clay)}
  78%{transform:translateX(calc(100vw - 100px)) scaleX(1)}
  81%{transform:translateX(calc(100vw - 100px)) scaleX(-1)}
  100%{transform:translateX(-110px) scaleX(-1)}}
-@media(max-width:768px){.shiba svg{width:62px;height:44px}}
+@media(max-width:768px){.shiba img{width:70px}}
 @media(prefers-reduced-motion:reduce){.shiba-walker,.shiba,.shiba .leg{animation:none}}
 
 .sidebar .brand-mark,.sidebar .add-button{box-shadow:5px 6px 12px rgba(0,0,0,.35),inset 2px 2px 5px rgba(255,255,255,.18),inset -4px -4px 8px rgba(0,0,0,.25)}
+.bullets{margin:8px 0;padding-left:1.2em;line-height:1.65}
+.bullets li{margin:4px 0}
+.fold{margin-top:12px}
+.fold summary{cursor:pointer;padding:8px 0;font-weight:700}
+.fold .bullets{margin-top:10px}
+.bullets{line-height:1.8}
+.bullets li{margin:10px 0;padding:10px 12px;background:rgba(187,225,250,.35);border-radius:16px;list-style:none}
+.bullets{padding-left:0}
+.icon-card .bullets li,.press-summary .bullets li{margin:8px 0}

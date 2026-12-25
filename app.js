@@ -5,19 +5,35 @@ const I18N={
   overview:"会社概要",financials:"業績・財務サマリ",hq:"本社",founded:"設立",employees:"従業員数",capital:"資本金",representative:"代表",listing:"上場区分",industry:"業界",
   business:"事業内容",press:"プレスリリース一覧",jobs:"求人一覧",hiring:"採用情報",workstyle:"働き方指標",avgSalary:"平均年収",overtime:"残業",paidLeave:"有給",
   tech:"技術スタック・開発環境",memo:"面接対策メモ",links:"公式リンク集",corporate:"コーポレート",recruit:"採用",ir:"IR",pressLink:"プレスリリース",
-  sortName:"名前順",sortIndustry:"業界順",sortEmployees:"従業員数順",noData:"データがありません",source:"出典",
-  psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る",revenue:"売上推移",profit:"営業利益推移",segments:"事業構成",highlights:"ポイント",nagoyaYes:"名古屋拠点あり",nagoyaNo:"名古屋拠点なし",detail:"詳しく読む",compareSalary:"平均年収（万円）",compareOvertime:"月平均残業（時間）",compareEmployees:"従業員数（人）",compareNote:"年収・残業は公式値と二次集計が混在。詳細は各社ページ参照。",manYen:"万円",hours:"時間",jobSalary:"年収",jobReq:"必要条件",careerOnly:"キャリア採用（中途）のみ"},
+  sortSales:"売上順",sortName:"名前順",sortIndustry:"業界順",sortEmployees:"従業員数順",noData:"データがありません",source:"出典",
+  psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る",revenue:"売上推移",profit:"営業利益推移",segments:"事業構成",highlights:"ポイント",kantoYes:"関東拠点あり",kantoNo:"関東拠点なし",detail:"詳しく読む",compareSalary:"平均年収 万円",compareOvertime:"月平均残業 時間",compareEmployees:"従業員数 人",compareNote:"年収・残業は公式値と二次集計が混在。詳細は各社ページ参照。",manYen:"万円",hours:"時間",jobSalary:"年収",jobReq:"必要条件"},
  en:{sort:"Sort",addCompany:"Add company",edit:"Edit",search:"Search companies",notObtained:"Not obtained",
   tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",compare:"Compare 30",links:"Official links"},
   overview:"Company profile",financials:"Financial summary",hq:"Headquarters",founded:"Founded",employees:"Employees",capital:"Capital",representative:"Representative",listing:"Listing",industry:"Industry",
   business:"Business",press:"Press releases",jobs:"Job listings",hiring:"Hiring",workstyle:"Work-style indicators",avgSalary:"Average salary",overtime:"Overtime",paidLeave:"Paid leave",
   tech:"Tech stack / development environment",memo:"Interview preparation memo",links:"Official links",corporate:"Corporate",recruit:"Recruiting",ir:"IR",pressLink:"Press releases",
-  sortName:"By name",sortIndustry:"By industry",sortEmployees:"By employees",noData:"No data",source:"Source",
-  psSummary:"Summary",psOutlook:"Outlook",psUnique:"Unique approach",psSource:"View official page",revenue:"Revenue trend",profit:"Operating profit trend",segments:"Business mix",highlights:"Key points",nagoyaYes:"Nagoya office",nagoyaNo:"No Nagoya office",detail:"Read details",compareSalary:"Avg salary (¥10k)",compareOvertime:"Overtime (h/month)",compareEmployees:"Employees",compareNote:"Salary/overtime mix official and secondary data. See each company page.",manYen:"×¥10k",hours:"h",jobSalary:"Salary",jobReq:"Requirements",careerOnly:"Mid-career roles only"}
+  sortSales:"By revenue",sortName:"By name",sortIndustry:"By industry",sortEmployees:"By employees",noData:"No data",source:"Source",
+  psSummary:"Summary",psOutlook:"Outlook",psUnique:"Unique approach",psSource:"View official page",revenue:"Revenue trend",profit:"Operating profit trend",segments:"Business mix",highlights:"Key points",kantoYes:"Kanto office",kantoNo:"No Kanto office",detail:"Read details",compareSalary:"Avg salary (¥10k)",compareOvertime:"Overtime (h/month)",compareEmployees:"Employees",compareNote:"Salary/overtime mix official and secondary data. See each company page.",manYen:"×¥10k",hours:"h",jobSalary:"Salary",jobReq:"Requirements"}
 };
 const t=()=>I18N[lang];
 const loc=(o,f)=>lang==="en"&&o[f+"_en"]?o[f+"_en"]:(o[f]||"");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cleanText=s=>String(s??"").split(/(?<=。)/).filter(p=>!p.includes("名古屋")&&!p.includes("Nagoya")).join("").replace(/https?:\/\/\S+/g,"").replace(/（([^（）]{1,60})）/g,"、$1").replace(/\(([^()]{1,60})\)/g,", $1").replace(/\s+/g," ").trim();
+function bullets(text,max){
+  const parts=String(text||"").split(/(?<=。)|(?<=\. )/).map(x=>cleanText(x)).filter(Boolean);
+  const list=max?parts.slice(0,max):parts;
+  return list.length?`<ul class="bullets">${list.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:"";
+}
+function sourceLabel(u,i){
+  const x=String(u).toLowerCase();
+  let label=lang==="en"?"Reference":"参考資料";
+  if(/recruit|career|jobs|hiring/.test(x))label=lang==="en"?"Recruiting page":"採用ページ";
+  else if(/\/ir\/|investor|financial|securities|10-k|annual/.test(x))label=lang==="en"?"IR material":"IR資料";
+  else if(/press|news|release/.test(x))label=lang==="en"?"Press release":"プレスリリース";
+  else if(/\.pdf/.test(x))label=lang==="en"?"Official document":"公式資料";
+  else if(/openwork|en-hyouban|vorkers|doda|rikunabi|mynavi|levtech|jac-recruitment|offers\.jp|axxis/.test(x))label=lang==="en"?"Secondary source":"二次集計・参考記事";
+  return label+" "+(i+1);
+}
 let companies=(window.FALLBACK_COMPANIES||[]).slice();
 let currentSlug=null,currentTab="overview",editingSlug=null;
 try{const local=JSON.parse(localStorage.getItem("kigyo-joho-local")||"[]");for(const c of local){const i=companies.findIndex(x=>x.slug===c.slug);if(i>=0)companies[i]=c;else companies.push(c);}}catch(e){}
@@ -37,11 +53,13 @@ function sorted(){
   const mode=document.getElementById("sort-select").value;
   const q=document.getElementById("search-input").value.trim().toLowerCase();
   let list=companies.filter(c=>!q||(c.name+" "+(c.name_en||"")+" "+(c.industry||"")).toLowerCase().includes(q));
-  if(mode==="industry")list.sort((a,b)=>(a.industry||"").localeCompare(b.industry||"","ja"));
+  if(mode==="sales")list.sort((a,b)=>salesYen(b)-salesYen(a));
+  else if(mode==="industry")list.sort((a,b)=>(a.industry||"").localeCompare(b.industry||"","ja"));
   else if(mode==="employees")list.sort((a,b)=>num(b.employees)-num(a.employees));
   else list.sort((a,b)=>(a.name||"").localeCompare(b.name||"","ja"));
   return list;
 }
+const salesYen=c=>{const r=(window.VIZ||{})[c.slug]?.revenue;if(!r||!r.values?.length)return -1;const v=r.values[r.values.length-1];return String(r.unit).includes("ドル")?v*150:v;};
 const num=s=>{const m=String(s||"").replace(/,/g,"").match(/[\d.]+/);return m?parseFloat(m[0]):0;};
 function current(){return companies.find(c=>c.slug===currentSlug)||companies[0];}
 function renderList(){
@@ -80,11 +98,11 @@ function gauge(label,value,display,max){
   if(value==null)return `<div class="gauge"><small>${esc(label)}</small><div class="big">${t().notObtained}</div></div>`;
   return `<div class="gauge"><small>${esc(label)}</small><div class="big">${esc(display)}</div><div class="meter"><i style="width:${Math.min(100,value/max*100)}%"></i></div></div>`;
 }
-function fold(text){return text?`<details class="fold"><summary>${t().detail}</summary><p>${esc(text)}</p></details>`:"";}
+function fold(text){return text?`<details class="fold"><summary>${t().detail}</summary>${bullets(text)}</details>`:"";}
 function hero(c){
   const v=viz(c);if(!v.photo)return "";
-  const badge=v.nagoya?`<span class="badge nagoya">📍 ${t().nagoyaYes}：${esc(lang==="en"?v.nagoyaNote_en:v.nagoyaNote)}</span>`
-    :`<span class="badge no-nagoya">📍 ${t().nagoyaNo}</span>`;
+  const badge=v.kanto?`<span class="badge nagoya">📍 ${t().kantoYes}：${esc(lang==="en"?v.kantoNote_en:v.kantoNote)}</span>`
+    :`<span class="badge no-nagoya">📍 ${t().kantoNo}</span>`;
   return `<section class="hero"><img src="./${esc(v.photo)}" alt="${esc(loc(c,"name"))}">
     <div class="hero-body"><div class="badges"><span class="badge">${esc(loc(c,"industry"))}</span>${badge}</div>
     <h2>${esc(loc(c,"name"))}</h2><div class="photo-label">${esc(lang==="en"?v.photoLabel_en:v.photoLabel)}</div></div></section>`;
@@ -100,6 +118,15 @@ function statCards(c){
   ].filter(([,x])=>x);
   return `<div class="stat-grid">${cards.map(([l,x],i)=>`<div class="stat-card ${i%2?"alt":""}"><small>${esc(l)}</small><div class="big">${esc(x)}</div></div>`).join("")}</div>`;
 }
+function marginPanel(c){
+  const v=viz(c);
+  if(!v.revenue||!v.profit||v.revenue.unit!==v.profit.unit)return "";
+  const rev=v.revenue.values[v.revenue.values.length-1],pro=v.profit.values[v.profit.values.length-1];
+  if(!rev||pro==null)return "";
+  const margin=Math.round(pro/rev*1000)/10;
+  const label=lang==="en"?"Operating margin, latest":"営業利益率 直近期";
+  return panel(label,`<div class="gauge-grid">${gauge(label,margin,margin+"%",30)}</div>`);
+}
 function highlights(c){
   const v=viz(c);const items=lang==="en"?v.highlights_en:v.highlights;
   if(!items||!items.length)return "";
@@ -111,8 +138,7 @@ const ICONS={
  memo:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
  hiring:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 15.3c1.6.7 2.7 2.2 3 4.7"/></svg>'};
 function iconCard(icon,title,text){
-  const first=(text||"").split("。")[0];
-  return `<div class="icon-card"><div class="ic">${ICONS[icon]||""}</div><h3>${esc(title)}</h3><p>${esc(first?first+"。":t().notObtained)}</p>${fold(text)}</div>`;
+  return `<div class="icon-card"><div class="ic">${ICONS[icon]||""}</div><h3>${esc(title)}</h3>${bullets(text,2)||`<p class="empty">${t().notObtained}</p>`}${fold(text)}</div>`;
 }
 function comparePanel(title,key,unit){
   const rows=companies.map(c=>({c,v:viz(c)[key]})).filter(r=>r.v!=null).sort((a,b)=>b.v-a.v);
@@ -129,6 +155,7 @@ function renderContent(){
     el.innerHTML=hero(c)+statCards(c)+highlights(c)
       +`<div class="chart-grid">${barChart(t().revenue,v.revenue)}${barChart(t().profit,v.profit,"profit")}</div>`
       +donut(t().segments,lang==="en"?v.segments_en:v.segments)
+      +marginPanel(c)
       +panel(t().overview,`<div class="grid">
       ${kv(t().industry,loc(c,"industry"))}${kv(t().hq,c.hq)}${kv(t().founded,c.founded)}
       ${kv(t().employees,c.employees)}${kv(t().capital,c.capital)}${kv(t().representative,c.representative)}
@@ -141,9 +168,9 @@ function renderContent(){
     const items=c.press_releases||[];
     el.innerHTML=panel(t().press,items.length?`<div class="card-grid">${items.map(p=>{
       const sum=loc(p,"summary"),out=loc(p,"outlook"),uni=loc(p,"unique_approach");
-      const body=sum?`<p><span class="ps-label">${esc(t().psSummary)}</span>${esc(sum)}</p>
-        ${out?`<p><span class="ps-label ps-outlook">${esc(t().psOutlook)}</span>${esc(out)}</p>`:""}
-        ${uni?`<p><span class="ps-label ps-unique">${esc(t().psUnique)}</span>${esc(uni)}</p>`:""}`
+      const body=sum?`<div><span class="ps-label">${esc(t().psSummary)}</span>${bullets(sum)}</div>
+        ${out?`<div><span class="ps-label ps-outlook">${esc(t().psOutlook)}</span>${bullets(out)}</div>`:""}
+        ${uni?`<div><span class="ps-label ps-unique">${esc(t().psUnique)}</span>${bullets(uni)}</div>`:""}`
         :`<p class="empty">${esc(t().notObtained)}</p>`;
       return `<article class="press-card">${v.photo?`<div class="thumb"><img src="./${esc(v.photo)}" alt=""><span class="date">${esc(p.date||"")}</span></div>`:""}
         <div class="body"><h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(loc(p,"title"))}</a></h3>
@@ -151,19 +178,23 @@ function renderContent(){
         <a class="press-source" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t().psSource)} ↗</a></div></article>`;}).join("")}</div>`
       :`<p class="empty">${t().noData}</p>`);
   }else if(currentTab==="jobs"){
-    const items=c.jobs||[];
-    el.innerHTML=hero(c)+panel(t().jobs+"（"+t().careerOnly+"）",items.length?`<div class="card-grid">${items.map(j=>
+    const seenJob=new Set();
+    const items=(c.jobs||[]).filter(j=>{const loc=j.location||"";if(loc.includes("名古屋"))return false;const k=j.url.split("#")[0]+"|"+j.title;if(seenJob.has(k))return false;seenJob.add(k);return true;});
+    el.innerHTML=hero(c)+panel(t().jobs+" "+items.length+"件",items.length?`<div class="card-grid">${items.map(j=>
       `<article class="job-card"><h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(loc(j,"title"))}</a></h3>
-       <div class="job-salary"><small>${t().jobSalary}</small><strong>${esc(j.salary||t().notObtained)}</strong></div>
-       <div class="job-req"><small>${t().jobReq}</small><p>${esc(loc(j,"requirements")||loc((window.JOB_REQ||{})[j.url]||{},"requirements")||t().notObtained)}</p></div>
-       <div class="chips">${j.location?`<span class="chip">📍 ${esc(j.location)}</span>`:""}</div></article>`).join("")}</div>`
+       <div class="job-salary"><small>${t().jobSalary}</small><strong>${esc(cleanText(j.salary)||t().notObtained)}</strong></div>
+       <div class="job-req"><small>${t().jobReq}</small>${bullets(loc(j,"requirements")||loc((window.JOB_REQ||{})[j.url]||{},"requirements")||t().notObtained)}</div>
+       <div class="chips">${j.location?`<span class="chip">📍 ${esc(cleanText(j.location))}</span>`:""}</div></article>`).join("")}</div>`
       :`<p class="empty">${t().noData}</p>`);
   }else if(currentTab==="hiring"){
     el.innerHTML=hero(c)+panel(t().workstyle,`<div class="gauge-grid">
       ${gauge(t().avgSalary,v.salary,v.salary?fmt(v.salary)+t().manYen:"",1400)}
       ${gauge(t().overtime,v.overtime,v.overtime?v.overtime+t().hours:"",50)}
       ${gauge(t().paidLeave,v.paidLeave,v.paidLeave?v.paidLeave+"%":"",100)}</div>
-      <div class="grid" style="margin-top:14px">${kv(t().avgSalary,c.avg_salary)}${kv(t().overtime,c.overtime)}${kv(t().paidLeave,c.paid_leave)}</div>`)
+      <div class="icon-cards" style="margin-top:14px">
+      <div class="icon-card"><h3>${esc(t().avgSalary)}</h3>${bullets(c.avg_salary,3)}</div>
+      <div class="icon-card"><h3>${esc(t().overtime)}</h3>${bullets(c.overtime,3)}</div>
+      <div class="icon-card"><h3>${esc(t().paidLeave)}</h3>${bullets(c.paid_leave,3)}</div></div>`)
       +`<div class="icon-cards">${iconCard("hiring",t().hiring,loc(c,"hiring"))}</div>`;
   }else if(currentTab==="tech"){
     el.innerHTML=hero(c)+`<div class="icon-cards">${iconCard("tech",t().tech,loc(c,"tech_stack"))}${iconCard("memo",t().memo,loc(c,"interview_memo"))}</div>`;
@@ -177,7 +208,7 @@ function renderContent(){
     const links=c.links||{};
     const cards=[["corporate",links.corporate],["recruit",links.recruit],["ir",links.ir],["pressLink",links.press]]
       .filter(([,u])=>u).map(([k,u])=>`<a class="link-card" href="${esc(u)}" target="_blank" rel="noopener">${esc(t()[k])}</a>`).join("");
-    const sources=(c.sources||[]).map(u=>`<div class="list-item"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></div>`).join("");
+    const sources=(c.sources||[]).map((u,i)=>`<div class="list-item"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(sourceLabel(u,i))} ↗</a></div>`).join("");
     el.innerHTML=hero(c)+panel(t().links,cards?`<div class="link-grid">${cards}</div>`:`<p class="empty">${t().noData}</p>`)
       +(sources?panel(t().source,`<div class="list">${sources}</div>`):"");
   }
@@ -195,7 +226,7 @@ function applyLang(){
   document.querySelectorAll("[data-i18n]").forEach(el=>el.textContent=t()[el.dataset.i18n]);
   document.getElementById("search-input").placeholder=t().search;
   const sel=document.getElementById("sort-select");
-  sel.options[0].textContent=t().sortName;sel.options[1].textContent=t().sortIndustry;sel.options[2].textContent=t().sortEmployees;
+  sel.options[0].textContent=t().sortSales;sel.options[1].textContent=t().sortName;sel.options[2].textContent=t().sortIndustry;sel.options[3].textContent=t().sortEmployees;
 }
 function render(){applyLang();renderList();renderTabs();renderContent();}
 document.getElementById("lang-button").onclick=()=>{lang=lang==="ja"?"en":"ja";try{localStorage.setItem("kigyo-joho-lang",lang);}catch(e){}render();};

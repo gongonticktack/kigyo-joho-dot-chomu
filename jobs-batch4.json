@@ -1,0 +1,571 @@
+{
+  "jobs": [
+    {
+      "slug": "scsk",
+      "title": "Microsoft Dynamics 365関連 プロジェクトマネージャー・コンサルタント",
+      "title_en": "Microsoft Dynamics 365 Project Manager / Consultant",
+      "location": "東京、豊洲本社・客先常駐",
+      "salary": "未取得",
+      "requirements": "IT・業務領域で顧客向け提案経験5年以上、要件定義または業務設計の実務経験、顧客折衝をリードした経験、Dynamics 365やSalesforce等のCRM・SFA大規模導入PM経験。",
+      "requirements_en": "5+ years of customer-facing proposals in IT/business, requirements definition or business design, leading customer negotiations, and PM experience on large Dynamics 365 or Salesforce CRM/SFA implementations.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0008"
+    },
+    {
+      "slug": "scsk",
+      "title": "通信業界向けシステム プロジェクトマネージャ・リーダー候補",
+      "title_en": "Project Manager / Leader Candidate, Telecom Systems",
+      "location": "東京、江東区",
+      "salary": "未取得",
+      "requirements": "通信キャリア向け大規模業務アプリケーション開発で要件定義からリリース・保守までを推進できる経験、顧客折衝とプロジェクト管理の経験。Java・Spring Boot等の開発環境の理解。",
+      "requirements_en": "Experience driving large telecom business application development from requirements to release and maintenance, customer negotiation and project management; familiarity with Java/Spring Boot environments.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0010"
+    },
+    {
+      "slug": "scsk",
+      "title": "Microsoft 365を活用したビジネスのPM・PL候補",
+      "title_en": "PM/PL Candidate, Microsoft 365 Business",
+      "location": "大阪・東京",
+      "salary": "未取得",
+      "requirements": "Microsoft 365導入・運用や業務アプリ開発、クラウド基盤構築のプロジェクト推進経験。要件定義から構築・移行までをリードできること。",
+      "requirements_en": "Experience leading Microsoft 365 implementation/operations, business app development or cloud platform projects from requirements through build and migration.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0020"
+    },
+    {
+      "slug": "scsk",
+      "title": "製造業向け上流SE・PM・PL、生産管理システム",
+      "title_en": "Upstream SE / PM / PL for Manufacturing Production Systems",
+      "location": "東京・大阪",
+      "salary": "未取得",
+      "requirements": "製造業向けPLM・MES等の生産管理システム導入で要件定義・業務プロセス設計・プロジェクト推進を担える経験。顧客折衝と品質・コスト・納期管理。",
+      "requirements_en": "Experience in requirements definition, business process design and project delivery for PLM/MES production systems in manufacturing, including customer negotiation and QCD management.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0025"
+    },
+    {
+      "slug": "scsk",
+      "title": "海外店システム開発技術者、金融経験不問",
+      "title_en": "Overseas Branch Systems Developer, Finance Experience Not Required",
+      "location": "東京、豊洲本社・都内客先・在宅",
+      "salary": "未取得",
+      "requirements": "銀行海外店システムの開発・保守に携わる意欲と基礎的な開発経験。Java・Shell・COBOL等の環境、海外ベンダーや外国籍メンバーとの協働。1週間以上の海外出張の可能性あり。",
+      "requirements_en": "Basic development experience and willingness to work on overseas bank branch systems in Java/Shell/COBOL environments with overseas vendors and multinational members; possible overseas trips of a week or more.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0028"
+    },
+    {
+      "slug": "scsk",
+      "title": "ノンバンク向けプロジェクトマネージャ・アカウントマネージャ",
+      "title_en": "Project Manager / Account Manager for Nonbank Finance",
+      "location": "東京、豊洲本社・都内客先・在宅",
+      "salary": "未取得",
+      "requirements": "システム開発プロジェクトの品質・コスト・納期管理と最大10名程度のチーム管理、顧客調整の経験。金融業務経験は不問で、PM志向でも可。",
+      "requirements_en": "Quality, cost and schedule management for system development projects, team management up to about 10 people, and customer coordination; finance experience not required.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0029"
+    },
+    {
+      "slug": "scsk",
+      "title": "Webフレームワーク構築・導入支援 ITスペシャリスト・上級エンジニア",
+      "title_en": "IT Specialist / Senior Engineer, Web Framework Build and Adoption",
+      "location": "東京・大阪",
+      "salary": "未取得",
+      "requirements": "Vue.js・Spring等を用いたWebアプリケーションフレームワークの開発・導入支援、CI/CDやスクラム開発の経験。Java・TypeScript等の開発スキル。",
+      "requirements_en": "Experience developing and supporting adoption of web application frameworks using Vue.js/Spring, CI/CD and Scrum, with Java/TypeScript development skills.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0032"
+    },
+    {
+      "slug": "scsk",
+      "title": "SAPジュニアコンサルタント",
+      "title_en": "SAP Junior Consultant",
+      "location": "東京、豊洲オフィス・リモート",
+      "salary": "未取得",
+      "requirements": "SAP S/4HANA等のERP導入に携わる意欲と業務・IT基礎知識。会計・販売物流・購買・生産・人事等の基幹業務領域への関心、顧客とのコミュニケーション力。",
+      "requirements_en": "Interest in SAP S/4HANA ERP implementation with basic business/IT knowledge, interest in core domains such as accounting, logistics, procurement, production or HR, and customer communication skills.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0046"
+    },
+    {
+      "slug": "scsk",
+      "title": "Salesforce関連 プロジェクトマネージャー・コンサルタント",
+      "title_en": "Salesforce Project Manager / Consultant",
+      "location": "東京",
+      "salary": "未取得",
+      "requirements": "Salesforceを活用した顧客接点領域の戦略立案・業務改革構想、プリセールス、業務要件定義・プロセス設計を担える経験。",
+      "requirements_en": "Experience in Salesforce-based customer engagement strategy, business transformation planning, presales, requirements definition and process design.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0048"
+    },
+    {
+      "slug": "scsk",
+      "title": "自社製ERP PROACTIVE導入コンサルタント、会計・人事給与・勤怠",
+      "title_en": "PROACTIVE ERP Implementation Consultant, Accounting/HR/Payroll/Attendance",
+      "location": "東京",
+      "salary": "未取得",
+      "requirements": "ERP導入の要求分析・要件定義・設計・テスト・導入支援を担える経験。会計・人事給与・勤怠等の基幹業務知識と顧客対応力。",
+      "requirements_en": "Experience in ERP requirements analysis, definition, design, testing and implementation support, with core business knowledge in accounting, HR, payroll or attendance and customer-facing skills.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0053"
+    },
+    {
+      "slug": "scsk",
+      "title": "ITインフラ・クラウド設計構築、ITアウトソーシング顧客向け",
+      "title_en": "IT Infrastructure / Cloud Design and Build for Outsourcing Clients",
+      "location": "東京、豊洲・亀戸",
+      "salary": "未取得",
+      "requirements": "サーバー・AWS・ネットワーク・セキュリティ等の設計構築運用経験、または関連資格。顧客・社内・ベンダーとの調整力。",
+      "requirements_en": "Design, build and operations experience for servers, AWS, networks or security, or related certifications, plus coordination skills with customers, internal teams and vendors.",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0066"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "エリア営業",
+      "title_en": "Area Sales",
+      "location": "首都圏・中部・関西",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。法人営業経験2年以上。担当地域顧客への複合機中心のソリューション全般の提案と新規開拓。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. 2+ years of corporate sales; proposing copier-centered solutions and developing new accounts in an assigned area.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-eigyo.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "通信ネットワーク営業",
+      "title_en": "Telecom Network Sales",
+      "location": "首都圏・中部・関西",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。法人営業経験2年以上。ビジネスフォン中心の通信・ネットワーク機器やWeb会議システム等の導入提案。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. 2+ years of corporate sales; proposing business phones, telecom/network equipment and web conferencing systems.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-eigyo.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "CAD営業",
+      "title_en": "CAD Sales",
+      "location": "首都圏・中部・関西",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。法人営業経験2年以上とCADソフト知識。製造業・建築建設業界向けCADシステム提案。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. 2+ years of corporate sales and CAD software knowledge; proposing CAD systems to manufacturing and construction clients.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-eigyo.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "ラージアカウント営業",
+      "title_en": "Large Account Sales",
+      "location": "首都圏・中部・関西",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。法人営業経験2年以上。大手クライアント専任でSMILEシリーズやセキュリティ・ハードウェア等のITシステム提案。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. 2+ years of corporate sales; dedicated large-account proposals for SMILE series, security and hardware IT systems.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-eigyo.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "たのめーる営業",
+      "title_en": "Tanome-ru Sales",
+      "location": "札幌・首都圏",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。法人営業経験2年以上、事務用品等サプライ営業経験。たのめーる新規開設と既存ユーザーの拡販・サポート。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. 2+ years of corporate sales and office-supply sales experience; new Tanome-ru account setup, expansion and support.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-eigyo.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "ビジネスパートナー卸営業",
+      "title_en": "Business Partner Wholesale Sales",
+      "location": "首都圏・中部・関西",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。法人営業経験2年以上。PCから大規模ネットワークまでオフィス機器・ソフトウェアの卸営業。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. 2+ years of corporate sales; wholesale sales of office equipment and software from PCs to large networks.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-eigyo.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "Web開発・プリセールスサポートエンジニア、たのめーるサイト",
+      "title_en": "Web Development / Presales Support Engineer, Tanome-ru Site",
+      "location": "首都圏・関西",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。アプリケーション開発の上流工程経験、社外関係者対応経験、データベースの概念知識、Excel関数・マクロとAccessクエリ操作。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. Upstream application development experience, external stakeholder handling, database concepts, Excel functions/macros and Access queries.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-se.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "サービスエンジニア、テクニカルエンジニア",
+      "title_en": "Service Engineer / Technical Engineer",
+      "location": "首都圏・中部・関西",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。複合機または電話機器の修理・保守経験。IT機器の導入サポート、定期保守・点検・部品交換、修理対応。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. Repair/maintenance experience for copiers or phone equipment; IT equipment installation support, periodic maintenance and repairs.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-se.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "CADシステムエンジニア",
+      "title_en": "CAD Systems Engineer",
+      "location": "首都圏・中部・関西",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。PLM・PDM・MESシステムの導入やPM経験。CADを軸に営業同行、コンサルティング・提案、導入PM・構築・運用サポート。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. PLM/PDM/MES implementation or PM experience; CAD-focused consulting, proposals, implementation PM, build and operations support.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-se.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "社内SE",
+      "title_en": "Internal Systems Engineer",
+      "location": "首都圏",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。インフラ設計・構築・運用管理の経験、または業務システムの企画・要件定義・設計など上流経験。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. Infrastructure design/build/operations experience or upstream business-system planning, requirements and design experience.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-se.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "データサイエンティスト",
+      "title_en": "Data Scientist",
+      "location": "首都圏",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。SQLによるデータ抽出・集計・分析の実務経験、Pythonによるデータ分析または機械学習モデル実装経験目安2年以上、BIダッシュボードやデータマート開発経験。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. SQL data extraction/aggregation/analysis experience, about 2+ years of Python data analysis or ML model implementation, and BI dashboard or datamart development.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-staff.html"
+    },
+    {
+      "slug": "otsuka-shokai",
+      "title": "営業DXを実現するAI活用の企画・推進",
+      "title_en": "AI Utilization Planning and Promotion for Sales DX",
+      "location": "首都圏",
+      "salary": "未取得",
+      "requirements": "大卒以上または同等、普通自動車免許、IT業界での実務経験を重視。法人営業またはマーケティング経験2年以上、マーケティング分析と仮説検証を含むデータ分析スキル。",
+      "requirements_en": "University degree or equivalent, driver's license, and IT industry experience valued. 2+ years of corporate sales or marketing experience and data analysis skills including marketing analysis and hypothesis testing.",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-staff.html"
+    },
+    {
+      "slug": "tis",
+      "title": "技術本部 アーキテクト",
+      "title_en": "Architect, Technology Division",
+      "location": "東京、江東区豊洲・大阪",
+      "salary": "未取得",
+      "requirements": "数千万から数億円規模プロジェクトでのアーキテクト実務経験、非機能要件定義・方式設計・開発標準化、社外ステークホルダー折衝、Java開発推進スキル。",
+      "requirements_en": "Architect experience on projects from tens of millions to hundreds of millions of yen, non-functional requirements, system design, development standardization, external stakeholder negotiation, and Java development leadership.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100400002"
+    },
+    {
+      "slug": "tis",
+      "title": "技術本部 アプリケーション開発リーダー",
+      "title_en": "Application Development Leader, Technology Division",
+      "location": "東京、江東区豊洲・大阪",
+      "salary": "未取得",
+      "requirements": "開発チームリーダー経験と社外ステークホルダー折衝、CI/CD利用経験、JavaとReact・TypeScriptで要件定義から結合テストまで推進できること。",
+      "requirements_en": "Development team leadership, external stakeholder negotiation, CI/CD experience, and ability to drive Java and React/TypeScript development from requirements to integration testing.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100400003"
+    },
+    {
+      "slug": "tis",
+      "title": "技術本部 新規事業リードエンジニア",
+      "title_en": "Lead Engineer for New Business, Technology Division",
+      "location": "東京、江東区豊洲・大阪",
+      "salary": "未取得",
+      "requirements": "Webサービス開発責任者・リーダー経験、事業責任者等と折衝してプロダクト仕様を決め開発を進めた経験、フロントエンドまたはバックエンド設計・実装スキル、アジャイル・スクラム理解。",
+      "requirements_en": "Web service development lead experience, deciding product specifications with business owners, frontend or backend design/implementation skills, and agile/Scrum understanding.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100400004"
+    },
+    {
+      "slug": "tis",
+      "title": "技術本部 生成AI業務プロセス変革リードエンジニア",
+      "title_en": "Lead Engineer, Generative AI Business Process Transformation",
+      "location": "東京、江東区豊洲・大阪",
+      "salary": "未取得",
+      "requirements": "ITアーキテクトまたは大規模案件リードアーキテクト経験複数、生成AIサービス・プロダクトの設計構築経験、システム開発生産性向上施策の経験複数。",
+      "requirements_en": "Multiple experiences as IT architect or lead architect on large projects, designing/building generative AI services or products, and multiple system-development productivity initiatives.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100400005"
+    },
+    {
+      "slug": "tis",
+      "title": "技術本部 研究開発 AI・量子コンピューティング応用スペシャリスト候補",
+      "title_en": "R&D Specialist Candidate, AI / Quantum Computing Applications",
+      "location": "東京、江東区豊洲・大阪",
+      "salary": "未取得",
+      "requirements": "AIまたは量子コンピューティングの基礎知識と技術動向・業界概要の理解。量子アルゴリズム開発応用、生成AI・SLM等の実装応用、研究経験があれば尚可。",
+      "requirements_en": "Foundational AI or quantum computing knowledge and understanding of technology trends and industry; quantum algorithm development, generative AI/SLM implementation, or research experience are pluses.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100400006"
+    },
+    {
+      "slug": "tis",
+      "title": "リース業界顧客向けアカウント営業",
+      "title_en": "Account Sales for Leasing Industry Clients",
+      "location": "東京、江東区豊洲",
+      "salary": "未取得",
+      "requirements": "営業経験3年以上、基本情報技術者相当のIT知識と最新IT動向を自律的にキャッチアップできること。金融・リース業界知識があれば尚可。",
+      "requirements_en": "3+ years of sales experience, IT knowledge around Fundamental IT Engineer level, and self-driven learning of IT trends; finance/leasing knowledge is a plus.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100500001"
+    },
+    {
+      "slug": "tis",
+      "title": "金融業界向け戦略・構想策定の変革デザイナー",
+      "title_en": "Transformation Designer, Financial Industry Strategy and Concept Design",
+      "location": "東京、江東区豊洲",
+      "salary": "未取得",
+      "requirements": "経営・事業課題を整理しDXや業務改革の構想・実行計画を策定した経験、デジタル技術による業務改革・新サービス企画導入、顧客提案から合意形成までの経験。",
+      "requirements_en": "Experience structuring management/business issues and creating DX or business reform concepts and execution plans, digital business reform or new service planning, and customer proposals through consensus.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100500002"
+    },
+    {
+      "slug": "tis",
+      "title": "金融業界向け上流支援コンサルタント",
+      "title_en": "Upstream Support Consultant for Financial Industry",
+      "location": "東京、江東区豊洲",
+      "salary": "未取得",
+      "requirements": "主体的に物事を進める姿勢、課題発見・解決能力、コミュニケーション能力。金融業界、PM・PMO、要件定義の経験があれば尚可。",
+      "requirements_en": "Proactive ownership, problem finding and solving, and communication skills; financial industry, PM/PMO, or requirements definition experience are pluses.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100500003"
+    },
+    {
+      "slug": "tis",
+      "title": "金融業界向けAI・データコンサルタント",
+      "title_en": "AI / Data Consultant for Financial Industry",
+      "location": "東京、江東区豊洲",
+      "salary": "未取得",
+      "requirements": "主体性、課題発見・解決能力、AI・データ活用施策の顧客提案経験、デジタル技術による業務改革・サービス変革の推進経験。",
+      "requirements_en": "Ownership, problem solving, customer proposals for AI/data utilization, and experience driving digital business or service transformation.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100500005"
+    },
+    {
+      "slug": "tis",
+      "title": "大手金融機関の事業変革をリードするアカウント営業",
+      "title_en": "Account Sales Leading Business Transformation at Major Financial Institutions",
+      "location": "東京、江東区豊洲",
+      "salary": "未取得",
+      "requirements": "法人営業・アカウント営業・事業企画等の経験、顧客関係構築を通じた案件創出・提案推進、IT活用による業務改革やシステム導入の基礎知識。",
+      "requirements_en": "Corporate/account sales or business planning experience, opportunity creation through customer relationships, and basic knowledge of IT-enabled business reform and system implementation.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100500006"
+    },
+    {
+      "slug": "tis",
+      "title": "大手金融機関向けアカウントセールス",
+      "title_en": "Account Sales for Major Financial Institutions",
+      "location": "東京、江東区豊洲",
+      "salary": "未取得",
+      "requirements": "SI・ITサービスの法人アカウント営業で顧客対応と開発・社内関係者連携を含む営業プロセスを実行した経験、デジタル化・IT利活用の一般知識。",
+      "requirements_en": "Corporate account sales experience for SI/IT services covering customer handling and coordination with development/internal stakeholders, plus general digital/IT utilization knowledge.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100500009"
+    },
+    {
+      "slug": "tis",
+      "title": "金融機関向け基幹システム刷新・業務変革の提案営業、Xenlon・Pega等",
+      "title_en": "Proposal Sales for Core System Modernization and Business Reform, Xenlon/Pega",
+      "location": "東京、江東区豊洲",
+      "salary": "未取得",
+      "requirements": "SI営業経験と顧客商談・提案から案件化・受注まで推進した経験、提案書作成力、アプリケーションからインフラ・DB・運用までシステム全体構成の理解。",
+      "requirements_en": "SI sales experience driving customer discussions and proposals to orders, proposal writing skills, and understanding of overall system architecture from applications to infrastructure, databases and operations.",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100500010"
+    },
+    {
+      "slug": "nssol",
+      "title": "データ系FDE・データプラットフォーム導入PM・リーダー",
+      "title_en": "Data FDE / Data Platform Implementation PM and Leader",
+      "location": "東京、港区",
+      "salary": "未取得",
+      "requirements": "ベンダー立場でのプロジェクトマネジメント・リーダー経験、アプリケーションSE経験、パートナーを含むメンバーを率いるリーダーシップと顧客交渉力。",
+      "requirements_en": "Vendor-side project management/leadership, application SE experience, leadership including partners, and customer negotiation skills.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=371"
+    },
+    {
+      "slug": "nssol",
+      "title": "オファリング デリバリーマネージャ",
+      "title_en": "Offering Delivery Manager",
+      "location": "東京、港区",
+      "salary": "未取得",
+      "requirements": "数億規模プロジェクトのマネジメントと複数プロジェクト統括、収益・リソース管理、外部を含むステークホルダーマネジメント、プリセールス経験。",
+      "requirements_en": "Management of projects worth hundreds of millions of yen and multiple-project oversight, profit/resource management, stakeholder management including externals, and presales experience.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=435"
+    },
+    {
+      "slug": "nssol",
+      "title": "ERPグランドデザインコンサルタント",
+      "title_en": "ERP Grand Design Consultant",
+      "location": "東京、港区",
+      "salary": "未取得",
+      "requirements": "会計・販売管理・購買等いずれかの基幹業務領域の深い理解、リーダーまたは特定範囲を自らリードした経験。SAP S/4HANA・ECC要件定義経験があれば尚可。",
+      "requirements_en": "Deep understanding of a core business domain such as accounting, sales management or procurement, and experience leading a team or scope; SAP S/4HANA/ECC requirements experience is a plus.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=436"
+    },
+    {
+      "slug": "nssol",
+      "title": "プロジェクトマネージャ・開発リーダ、業務変革とBPM・ローコード",
+      "title_en": "Project Manager / Development Leader, Business Reform with BPM and Low-Code",
+      "location": "東京、港区",
+      "salary": "未取得",
+      "requirements": "システム開発プロジェクトの要件定義から開発までの経験、PM・PL推進経験、顧客折衝・要件調整経験のいずれか。",
+      "requirements_en": "Experience in system development from requirements to build, PM/PL delivery, or customer negotiation and requirements coordination.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=191"
+    },
+    {
+      "slug": "nssol",
+      "title": "ソリューション営業",
+      "title_en": "Solution Sales",
+      "location": "東京、港区",
+      "salary": "未取得",
+      "requirements": "プロダクトに付加価値を付けたソリューション営業、SE・PMと連携した提案と受注後フォロー、特定プロダクト・ソリューションの販売計画立案推進と代理店立ち上げ経験。",
+      "requirements_en": "Solution sales adding value to products, proposals and post-order follow-up with SE/PM teams, sales planning for specific products/solutions, and distributor launch experience.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=219"
+    },
+    {
+      "slug": "nssol",
+      "title": "データエンジニア・データアーキテクト",
+      "title_en": "Data Engineer / Data Architect",
+      "location": "東京、港区",
+      "salary": "未取得",
+      "requirements": "データプラットフォーム・DWH導入経験またはデータエンジニアとしてのプロジェクト経験、基本構想・要件定義フェーズに携わる意欲。Databricks・Snowflake等の知見。",
+      "requirements_en": "Data platform/DWH implementation or data engineering project experience and willingness to join concept/requirements phases; knowledge of Databricks, Snowflake or similar.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=488"
+    },
+    {
+      "slug": "nssol",
+      "title": "プロダクトマネージャ、クラウド・AI活用",
+      "title_en": "Product Manager, Cloud and AI Utilization",
+      "location": "東京、港区",
+      "salary": "未取得",
+      "requirements": "アジャイル開発案件で1年以上のリーダー経験、クラウド基礎知識、LLMモデル評価・AIプロトタイピング等のAIネイティブ経験。若手層はアジャイル1年以上とAIネイティブ経験。",
+      "requirements_en": "1+ years leading agile development, basic cloud knowledge, and AI-native experience such as LLM evaluation or AI prototyping; junior track requires 1+ years agile and AI-native experience.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=444"
+    },
+    {
+      "slug": "nssol",
+      "title": "プロジェクトマネージャ、データ活用基盤構築・製造業向け",
+      "title_en": "Project Manager, Data Utilization Platform for Manufacturing",
+      "location": "東京、港区",
+      "salary": "未取得",
+      "requirements": "SI・ソフトウェア設計開発経験5年以上、メンバー3人以上の開発チームリーダー経験、プロジェクトマネジメント経験またはPM志向。",
+      "requirements_en": "5+ years of SI/software design and development, leading development teams of 3+, and project management experience or PM aspiration.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=408"
+    },
+    {
+      "slug": "nssol",
+      "title": "業務SE・PM候補、鉄道業向け",
+      "title_en": "Business SE / PM Candidate for Railway Industry",
+      "location": "東京、港区",
+      "salary": "未取得",
+      "requirements": "SI・システム開発経験、メンバー5人以上の開発チームリーダー経験、顧客へのシステム・課題解決提案経験、アプリケーション構成検討力。",
+      "requirements_en": "SI/system development experience, leading teams of 5+, customer system and problem-solving proposal experience, and ability to design application architecture.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=423"
+    },
+    {
+      "slug": "nssol",
+      "title": "SDV研究開発エンジニア",
+      "title_en": "SDV R&D Engineer",
+      "location": "神奈川、横浜みなとみらい",
+      "salary": "未取得",
+      "requirements": "SDV・車載ソフトウェア標準AUTOSARやCAN・LINの理解、設計からデプロイまでのプロセス理解、AI・最適化等の先端技術開発や製品化実装の経験。未経験者の挑戦も歓迎。",
+      "requirements_en": "Understanding of SDV and automotive software standards such as AUTOSAR and CAN/LIN, end-to-end design-to-deploy processes, and advanced technology or product implementation experience; newcomers welcome.",
+      "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=487"
+    },
+    {
+      "slug": "biprogy",
+      "title": "法務担当、新規事業・事業投資・M&A",
+      "title_en": "Legal Staff, New Business, Investment and M&A",
+      "location": "東京、本社",
+      "salary": "550万〜700万円",
+      "requirements": "事業法務の実務経験3年以上、弁護士等社内外関係者と連携してプロジェクトを推進した経験、AI活用への関心。M&A・出資・新規事業法務、海外法務、TOEIC700点以上があれば尚可。",
+      "requirements_en": "3+ years of corporate legal experience, project delivery with internal/external stakeholders including lawyers, and interest in AI use; M&A/investment/new-business legal, overseas legal, or TOEIC 700+ are pluses.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/24GS-10"
+    },
+    {
+      "slug": "biprogy",
+      "title": "経営企画部門 M&A等投資・アライアンス企画実行推進",
+      "title_en": "Corporate Planning, M&A Investment and Alliance Planning/Execution",
+      "location": "東京、江東区",
+      "salary": "800万〜1,400万円",
+      "requirements": "M&A・出資関連業務3年以上、案件全体の論点・進め方を設計し社内外関係者を巻き込んで推進した経験、経営層向け資料作成と分析経験。",
+      "requirements_en": "3+ years in M&A/investment work, designing deal issues and approach while involving internal/external stakeholders, and analysis plus executive material creation.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/25GS-01"
+    },
+    {
+      "slug": "biprogy",
+      "title": "地銀・信金向け国際勘定系システム導入・適用・保守エンジニア",
+      "title_en": "International Core Banking System Implementation and Maintenance Engineer for Regional Banks/Shinkin",
+      "location": "東京、江東区",
+      "salary": "450万〜1,050万円",
+      "requirements": "システム開発経験3年以上、金融・外為業務知識を習得する意欲。リーダー経験、顧客調整、COBOL・SQL Server開発経験があれば尚可。",
+      "requirements_en": "3+ years of system development and willingness to learn finance/foreign exchange operations; leadership, customer coordination, COBOL or SQL Server experience are pluses.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-04"
+    },
+    {
+      "slug": "biprogy",
+      "title": "地銀・信金向け国際勘定系システム インフラ・基盤エンジニア",
+      "title_en": "International Core Banking Infrastructure Engineer for Regional Banks/Shinkin",
+      "location": "東京、豊洲本社・大阪、関西支社",
+      "salary": "未取得",
+      "requirements": "システムインフラ構築・保守または設計構築経験2年以上。Azure・Windows Server・SQL Server、金融領域経験があれば尚可。",
+      "requirements_en": "2+ years of system infrastructure build/maintenance or design/build experience; Azure, Windows Server, SQL Server, or finance domain experience are pluses.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-13"
+    },
+    {
+      "slug": "biprogy",
+      "title": "航空業界向けクラウド基盤AWS構築リーダー候補",
+      "title_en": "Cloud Platform AWS Build Leader Candidate for Airline Industry",
+      "location": "神奈川、川崎市幸区",
+      "salary": "未取得",
+      "requirements": "AWS主要サービスの設計構築経験3年以上、3名以上のチームリーダー経験と顧客・パートナー折衝経験。IaC、コンテナ、SRE設計経験があれば尚可。",
+      "requirements_en": "3+ years designing/building major AWS services, leading teams of 3+, and customer/partner negotiation; IaC, containers, or SRE design experience are pluses.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-22"
+    },
+    {
+      "slug": "biprogy",
+      "title": "大手航空会社 運航システム アプリ開発リーダー",
+      "title_en": "Application Development Leader, Major Airline Flight Operations Systems",
+      "location": "神奈川",
+      "salary": "未取得",
+      "requirements": "基幹業務システムのアプリケーション開発経験3年以上、顧客・業務部門との仕様調整経験。航空システム、リーダー経験、API・運用設計があれば尚可。",
+      "requirements_en": "3+ years of core business application development and specification coordination with customers/business departments; airline systems, leadership, API or operations design are pluses.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-24"
+    },
+    {
+      "slug": "biprogy",
+      "title": "大手航空会社 データ利活用プロジェクト アプリ開発リーダー",
+      "title_en": "Application Development Leader, Major Airline Data Utilization Project",
+      "location": "神奈川",
+      "salary": "未取得",
+      "requirements": "基幹業務システムのアプリケーション開発経験7年以上、顧客・業務部門との仕様調整経験。Snowflake等のDWHやデータ分析関連経験があれば尚可。",
+      "requirements_en": "7+ years of core business application development and specification coordination; DWH such as Snowflake or data analysis experience are pluses.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-25"
+    },
+    {
+      "slug": "biprogy",
+      "title": "キャッシュレス決済 クラウド・AWSエンジニア・PM候補",
+      "title_en": "Cashless Payment Cloud/AWS Engineer and PM Candidate",
+      "location": "東京、千代田区",
+      "salary": "未取得",
+      "requirements": "クラウド・インフラ領域で要件定義から設計構築までの上流工程経験3年以上、PM・PL等プロジェクト推進経験。Linux・ネットワーク、CI/CD経験があれば尚可。",
+      "requirements_en": "3+ years of upstream cloud/infrastructure work from requirements to design/build and PM/PL project delivery; Linux/network or CI/CD experience are pluses.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-27"
+    },
+    {
+      "slug": "biprogy",
+      "title": "顧客向け情報系システムDWH保守・改修リーダー候補",
+      "title_en": "Leader Candidate, Customer Information System DWH Maintenance and Enhancement",
+      "location": "東京、江東区",
+      "salary": "未取得",
+      "requirements": "SQL Server使用システム開発経験2年以上、JP1構築経験、顧客とコミュニケーションしながらプロジェクトを推進した経験、3〜4名チームの進捗課題管理・レビュー・調整経験2年以上。",
+      "requirements_en": "2+ years developing with SQL Server, JP1 build experience, customer-facing project delivery, and 2+ years managing progress/issues, reviews and coordination for teams of 3-4.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-29"
+    },
+    {
+      "slug": "biprogy",
+      "title": "生成AIを活用した流通領域基幹システム刷新リーダー・PM候補",
+      "title_en": "Leader/PM Candidate, Retail Core System Renewal Using Generative AI",
+      "location": "東京、江東区",
+      "salary": "未取得",
+      "requirements": "業務システム開発のリーダーまたはPM経験、要件定義から導入まで一連の開発経験、顧客・社内関係者との調整折衝経験。Azure・SQL Server・C#、生成AI活用開発があれば尚可。",
+      "requirements_en": "Leader or PM experience in business system development, end-to-end experience from requirements to implementation, and stakeholder negotiation; Azure, SQL Server, C#, or generative AI development are pluses.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-31"
+    },
+    {
+      "slug": "biprogy",
+      "title": "大規模金融機関向け営業店システム インフラエンジニア、PL候補",
+      "title_en": "Infrastructure Engineer / PL Candidate, Branch Systems for Large Financial Institutions",
+      "location": "東京、江東区豊洲・客先常駐",
+      "salary": "未取得",
+      "requirements": "システムインフラ設計構築経験3年以上、システム開発またはインフラ構築プロジェクトのリーダー経験。金融システム、インフラ更改・移行、端末更改経験があれば尚可。",
+      "requirements_en": "3+ years of system infrastructure design/build and leadership in system development or infrastructure projects; financial systems, infrastructure renewal/migration, or terminal renewal experience are pluses.",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-34"
+    }
+  ],
+  "notes": {
+    "scsk": "公式HRMOS一覧185件から東京勤務が題名・個別表・転載で確認できる11件を採用。給与は応相談等で年収レンジ未取得。",
+    "otsuka-shokai": "公式中途採用サイトは個別求人URLがなく職種カテゴリ単位のため、営業・SE・スタッフのカテゴリURLを使用。首都圏募集を含む12職種を採用し、年収レンジは公式にないため未取得。",
+    "tis": "公式HRMOS一覧192件から豊洲勤務中心に12件を採用。給与は応相談のため未取得。",
+    "nssol": "公式jposting職種一覧から東京港区9件と横浜1件を採用。個別ページに年収表示がないため未取得。",
+    "biprogy": "公式HRMOS全23件のうち関東勤務11件を採用。年収は公式・転載で確認できたもののみ記載し、月給のみのものは未取得。"
+  }
+}

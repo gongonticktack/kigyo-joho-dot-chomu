@@ -1,0 +1,501 @@
+{
+  "jobs": [
+    {
+      "slug": "microsoft",
+      "title": "シニアプログラムマネージャー APAC DC-START",
+      "title_en": "Senior Program Manager, APAC DC-START",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "電気・コンピュータ・機械工学等の修士＋技術系経験3年以上、または学士＋5年以上。データセンター等ミッションクリティカル設備の経験。",
+      "requirements_en": "Master's in electrical, computer or mechanical engineering with 3+ years, or bachelor's with 5+ years of technical engineering experience, preferably in data centers or mission-critical facilities.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139970?hl=en"
+    },
+    {
+      "slug": "microsoft",
+      "title": "アカウントテクノロジスト 金融チーム",
+      "title_en": "Account Technologist, Financial Services Team",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "情報系・工学・ビジネス等の学士＋技術コンサルティングや技術系ソリューション営業等の経験4年以上。",
+      "requirements_en": "Bachelor's in computer science, IT, engineering or business with 4+ years in technical consulting, consultative selling or related experience.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139598?hl=en"
+    },
+    {
+      "slug": "microsoft",
+      "title": "エンタープライズデジタルスペシャリスト セキュリティ",
+      "title_en": "Enterprise Digital Specialist - Security",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "日本語堪能、テクノロジー業界経験6年以上、セキュリティソリューションの営業・提案・コンサルティング経験1年以上。",
+      "requirements_en": "Japanese fluency, 6+ years in the technology industry and 1+ year in security solution sales, proposals or consulting.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139141?hl=en"
+    },
+    {
+      "slug": "microsoft",
+      "title": "フロンティアインダストリーアドバイザー 製造・モビリティ",
+      "title_en": "Frontier Industry Advisor, Manufacturing and Mobility - Japan",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "自動車・モビリティ・運輸業界の知見10年以上、製品エンジニアリングと製造の経験、日英ビジネスレベル。",
+      "requirements_en": "10+ years of automotive, mobility and transportation domain expertise, product engineering and manufacturing experience, business-level Japanese and English.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556988020"
+    },
+    {
+      "slug": "microsoft",
+      "title": "シニアリサーチャー Physical AI・ロボティクス",
+      "title_en": "Senior Researcher, Physical AI and Robotics",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "関連分野の博士号と研究経験、Physical AI・ロボティクス・機械学習の深い専門性、トップ会議・誌への実績。",
+      "requirements_en": "Doctorate in a relevant field with research experience, deep expertise in Physical AI, robotics and machine learning, and a strong publication record.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557044951"
+    },
+    {
+      "slug": "microsoft",
+      "title": "AIビジネスソリューション シニアソリューションスペシャリスト",
+      "title_en": "AI Business Solution Senior Solution Specialist",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "情報系・経営学等の学士＋テクノロジー関連の営業またはアカウントマネジメント経験4年以上。",
+      "requirements_en": "Bachelor's in computer science, IT, business or a related field with 4+ years in technology sales or account management.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557053619"
+    },
+    {
+      "slug": "microsoft",
+      "title": "ディレクター 政府渉外",
+      "title_en": "Director, Government Affairs",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "公共政策・政治学・法学・経営学等の学士＋政府渉外・公共政策等の経験6年以上、日英ビジネスレベル。",
+      "requirements_en": "Bachelor's in public policy, political science, law or business with 6+ years in government affairs or public policy, business-level Japanese and English.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557074637"
+    },
+    {
+      "slug": "microsoft",
+      "title": "SMBセールスリーダー",
+      "title_en": "SMB Sales",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "経営学・営業・マーケティング・経済学・工学等の学士＋IT製品・サービスの営業・マーケティング経験4年以上。",
+      "requirements_en": "Bachelor's in business, sales, marketing, economics or engineering with 4+ years of sales or marketing experience with IT products or services.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557107261"
+    },
+    {
+      "slug": "microsoft",
+      "title": "クオリティリード リースデータセンター",
+      "title_en": "Quality Lead - Leased Data Center Delivery (NEA)",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "建設プロジェクト管理・建築・工学等の学士＋関連経験15年以上、うち建設品質管理10年以上。日韓台香への出張可。",
+      "requirements_en": "Bachelor's in construction project management, architecture or engineering with 15+ years of related experience including 10+ years managing construction quality.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138815"
+    },
+    {
+      "slug": "microsoft",
+      "title": "テクニカルサポートエンジニア セキュリティ＆コンプライアンス",
+      "title_en": "Technical Support Engineer - Security and Compliance (Endpoint)",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "IT業界経験3年以上、ソフトウェアのトラブルシューティング経験、社外顧客対応経験、日本語ビジネスレベル、英語読み書き必須。",
+      "requirements_en": "3+ years in IT, software troubleshooting experience, external customer communication experience, business-level Japanese and English reading and writing.",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557136838"
+    },
+    {
+      "slug": "google",
+      "title": "オフェンシブセキュリティコンサルタント Google Cloud Mandiant",
+      "title_en": "Offensive Security Consultant, Google Cloud, Mandiant Consulting",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "情報系・サイバーセキュリティ等の学士相当、オフェンシブセキュリティ経験5年以上、日本語堪能。",
+      "requirements_en": "Bachelor's in computer science, information systems or cybersecurity or equivalent, 5 years of offensive security experience, fluent Japanese.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/72390305076126406-offensive-security-consultant-google-cloud-mandiant-consulting-japanese"
+    },
+    {
+      "slug": "google",
+      "title": "シニアフィールド営業 小売・日用品 Google Cloud",
+      "title_en": "Senior Field Sales Representative, Retail and CPG",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士相当、B2Bソフトウェア企業でのテクノロジービジネス・事業開発経験10年以上、クラウド・ITソリューション開発経験、日本語堪能。",
+      "requirements_en": "Bachelor's or equivalent, 10 years in technology business or business development at a B2B software company, cloud or IT solution experience, fluent Japanese.",
+      "url": "https://careers.google.com/jobs/results/135529094581232326-senior-field-sales-representative/"
+    },
+    {
+      "slug": "google",
+      "title": "Google Workspace 新規営業スペシャリスト",
+      "title_en": "Google Workspace New Sales Specialist",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士相当、SaaS・PaaS・IaaS製品を扱うテクノロジー業界の営業経験10年以上、クラウド技術コンサルティング経験、日本語堪能。",
+      "requirements_en": "Bachelor's or equivalent, 10 years of technology sales with SaaS, PaaS or IaaS products, cloud consulting experience, fluent Japanese.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/90598024358568646-google-workspace-new-sales-specialist-english-japanese"
+    },
+    {
+      "slug": "google",
+      "title": "インダストリーマネージャー 消費財・小売 LCS Japan",
+      "title_en": "Industry Manager, Consumer Products and Retail, LCS Japan",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士相当、広告営業・マーケティング・コンサルティング・メディア・広告代理店経験11年以上、日英堪能。",
+      "requirements_en": "Bachelor's or equivalent, 11 years in advertising sales, marketing, consulting, media or agencies, fluent English and Japanese.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/132493454646092486-industry-manager/"
+    },
+    {
+      "slug": "google",
+      "title": "Go-To-Marketリード 小売業界 Cloud",
+      "title_en": "Go-To-Market Lead, Retail Industry, Cloud",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士相当、クラウド事業の技術・GTM企画で顧客対応経験10年以上、GTM施策の実行経験、日本語堪能。",
+      "requirements_en": "Bachelor's or equivalent, 10 years in technical or GTM planning for a cloud business in a customer-facing role, GTM delivery experience, fluent Japanese.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/75193488496304838-gotomarket-lead-retail-industry-cloud-japanese"
+    },
+    {
+      "slug": "google",
+      "title": "カスタマーエンジニア Google Cloud",
+      "title_en": "Customer Engineer, Google Cloud",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士相当、クラウドネイティブアーキテクチャの顧客対応経験6年以上、技術関係者・経営層への提案経験、日本語堪能。",
+      "requirements_en": "Bachelor's or equivalent, 6 years with cloud native architecture in a customer-facing role, presenting to technical and executive stakeholders, fluent Japanese.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/136391039756706502"
+    },
+    {
+      "slug": "google",
+      "title": "プラクティスカスタマーエンジニア データベーススペシャリスト",
+      "title_en": "Practice Customer Engineer, Database Specialist",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士相当、エンタープライズソフトウェア・クラウド経験6年以上、Oracle・SQL Server・PostgreSQL等のデータベース技術経験、日英堪能。",
+      "requirements_en": "Bachelor's or equivalent, 6 years in enterprise software or cloud, database technologies such as Oracle, SQL Server or PostgreSQL, fluent Japanese and English.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/126142440334598854-practice-customer-engineer/"
+    },
+    {
+      "slug": "google",
+      "title": "スタッフソフトウェアエンジニア Search",
+      "title_en": "Staff Software Engineer, Search",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士相当、C++・Python・Java・Go等でのソフトウェア開発経験8年以上、設計・アーキテクチャ経験3年以上、AI・MLモデルの開発・適用経験、技術リーダーシップ経験。",
+      "requirements_en": "Bachelor's or equivalent, 8 years of software development, 3 years of software design and architecture, AI/ML model experience and technical leadership.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/141373149206717126"
+    },
+    {
+      "slug": "google",
+      "title": "日本FSI GTMインダストリーリード",
+      "title_en": "Japan FSI GTM Industry Lead",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士相当、クラウド事業の技術・GTM企画で顧客対応経験10年以上、GTM施策の実行経験、日本語堪能。",
+      "requirements_en": "Bachelor's or equivalent, 10 years in technical or GTM planning for a cloud business in a customer-facing role, GTM delivery experience, fluent Japanese.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/117983551881650886-japan-fsi-gtm-industry-lead-japanese"
+    },
+    {
+      "slug": "google",
+      "title": "アカウントストラテジスト Engage Googleカスタマーソリューション",
+      "title_en": "Account Strategist, Engage, Google Customer Solutions",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士相当、ビジネス・広告・営業・マーケティング・コンサルティング等の経験2年以上、日英堪能。",
+      "requirements_en": "Bachelor's or equivalent, 2 years in business, advertising, sales, marketing, consulting or a similar field, fluent English and Japanese.",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/136048330793722566-account-strategist-engage-google-customer-solutions-english-japanese"
+    },
+    {
+      "slug": "amazon",
+      "title": "EasyShip プログラムサポートスペシャリスト",
+      "title_en": "EasyShip Program Support Specialist, Easy Ship, AMZL",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "日英堪能、プログラムマネジメント・オペレーション環境での経験1年以上、データ抽出・処理経験1年以上、Excel活用スキル。",
+      "requirements_en": "Fluent English and Japanese, 1+ year in program management or operations, 1+ year of data extraction and processing, Excel proficiency.",
+      "url": "https://www.amazon.jobs/en/jobs/10637147/easyship-easy-ship-amzl"
+    },
+    {
+      "slug": "amazon",
+      "title": "クリエイティブディレクター Prime Video Japan",
+      "title_en": "Creative Director, Prime Video Japan",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "クリエイティブサービス経験8年以上、社内クリエイティブチーム・代理店とのプロジェクト管理経験2年以上、日英堪能。",
+      "requirements_en": "8+ years of creative services experience, 2+ years of project or resource management with an in-house creative or agency team, fluent English and Japanese.",
+      "url": "https://www.amazon.jobs/en/jobs/10636207/creative-director-prime-video-japan"
+    },
+    {
+      "slug": "amazon",
+      "title": "シニアプログラムマネージャー AMXL JP",
+      "title_en": "Senior Program Manager, AMXL JP",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士、プログラム・プロジェクトマネジメント経験7年以上、データ・指標による改善経験、戦略策定から実行・経営層報告まで担った経験、英語堪能。",
+      "requirements_en": "Bachelor's degree, 7+ years of program or project management, using data and metrics to drive improvements, owning strategy and end-to-end delivery, fluent English.",
+      "url": "https://www.amazon.jobs/jobs/10503254"
+    },
+    {
+      "slug": "amazon",
+      "title": "シニアカスタマーソリューションマネージャー AWS 自動車・製造",
+      "title_en": "Sr. Customer Solutions Manager, AWSI Automotive and Manufacturing, AWS",
+      "location": "東京都・名古屋市・大阪市",
+      "salary": "未取得",
+      "requirements": "大規模な技術・エンジニアリングプログラムのリード経験7年以上、顧客の経営層・技術者との対応経験3年以上、英語コミュニケーション、日本語ビジネスレベル以上。",
+      "requirements_en": "7+ years leading large-scale technical or engineering programs, 3+ years engaging customer executives and technologists, English communication and business-level Japanese.",
+      "url": "https://www.amazon.jobs/jp/jobs/10436314/sr-customer-solutions-manager-awsi-automotive-manufacturing-aws"
+    },
+    {
+      "slug": "amazon",
+      "title": "シニアマネージャー サプライチェーンマネジメント AMXL JP",
+      "title_en": "Senior Manager, Supply Chain Management, AMXL JP",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "チームマネジメント経験7年以上、サプライチェーン経験9年以上、学士、英語堪能。",
+      "requirements_en": "7+ years of team management, 9+ years of supply chain experience, bachelor's degree, fluent English.",
+      "url": "https://amazon.jobs/en/jobs/10538311/senior-manager-supply-chain-management-amxl-jp"
+    },
+    {
+      "slug": "amazon",
+      "title": "シニアプログラムマネージャー サプライチェーン最適化",
+      "title_en": "Senior Program Manager, Supply Chain Fulfillment Optimization",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "プログラム・プロジェクトマネジメント経験7年以上、データ・指標による改善経験、戦略策定から実行・経営層報告まで担った経験、英語力。",
+      "requirements_en": "7+ years of program or project management, using data and metrics to drive improvements, owning strategy and end-to-end delivery, English proficiency.",
+      "url": "https://www.amazon.jobs/jp/jobs/10466067/senior-program-manager-supply-chain-fulfillment-optimization"
+    },
+    {
+      "slug": "amazon",
+      "title": "サプライチェーンマネージャーII Amazon Grocery Logistics",
+      "title_en": "Supply Chain Manager II, Amazon Grocery Logistics",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "サプライチェーン経験3年以上、技術・非技術チームとの横断業務経験3年以上、データによるプロセス改善経験3年以上、学士、Excel上級とSQL、日英ビジネスレベル。",
+      "requirements_en": "3+ years of supply chain experience, 3+ years working cross-functionally, 3+ years of process improvement using data, bachelor's degree, advanced Excel and SQL, business-level Japanese and English.",
+      "url": "https://www.amazon.jobs/it/jobs/10588385/supply-chain-manager-ii-amazon-grocery-logistics"
+    },
+    {
+      "slug": "amazon",
+      "title": "プログラムマネージャー 生産計画チーム",
+      "title_en": "Program Manager, Production Planning Team",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "学士以上、日本語ビジネスレベル、英語日常会話レベル以上、Excel上級、プロジェクト管理経験3年以上、データによるプロセス改善経験3年以上。",
+      "requirements_en": "Bachelor's degree or higher, business-level Japanese, conversational English, advanced Excel, 3+ years of project management and process improvement experience.",
+      "url": "https://www.amazon.jobs/en/jobs/10625666/program-manager-production-planning-team"
+    },
+    {
+      "slug": "amazon",
+      "title": "アカウントマネージャー チャネルセールス",
+      "title_en": "Account Manager, Channel Sales",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "大卒以上、法人営業・アカウントマネジメント・ビジネスコンサルティング・インサイドセールス・マーケティング等の実務経験4年以上、Excelによる集計・分析、日本語ネイティブレベル、英語会話レベル。",
+      "requirements_en": "Bachelor's degree, 4+ years in sales, account management, business consulting, inside sales or marketing, Excel analysis skills, native Japanese and conversational English.",
+      "url": "https://atoz.amazon/ja-jp/jobs/job/10636346"
+    },
+    {
+      "slug": "deloitte",
+      "title": "コンシューマービジネス＆トランスポーテーション コンサルタント",
+      "title_en": "Consumer Business and Transportation Consultant",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "マネージャー以上はコンサルティング・SIer等での経験複数年とプロジェクトマネージャー経験3件以上。コンサルタント層はコンサルティング・SIer経験4〜5年、または消費財業界での経営企画・事業企画等の経験。",
+      "requirements_en": "Managers need several years in consulting or SI and 3+ projects as project manager. Consultants need 4-5 years in consulting or SI, or consumer industry planning experience.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=6"
+    },
+    {
+      "slug": "deloitte",
+      "title": "SAPコンサルタント Digital Transformation with SAP",
+      "title_en": "Digital Transformation with SAP Consultant",
+      "location": "東京都・大阪市・福岡市",
+      "salary": "未取得",
+      "requirements": "ロジスティクス・会計等の基幹業務、SAP導入の業務領域・フェーズ、基幹システム導入のプロジェクト管理のいずれかの知見・経験。TOEIC 700点以上。",
+      "requirements_en": "Experience in core business areas such as logistics or accounting, SAP implementation, or project management for core system implementation. TOEIC 700+.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=281"
+    },
+    {
+      "slug": "deloitte",
+      "title": "サプライチェーン＆ネットワークオペレーション コンサルタント",
+      "title_en": "Supply Chain and Network Operations Consultant",
+      "location": "東京都・大阪市",
+      "salary": "未取得",
+      "requirements": "SCM業務改革・システム案件の経験。職位に応じプロジェクトマネージャー、チームリーダー、構想・要件定義・PMO等の経験。",
+      "requirements_en": "Experience in SCM business reform or system projects, with project manager, team lead, planning, requirements or PMO experience by level.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=257"
+    },
+    {
+      "slug": "deloitte",
+      "title": "Forward Deployed Engineer Salesforce領域",
+      "title_en": "Forward Deployed Engineer, Salesforce",
+      "location": "東京都・大阪市等",
+      "salary": "未取得",
+      "requirements": "顧客現場で課題を業務・データ・システム要件へ翻訳できること、生成AIを使ったAI駆動開発経験。マネージャー以上はSalesforce Core製品の知識と実装経験。",
+      "requirements_en": "Ability to translate client issues into business, data and system requirements, AI-driven development experience with generative AI, and Salesforce implementation experience for managers.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=785"
+    },
+    {
+      "slug": "deloitte",
+      "title": "Modern Engineering プラットフォームアーキテクチャー",
+      "title_en": "Operations Industry and Domain Solutions, Modern Engineering",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "エンタープライズ向けシステム開発・導入・コンサルティングのデリバリー経験、クラウド・API・アジャイル・DevOpsの知識、ハンズオンの技術スキル。",
+      "requirements_en": "Enterprise system development, implementation or consulting delivery experience, knowledge of cloud, APIs, agile and DevOps, and hands-on technical skills.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=342"
+    },
+    {
+      "slug": "deloitte",
+      "title": "Forward Deployed Engineer ServiceNow領域",
+      "title_en": "Forward Deployed Engineer, ServiceNow",
+      "location": "東京都・大阪市等",
+      "salary": "未取得",
+      "requirements": "顧客現場で課題を業務・データ・システム要件へ翻訳できること、生成AIを使ったAI駆動開発経験。マネージャー以上はServiceNowを活用した業務変革・設計・導入・実装経験。",
+      "requirements_en": "Ability to translate client issues into business, data and system requirements, AI-driven development experience, and ServiceNow transformation and implementation experience for managers.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=777"
+    },
+    {
+      "slug": "deloitte",
+      "title": "テクノロジー戦略＆変革支援 コンサルタント",
+      "title_en": "Technology Strategy and Transformation Consultant",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "クリティカルシンキング、プレゼンスキル、ビジネスレベルの英語力、IT・デジタルへの強み。個別職種ではデジタル・AI戦略やIT・DXアドバイザリー等の実務経験3年以上。",
+      "requirements_en": "Critical thinking, presentation skills, business-level English and IT or digital strength. Specific roles need 3+ years in digital or AI strategy or IT and DX advisory.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=254"
+    },
+    {
+      "slug": "deloitte",
+      "title": "Engineering クラウド戦略・インテグレーション",
+      "title_en": "Engineering, Cloud Strategy and Integration",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "クラウド戦略・アーキテクチャー設計、プロジェクト・プログラム管理、システム開発、ソリューション企画・導入のいずれかに関する知見・経験。",
+      "requirements_en": "Experience in cloud strategy or architecture design, project or program management, system development, or solution planning and implementation.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=585"
+    },
+    {
+      "slug": "deloitte",
+      "title": "組織・人材変革コンサルタント",
+      "title_en": "Organization and Work Transformation Consultant",
+      "location": "東京都・大阪市・福岡市",
+      "salary": "未取得",
+      "requirements": "組織・人事変革への関心と協働志向。マネージャークラスは組織・人材マネジメント変革のプロジェクトマネジメント経験。",
+      "requirements_en": "Interest in organization and HR transformation and collaboration. Manager class needs project management experience in organization and talent management transformation.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=664"
+    },
+    {
+      "slug": "deloitte",
+      "title": "GPS Digital 公共×Digitalコンサルタント",
+      "title_en": "GPS Digital Consultant",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "コンサルティング企業、システム関連企業、自治体・中央官庁等のいずれかで3年以上の業務経験。",
+      "requirements_en": "3+ years at a consulting firm, system company, or government agency such as a municipality or central ministry.",
+      "url": "https://pgst02.jposting.net/u/job.phtml?job_code=544"
+    },
+    {
+      "slug": "pwc",
+      "title": "金融業界コンサルタント Finance＆EPM・Risk＆Regulation",
+      "title_en": "Financial Services Consultant, Finance and EPM / Risk and Regulation",
+      "location": "東京都・大阪市",
+      "salary": "未取得",
+      "requirements": "グローバル・グループ会計システムや経営管理・BI・GRCシステムの構想・導入経験、金融機関での管理会計実務、金融商品の理解のいずれか。",
+      "requirements_en": "Experience planning or implementing global accounting, management, BI or GRC systems, management accounting at a financial institution, or understanding of financial products.",
+      "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0C5F00001qB9UkUAK"
+    },
+    {
+      "slug": "pwc",
+      "title": "テクノロジー業界コンサルタント TMT-Tech",
+      "title_en": "Technology Industry Consultant, TMT-Tech",
+      "location": "東京都・大阪市",
+      "salary": "未取得",
+      "requirements": "マネジャー〜シニアマネジャーは4年制大学卒業以上、テクノロジー業界で経営企画・事業開発・営業企画・ITシステム導入をリードした経験、コンサルティング実務またはマネジメント経験。",
+      "requirements_en": "Managers and senior managers need a bachelor's degree, experience leading corporate planning, business development, sales planning or IT implementation in technology, and consulting or management experience.",
+      "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0C5F000011ZX1oUAG"
+    },
+    {
+      "slug": "pwc",
+      "title": "AI×Salesforceコンサルタント FOX",
+      "title_en": "AI and Salesforce Consultant, FOX",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "業務改革・構想策定、CRM・顧客接点領域の変革推進、システム導入上流推進のいずれかの経験。Salesforceの基本理解または業務アプリ導入経験。",
+      "requirements_en": "Experience in business reform and planning, CRM transformation, or upstream system implementation, plus basic Salesforce understanding or business application implementation experience.",
+      "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0CQ90000CNs2KnMQJ"
+    },
+    {
+      "slug": "pwc",
+      "title": "調達・購買コンサルタント Supply Management CoE",
+      "title_en": "Procurement Consultant, Supply Management CoE",
+      "location": "東京都・名古屋市・大阪市",
+      "salary": "未取得",
+      "requirements": "学士号以上、調達業務改革コンサルティング、またはAriba・Coupa等の調達関連システム導入の構想策定・要件定義経験。サプライチェーンや調達・購買領域の知識。",
+      "requirements_en": "Bachelor's degree or equivalent, procurement reform consulting or planning and requirements experience for procurement systems such as Ariba or Coupa, and supply chain or procurement knowledge.",
+      "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0CQ900007xskpIMAQ"
+    },
+    {
+      "slug": "pwc",
+      "title": "製造業コンサルタント 産業機械・ロボット・建機等",
+      "title_en": "Manufacturing Consultant",
+      "location": "東京都・名古屋市・大阪市・福岡市",
+      "salary": "未取得",
+      "requirements": "製造業向けコンサルティング、産業機械・重工・エンジニアリング業界での改革プロジェクト、設計開発・原価管理・生産管理・購買・IT戦略等の経験、またはERP等のシステム導入経験。",
+      "requirements_en": "Manufacturing consulting, transformation projects in industrial machinery or heavy industry, experience in design, cost, production, procurement or IT strategy, or ERP implementation experience.",
+      "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0CQ900004AICpMMAX"
+    },
+    {
+      "slug": "pwc",
+      "title": "AIプロダクトエンジニア BX-AIF",
+      "title_en": "AI Product Engineer, BX-AIF",
+      "location": "東京都・名古屋市・大阪市・福岡市",
+      "salary": "未取得",
+      "requirements": "クラウドを用いたアーキテクチャ設計含むプロダクト開発経験3年以上、React・Next.js開発経験3年以上、FastAPI等の開発経験3年以上、LLM活用アルゴリズム開発経験1年以上などのいずれか。",
+      "requirements_en": "One of 3+ years of cloud product development including architecture, React or Next.js development, FastAPI development, or 1+ year developing LLM-based algorithms.",
+      "url": "https://jobs.jp.pwc.com/recruit/pwcjapan/job/detail?job_code=a0CQ900007uGZ3cMAG"
+    },
+    {
+      "slug": "pwc",
+      "title": "金融アドバイザリー GRC",
+      "title_en": "Financial Advisory, GRC",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "ガバナンス・コンプライアンス・金融規制を中心とした金融機関向けアドバイザリーへの意欲。コンサルティングファームや大手金融機関での業務経験2〜3年以上などが歓迎。",
+      "requirements_en": "Strong interest in advisory for financial institutions on governance, compliance and financial regulation. Experience at a consulting firm or major financial institution is preferred.",
+      "url": "https://jobs.jp.pwc.com/recruit/assurance/job/detail?job_code=a0CQ90000EgR5jEMQS"
+    },
+    {
+      "slug": "pwc",
+      "title": "グローバル・リスクマネジメント・コンサルタント GRC",
+      "title_en": "Global Risk Management Consultant, GRC",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "大手コンサルティング会社・監査法人等での業務経験3年程度以上、または国内大手・グローバル企業での業務経験5年程度以上。ガバナンス・リスク管理・コンプライアンス・内部監査等の知識・経験。",
+      "requirements_en": "Around 3+ years at a major consulting firm or audit firm, or 5+ years at a large domestic or global company, with governance, risk, compliance or internal audit experience.",
+      "url": "https://jobs.jp.pwc.com/recruit/assurance/job/detail?job_code=a0CQ90000EgNnp5MQC"
+    },
+    {
+      "slug": "pwc",
+      "title": "フィナンシャルクライム対策アドバイザリー GRC",
+      "title_en": "Financial Crime Advisory, GRC",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "大手金融機関の企画・市場・リスク管理・コンプライアンス部門等の経験、金融機関向けコンサルティングをリードした経験、システムベンダーでのPM経験、法規制関連業務経験のいずれか。",
+      "requirements_en": "Experience in planning, markets, risk or compliance at a major financial institution, leading consulting for financial institutions, PM experience at a system vendor, or legal and regulatory work.",
+      "url": "https://jobs.jp.pwc.com/recruit/assurance/job/detail?job_code=a0C5F00001lQSrhUAG"
+    },
+    {
+      "slug": "pwc",
+      "title": "コーポレートガバナンス Governance",
+      "title_en": "Corporate Governance",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "会計士で内部統制・内部監査の経験者、または企業法務部でガバナンス整備経験者。英語は読み書きができる程度。",
+      "requirements_en": "Accountant with internal control or internal audit experience, or corporate legal experience building governance. English reading and writing ability.",
+      "url": "https://jobs.jp.pwc.com/recruit/advisory/job/detail?job_code=a0C5F00001ZiIVyUAN"
+    }
+  ],
+  "notes": {
+    "microsoft": "公式検索で東京勤務の中途求人を確認できた10件を採用。公式ページに年収表示がないため全件未取得。",
+    "google": "公式求人で東京勤務を確認できた10件を採用。公式ページに年収表示がないため全件未取得。",
+    "amazon": "公式求人で東京勤務を確認できた9件を採用。掲載終了が確認できた求人は除外。公式ページに年収表示がないため全件未取得。",
+    "deloitte": "公式応募職種ページで東京勤務を含む10件を採用。公式ページに年収表示がないため全件未取得。",
+    "pwc": "公式求人で東京勤務を含む10件を採用。説明会案内と福岡のみの求人は除外。公式ページに年収表示がないため全件未取得。"
+  }
+}

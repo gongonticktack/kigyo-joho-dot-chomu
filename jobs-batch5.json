@@ -1,0 +1,411 @@
+{
+  "jobs": [
+    {
+      "slug": "fujisoft",
+      "title": "首都圏 データベースエンジニア",
+      "title_en": "Database Engineer, Tokyo metropolitan area",
+      "location": "神奈川県横浜市 関内オフィス",
+      "salary": "450万円～741万円",
+      "requirements": "Linuxシステム管理、DB提案から構築・保守、OracleやSQL Server、MySQL、AWSデータベースサービス等の経験目安2年",
+      "requirements_en": "Linux system administration; database proposal, build and maintenance; about 2 years with Oracle, SQL Server, MySQL or AWS database services",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=3&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "slug": "fujisoft",
+      "title": "首都圏 インフラ設計・導入・構築・保守・運用エンジニア",
+      "title_en": "Infrastructure Design, Deployment, Build and Operations Engineer",
+      "location": "神奈川県横浜市 関内オフィス・東京都 汐留オフィス",
+      "salary": "450万円～741万円",
+      "requirements": "Linuxシステム管理、AWSやAzure、GCP等のクラウド設計・構築・運用経験目安2年",
+      "requirements_en": "Linux system administration and about 2 years designing, building and operating AWS, Azure or GCP cloud platforms",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=3&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "slug": "fujisoft",
+      "title": "桜木町・都内 通信ネットワークエンジニア",
+      "title_en": "Telecommunications Network Engineer",
+      "location": "神奈川県横浜市 桜木町本社・東京都 汐留ANNEXオフィス",
+      "salary": "450万円～741万円",
+      "requirements": "5GやLTEの評価・検証、基地局・無線通信・通信プロトコル、またはネットワーク設計・構築のいずれかの経験",
+      "requirements_en": "Experience in 5G or LTE evaluation, base station or wireless communications, communications protocols, or network design and build",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=3&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "slug": "fujisoft",
+      "title": "都内 インフラスペシャリスト",
+      "title_en": "Infrastructure Specialist, Tokyo",
+      "location": "東京都 汐留オフィス",
+      "salary": "450万円～741万円",
+      "requirements": "Microsoft 365、Azure、AWS、ネットワーク、オンプレミスのいずれかの環境設計・構築・運用設計経験3年以上",
+      "requirements_en": "3+ years designing, building or operating Microsoft 365, Azure, AWS, network or on-premises environments",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=3&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "slug": "fujisoft",
+      "title": "首都圏 インフラ設計・導入・構築・保守・運用リードエンジニア",
+      "title_en": "Lead Infrastructure Engineer, Tokyo metropolitan area",
+      "location": "神奈川県横浜市 関内オフィス",
+      "salary": "450万円～741万円",
+      "requirements": "コンシューマ向けサイト開発運用、Linuxシステム管理、大規模サイトのネットワーク運用保守、ECサイト運用構築、クラウド設計・構築・運用経験目安5年",
+      "requirements_en": "Consumer site development and operations, Linux administration, large-site network operations, e-commerce operations, and about 5 years of cloud design, build and operations",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=3&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "slug": "fujisoft",
+      "title": "都内 Salesforce技術者",
+      "title_en": "Salesforce Engineer, Tokyo",
+      "location": "東京都 汐留オフィス",
+      "salary": "550万円～741万円",
+      "requirements": "Salesforceソリューション技術経験3年以上",
+      "requirements_en": "3+ years of Salesforce solution engineering experience",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=3&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "slug": "fujisoft",
+      "title": "都内 ノーコード・ローコード製品エンジニア",
+      "title_en": "No-code and Low-code Product Engineer, Tokyo",
+      "location": "東京都 汐留オフィス",
+      "salary": "550万円～741万円",
+      "requirements": "SmartDBやPegaを用いた開発経験3年以上",
+      "requirements_en": "3+ years developing with SmartDB or Pega",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=3&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "slug": "fujisoft",
+      "title": "桜木町 品質保証・テスト設計マネージャ／アナリスト",
+      "title_en": "Quality Assurance and Test Design Manager / Analyst, Sakuragicho",
+      "location": "神奈川県横浜市 桜木町本社",
+      "salary": "450万円～741万円",
+      "requirements": "業務系またはWeb系のテスト・品質関連業務経験、テスト設計経験4年以上、テスト作業を主業務とする希望",
+      "requirements_en": "Testing and quality experience for enterprise or web systems, 4+ years of test design, and a preference for test-focused work",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=3&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "slug": "shift",
+      "title": "AI駆動開発PM／開発",
+      "title_en": "AI-driven Development Project Manager / Developer",
+      "location": "東京都渋谷区",
+      "salary": "未取得",
+      "requirements": "AIエージェントを活用した開発プロジェクトの計画・進捗・品質・リスク管理、チームマネジメント、顧客との合意形成の経験",
+      "requirements_en": "Experience managing AI-agent development projects, teams, quality and risk, and building consensus with customers",
+      "url": "https://hrmos.co/pages/shiftinc/jobs"
+    },
+    {
+      "slug": "shift",
+      "title": "AI駆動開発エンジニア",
+      "title_en": "AI-driven Development Engineer",
+      "location": "東京都渋谷区",
+      "salary": "600万円～1,200万円",
+      "requirements": "AIエージェントを活用するシステム開発、モダナイゼーション、Webアプリケーションや基幹システム開発の経験",
+      "requirements_en": "Experience in system development with AI agents, modernization, web applications or core business systems",
+      "url": "https://hrmos.co/pages/shiftinc/jobs"
+    },
+    {
+      "slug": "shift",
+      "title": "インフラ・クラウドコンサルタント AI・DX開発部",
+      "title_en": "Infrastructure and Cloud Consultant, AI and DX Development",
+      "location": "東京都渋谷区",
+      "salary": "未取得",
+      "requirements": "インフラ基本設計・構築、サーバー・ネットワーク構築、マネジメント、ベンダーコントロールの経験",
+      "requirements_en": "Experience in infrastructure basic design and build, server and network build, management and vendor control",
+      "url": "https://hrmos.co/pages/shiftinc/jobs"
+    },
+    {
+      "slug": "shift",
+      "title": "サイバーセキュリティエンジニア セキュリティ・ネットワークサービス部",
+      "title_en": "Cybersecurity Engineer, Security and Network Services",
+      "location": "東京都渋谷区",
+      "salary": "600万円～1,580万円",
+      "requirements": "脅威分析・インシデント対応・リスク管理を含むセキュリティ知識、SIEM設計・構築・運用経験、インフラ・ミドルウェア・ネットワークの知識や経験",
+      "requirements_en": "Cybersecurity knowledge including threat analysis, incident response and risk management; SIEM design, build or operations; infrastructure, middleware or network knowledge",
+      "url": "https://hrmos.co/pages/shiftinc/jobs"
+    },
+    {
+      "slug": "shift",
+      "title": "ITコンサルタント",
+      "title_en": "IT Consultant",
+      "location": "東京都港区ほか",
+      "salary": "600万円～2,000万円",
+      "requirements": "システム開発プロジェクトのプロジェクトマネジメント経験、またはコンサルティングファームでのコンサルタント経験",
+      "requirements_en": "Project management experience in system development, or consulting experience at a consulting firm",
+      "url": "https://hrmos.co/pages/shiftinc/jobs"
+    },
+    {
+      "slug": "shift",
+      "title": "コンサルタント オープンポジション",
+      "title_en": "Consultant, Open Position",
+      "location": "東京都港区",
+      "salary": "600万円～2,500万円",
+      "requirements": "エンタープライズ顧客向けの課題抽出・分析、解決策提案、上流工程支援、プロジェクトマネジメントの経験",
+      "requirements_en": "Experience in issue analysis, solution proposals, upstream project support and project management for enterprise customers",
+      "url": "https://hrmos.co/pages/shiftinc/jobs"
+    },
+    {
+      "slug": "shift",
+      "title": "IT戦略企画コンサルタント",
+      "title_en": "IT Strategy Planning Consultant",
+      "location": "東京都",
+      "salary": "1,300万円～2,500万円",
+      "requirements": "コンサルティングファームでのマネージャー以上の経験、企画構想・ロードマップ策定・RFP策定・プロジェクト立上げ等の超上流工程経験",
+      "requirements_en": "Manager-level or above experience at a consulting firm and very upstream experience such as planning, roadmaps, RFPs and project launches",
+      "url": "https://hrmos.co/pages/shiftinc/jobs"
+    },
+    {
+      "slug": "shift",
+      "title": "開発エンジニア Web系・業務系システム開発",
+      "title_en": "Development Engineer, Web and Enterprise Systems",
+      "location": "東京都",
+      "salary": "500万円～790万円",
+      "requirements": "ソフトウェア開発経験2年以上",
+      "requirements_en": "2+ years of software development experience",
+      "url": "https://hrmos.co/pages/shiftinc/jobs"
+    },
+    {
+      "slug": "oracle-japan",
+      "title": "Infrastructure Lead – Cloud Native Architecture",
+      "title_en": "Infrastructure Lead – Cloud Native Architecture",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "インフラ・技術アーキテクチャ経験10年以上、クラウドネイティブアーキテクチャ経験3年以上、OCI等のパブリッククラウド、日英流暢",
+      "requirements_en": "10+ years in infrastructure and technical architecture, 3+ years in cloud-native architecture, OCI or public cloud experience, fluency in Japanese and English",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?location=United%20States&locationId=300000000149325"
+    },
+    {
+      "slug": "oracle-japan",
+      "title": "Principal Program Manager - Sovereign and Central Operations",
+      "title_en": "Principal Program Manager - Sovereign and Central Operations",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "技術プロジェクト・プログラムマネジメント経験8年以上、日本語ネイティブレベル、英語ビジネスレベル、関連学位または同等経験",
+      "requirements_en": "8+ years in technical project or program management, native-level Japanese, business-level English, and a relevant degree or equivalent experience",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?location=United%20States&locationId=300000000149325"
+    },
+    {
+      "slug": "oracle-japan",
+      "title": "BD and Strategic Partnership Lead – Japan and North Asia",
+      "title_en": "BD and Strategic Partnership Lead – Japan and North Asia",
+      "location": "日本",
+      "salary": "未取得",
+      "requirements": "戦略的事業開発・パートナーシップ・戦略アカウント管理・戦略コンサルティング等の経験8年以上、日英流暢",
+      "requirements_en": "8+ years in strategic business development, partnerships, strategic account management or strategy consulting, with fluency in Japanese and English",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?location=United%20States&locationId=300000000149325"
+    },
+    {
+      "slug": "oracle-japan",
+      "title": "Technical Operations Engineer 4",
+      "title_en": "Technical Operations Engineer 4",
+      "location": "日本",
+      "salary": "未取得",
+      "requirements": "日本語ネイティブレベル、英語ビジネスレベル、コンピュータサイエンス学位または同等経験、Linux・ネットワーク・ストレージ・仮想化の経験",
+      "requirements_en": "Native-level Japanese, business-level English, a computer science degree or equivalent, and experience with Linux, networking, storage and virtualization",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?location=United%20States&locationId=300000000149325"
+    },
+    {
+      "slug": "oracle-japan",
+      "title": "Senior Sales Representative - Java, Linux & Virtualization",
+      "title_en": "Senior Sales Representative - Java, Linux & Virtualization",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "日本でのB2B営業実績、エンタープライズソフトウェアやサブスクリプション、インフラ技術等の販売経験、学位または同等経験",
+      "requirements_en": "Proven B2B sales in Japan, experience selling enterprise software, subscriptions or infrastructure technology, and a degree or equivalent experience",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?location=United%20States&locationId=300000000149325"
+    },
+    {
+      "slug": "oracle-japan",
+      "title": "Country Business Development Leader – AI & GPU Cloud",
+      "title_en": "Country Business Development Leader – AI & GPU Cloud",
+      "location": "日本",
+      "salary": "未取得",
+      "requirements": "エンタープライズテクノロジー営業、クラウド営業、事業開発等の豊富な経験、OCIやAI・HPCワークロードの知見",
+      "requirements_en": "Extensive experience in enterprise technology sales, cloud sales or business development, with knowledge of OCI and AI or HPC workloads",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?location=United%20States&locationId=300000000149325"
+    },
+    {
+      "slug": "oracle-japan",
+      "title": "Business Development Consultant - AI & GPU Cloud Sales",
+      "title_en": "Business Development Consultant - AI & GPU Cloud Sales",
+      "location": "日本",
+      "salary": "未取得",
+      "requirements": "エンタープライズIT営業、クラウド営業、事業開発の経験、日本語流暢、英語プロフェッショナルレベル",
+      "requirements_en": "Experience in enterprise IT sales, cloud sales or business development, fluent Japanese and professional English",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?location=United%20States&locationId=300000000149325"
+    },
+    {
+      "slug": "oracle-japan",
+      "title": "Principal Sales Consultant - MySQL",
+      "title_en": "Principal Sales Consultant - MySQL",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "MySQL等の技術プリセールス、顧客向けプレゼンテーション・デモ・ベンチマーク、複雑な商談の技術リード経験",
+      "requirements_en": "Technical presales experience for MySQL or similar products, customer presentations, demonstrations and benchmarks, and leading complex sales opportunities",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?location=United%20States&locationId=300000000149325"
+    },
+    {
+      "slug": "sap-japan",
+      "title": "Client Delivery Manager in Japan",
+      "title_en": "Client Delivery Manager in Japan",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "コンサルティング・サポート・サービスデリバリー経験、SAP S/4HANA Cloud Private EditionやRISE with SAPの知識、主要クラウドの基礎知識、日本語ネイティブレベルと英語ビジネスレベル",
+      "requirements_en": "Consulting, support or service delivery experience; knowledge of SAP S/4HANA Cloud Private Edition and RISE with SAP; foundational major-cloud knowledge; native Japanese and business English",
+      "url": "https://jobs.sap.com/en/jobs/744000161206671/client-delivery-manager-in-japan/"
+    },
+    {
+      "slug": "sap-japan",
+      "title": "Senior Account Executive",
+      "title_en": "Senior Account Executive",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "日本の中堅市場向けクラウド売上成長を担うシニア営業経験、顧客戦略策定と経営層対応、日本語流暢",
+      "requirements_en": "Senior sales experience driving cloud revenue in Japan mid-market, customer strategy and executive engagement, fluent Japanese",
+      "url": "http://jobs.sap.com/en/jobs/744000163821570/senior-account-executive/"
+    },
+    {
+      "slug": "sap-japan",
+      "title": "Account Executive - Corporate Strategic Sales",
+      "title_en": "Account Executive - Corporate Strategic Sales",
+      "location": "東京都千代田区",
+      "salary": "未取得",
+      "requirements": "エンタープライズIT営業、ERPや業務アプリケーション営業、クラウドソリューション営業の経験、英語読み書きビジネスレベル",
+      "requirements_en": "Enterprise IT sales, ERP or business application sales, cloud solution sales, and business-level English reading and writing",
+      "url": "http://jobs.sap.com/en/jobs/744000163633829/account-executive-corporate-strategic-sales/"
+    },
+    {
+      "slug": "sap-japan",
+      "title": "Senior Consultant, Defense & Security",
+      "title_en": "Senior Consultant, Defense & Security",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "防衛・公共分野でのSAPソリューション導入コンサルティング、SAP Defense & SecurityまたはSAP LogisticsとOrganization Managementの知見、日英ビジネス流暢",
+      "requirements_en": "SAP solution delivery consulting for defense or public sector, SAP Defense & Security or SAP Logistics with Organization Management, business fluency in Japanese and English",
+      "url": "http://jobs.sap.com/en/jobs/744000162651959/senior-consultant-defense-security-public-services-global-practice/"
+    },
+    {
+      "slug": "sap-japan",
+      "title": "Principal Consultant, Defense & Security",
+      "title_en": "Principal Consultant, Defense & Security",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "防衛・公共分野の業務プロセスと複雑なSAPソリューションアーキテクチャ案件のリード経験、日英ビジネス流暢",
+      "requirements_en": "Deep defense and public-sector process expertise, leading complex SAP solution architecture engagements, business fluency in Japanese and English",
+      "url": "http://jobs.sap.com/en/jobs/744000162651469/principal-consultant-defense-security-public-services-global-practice/"
+    },
+    {
+      "slug": "sap-japan",
+      "title": "Talent Discovery Recruiting Specialist",
+      "title_en": "Talent Discovery Recruiting Specialist",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "フルサイクル採用経験、事業ステークホルダーとの連携、採用データ活用、日本語流暢と英語ビジネスレベル",
+      "requirements_en": "Full-cycle recruiting experience, stakeholder partnering, use of recruitment data, fluent Japanese and business-level English",
+      "url": "http://jobs.sap.com/en/jobs/744000163777756/talent-discovery-recruiting-specialist/"
+    },
+    {
+      "slug": "sap-japan",
+      "title": "Services Sales Expert - AI Expertise",
+      "title_en": "Services Sales Expert - AI Expertise",
+      "location": "日本",
+      "salary": "未取得",
+      "requirements": "複雑なエンタープライズサービス営業で10年以上の実績、大規模戦略アカウントの獲得・拡大、日本語流暢と英語ビジネスレベル",
+      "requirements_en": "10+ years of success in complex enterprise services sales, winning and growing large strategic accounts, fluent Japanese and business-level English",
+      "url": "http://jobs.sap.com/en/jobs/744000161721200/services-sales-expert-ai-expertise/"
+    },
+    {
+      "slug": "sap-japan",
+      "title": "Partner Management Senior Specialist - AI Expertise",
+      "title_en": "Partner Management Senior Specialist - AI Expertise",
+      "location": "日本",
+      "salary": "未取得",
+      "requirements": "パートナー関係のエンドツーエンド管理、複数年事業計画策定、アカウント戦略、日本語ネイティブ相当と英語ビジネスレベル",
+      "requirements_en": "End-to-end partner relationship management, multi-year business planning, account strategy, near-native Japanese and business-level English",
+      "url": "http://jobs.sap.com/en/jobs/744000162476235/partner-management-senior-specialist-ai-expertise/"
+    },
+    {
+      "slug": "salesforce-japan",
+      "title": "Engagement Manager, Financial Services",
+      "title_en": "Engagement Manager, Financial Services",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "コンサルティングサービスデリバリー経験10年以上、金融業界のビジネスやテクノロジー経験、AI・Agent基盤やIT技術・プロジェクトマネジメントの知識",
+      "requirements_en": "10+ years delivering consulting services, financial services business or technology experience, knowledge of AI and agent platforms, IT and project management",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Engagement-Manager--Financial-Services_JR370061-1"
+    },
+    {
+      "slug": "salesforce-japan",
+      "title": "Operations Manager - Product Comm. & Lifecycle",
+      "title_en": "Operations Manager - Product Comm. & Lifecycle",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "Salesforce導入・運用サポート経験3年以上、PM・PMO経験3年以上、日本語流暢、英語ビジネスレベル、AI活用経験",
+      "requirements_en": "3+ years supporting Salesforce implementation and operations, 3+ years in PM or PMO, fluent Japanese, business English, experience using AI at work",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Operations-Manager_JR370594"
+    },
+    {
+      "slug": "salesforce-japan",
+      "title": "Engagement Manager - Manufacturing",
+      "title_en": "Engagement Manager - Manufacturing",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "コンサルティングサービスデリバリー経験6年以上、プリセールスと大規模実装スコーピング経験3年以上、エンタープライズPM経験3年以上",
+      "requirements_en": "6+ years delivering consulting services, 3+ years in presales and scoping large implementations, 3+ years in enterprise project or program management",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Engagement-Manager---Manufacturing_JR371716-1"
+    },
+    {
+      "slug": "salesforce-japan",
+      "title": "Senior Employee Recruiter",
+      "title_en": "Senior Employee Recruiter",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "IT業界等でのフルサイクル採用経験3年超、日本語コミュニケーション、韓国語と英語ビジネスレベル",
+      "requirements_en": "Over 3 years of full-cycle recruiting in IT or related fields, strong Japanese communication, business-level Korean and English",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327"
+    },
+    {
+      "slug": "salesforce-japan",
+      "title": "Forward Deployed Engineer",
+      "title_en": "Forward Deployed Engineer",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "本番ソリューションのエンドツーエンドデリバリー経験5年以上、JavaScriptやJava、Python、Apex等の習熟、AI・LLMソリューション構築経験、日英流暢",
+      "requirements_en": "5+ years delivering production solutions end to end, proficiency in JavaScript, Java, Python or Apex, AI and LLM solution experience, fluency in Japanese and English",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047"
+    },
+    {
+      "slug": "salesforce-japan",
+      "title": "Account Executive, Commercial Sales - SB/GRB",
+      "title_en": "Account Executive, Commercial Sales - SB/GRB",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "法人営業経験3年以上、個人目標を持つ営業経験、新規開拓経験",
+      "requirements_en": "3+ years of B2B sales, experience carrying an individual target, and new business development experience",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Account-Executive--Commercial-Sales--GRB-_JR325655"
+    },
+    {
+      "slug": "salesforce-japan",
+      "title": "Account Executive, General Business Sales - BTC",
+      "title_en": "Account Executive, General Business Sales - BTC",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "テック業界での法人営業経験5年以上、個人目標を持つ営業経験、新規開拓経験",
+      "requirements_en": "5+ years of B2B sales in technology, experience carrying an individual target, and new business development experience",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Account-Executive--General-Business-Sales--BTC--2_JR366700"
+    },
+    {
+      "slug": "salesforce-japan",
+      "title": "Technical Architect - MuleSoft",
+      "title_en": "Technical Architect - MuleSoft",
+      "location": "東京都",
+      "salary": "未取得",
+      "requirements": "統合チームリードとソリューションアーキテクチャ経験、MuleSoft等の統合やAPI管理の経験、日本語高レベルと英語ビジネスレベル",
+      "requirements_en": "Experience leading integration teams and architecting solutions, MuleSoft or similar integration and API management experience, high-level Japanese and business English",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo---Remote/Technical-Architect---MuleSoft_JR373209"
+    }
+  ],
+  "notes": {
+    "fujisoft": "公式AXOL一覧ページ3に掲載された関東求人8件を採用。取得テキストでは個別求人リンクが露出せず、一覧URLを記載。",
+    "shift": "公式HRMOS一覧の取得テキストは障がい者採用中心で、一般中途の個別URLが露出せず一覧URLを記載。求人内容と年収は公式求人を転載・集約した検索結果で確認できた範囲のみ記載し、未確認は未取得とした。",
+    "oracle-japan": "公式求人検索は取得テキストで米国一覧が返り、個別URLが露出せず公式検索URLを記載。勤務地が日本表記のみの求人は関東と断定せず日本とした。年収は公式求人で確認できず未取得。",
+    "sap-japan": "公式SAP Careers個別求人8件。うち2件は勤務地が日本表記のみで関東と断定せず日本とした。年収は掲載なく未取得。",
+    "salesforce-japan": "公式Workday個別求人8件、全て東京。年収は掲載なく未取得。"
+  }
+}

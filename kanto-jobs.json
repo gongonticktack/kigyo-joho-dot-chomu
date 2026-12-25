@@ -1,0 +1,104 @@
+{
+  "jobs": [
+    {
+      "location": "豊洲本社（東京都江東区豊洲）",
+      "requirements": "必須：①Palo Alto社製品を使用したネットワーク維持管理経験3年以上、②Cisco社製品を使用したネットワーク維持管理経験3年以上、③ネットワークインテグレーション経験3年以上（製品不問）のいずれか1つ以上。歓迎：CiscoやPalo Altoの認定資格保有者。",
+      "requirements_en": "Required: at least one of (1) 3+ years network maintenance using Palo Alto products, (2) 3+ years network maintenance using Cisco products, or (3) 3+ years network integration experience (any vendor). Preferred: Cisco or Palo Alto certifications.",
+      "salary": "未取得",
+      "slug": "scsk",
+      "title": "大手商社向け大規模ネットワークインフラ構築・維持管理＜0654ITIS＞",
+      "title_en": "Large-Scale Network Infrastructure Build and Maintenance for a Major Trading Company <0654ITIS>",
+      "url": "https://hrmos.co/pages/scsk-recruit/jobs/0654"
+    },
+    {
+      "location": "首都圏",
+      "requirements": "インフラエンジニア（設計・構築・運用管理）の経験がある方、または業務システムの上流（企画・要件定義・設計）の経験がある方。業務は社内システムITインフラ構築（サーバー、ネットワーク、セキュリティ）および運用支援、もしくは社内業務システム開発の要件定義および運用・保守。",
+      "requirements_en": "Experience as an infrastructure engineer (design, build, operations management) or upstream business-system experience (planning, requirements definition, design). Work covers internal IT infrastructure build (servers, network, security) and operations support, or requirements definition, operations and maintenance for internal business systems.",
+      "salary": "未取得",
+      "slug": "otsuka-shokai",
+      "title": "社内SE",
+      "title_en": "Internal Systems Engineer (Corporate IT)",
+      "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/category-se.html"
+    },
+    {
+      "location": "東京都江東区豊洲2-2-1 豊洲ベイサイドクロスタワー",
+      "requirements": "法人営業で新規顧客開拓または既存顧客内の新領域開拓を主導し受注につなげた経験、5～10億円クラスの投資を伴うITシステム案件の提案・商談推進経験、顧客の部長層以上の意思決定者への課題整理から提案・交渉・合意形成を主導した経験、営業組織・チームを率い目標・案件管理とメンバー育成を推進した経験。",
+      "requirements_en": "Corporate sales experience leading new-customer or new-area development to orders; proposal/deal experience for IT system projects with ¥500M-1B investment; leading issue framing, proposals, negotiation and consensus with customer executives at department-head level or above; leading a sales team with target/deal management and member development.",
+      "salary": "未取得",
+      "slug": "tis",
+      "title": "【産公営-013-26】【産業公共営業統括部】【営業マネージャー】モダナイゼーションサービス（Xenlon）の既存顧客内新領域/新規顧客開拓営業職（東京）",
+      "title_en": "[Sales Manager] Modernization Service (Xenlon) New-Area / New-Customer Sales (Tokyo)",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26202050013"
+    },
+    {
+      "location": "東京都江東区豊洲2-2-1 豊洲ベイサイドクロスタワー（他に大阪府大阪市北区堂島浜1-2-1 新ダイビル、希望勤務地を最大限考慮）",
+      "requirements": "必須：AIまたは量子コンピューティングの基礎知識（技術動向や業界のビジネス概要を理解していること）、挑戦意欲が高く変化を楽しめる方。歓迎：量子アルゴリズムの開発・応用スキル、または生成AI・SLM等の先進的AI技術の実装・応用スキル、IT領域での実務経験（システム開発、データ分析など）または研究開発領域での研究経験（論文執筆、国際学会発表など）。",
+      "requirements_en": "Required: foundational knowledge of AI or quantum computing (technology trends and industry/business overview) and a strong appetite for challenge and change. Preferred: quantum algorithm development/application skills or implementation/application skills in advanced AI (generative AI, SLM, etc.); practical IT experience (system development, data analysis) or R&D research experience (papers, international conferences).",
+      "salary": "未取得",
+      "slug": "tis",
+      "title": "【技術本-006-26】【技術本部】【研究開発】次世代を担うAIまたは量子コンピューティング応用スペシャリスト候補",
+      "title_en": "[R&D] AI / Quantum Computing Applied Specialist Candidate",
+      "url": "https://hrmos.co/pages/tissaiyo/jobs/26100400006"
+    },
+    {
+      "location": "客先常駐（東京都江東区豊洲）",
+      "requirements": "必須：システムインフラの設計・構築経験3年以上、システム開発またはインフラ構築プロジェクトでのリーダー経験（チーム規模不問）。歓迎：金融機関向けシステムの開発・インフラ構築・保守経験、インフラ更改・移行・テスト計画/推進経験、営業店端末などクライアント環境の更改経験、顧客やパートナー企業との調整・プロジェクトマネジメント経験。",
+      "requirements_en": "Required: 3+ years system infrastructure design/build experience and leader experience in system development or infrastructure build projects (any team size). Preferred: financial-institution system development/infrastructure/maintenance, infrastructure renewal/migration/test planning, branch-terminal/client-environment renewal, and customer/partner coordination or project management.",
+      "salary": "未取得（公式記載は月給334,000円〜594,000円、残業代別途、賞与5.35ヵ月・2025年度実績）",
+      "slug": "biprogy",
+      "title": "(26EN-34)大規模金融機関向け営業店システム インフラエンジニア（基盤更改・端末更改）【PL候補】",
+      "title_en": "(26EN-34) Infrastructure Engineer for Large Financial Institution Branch Systems (Platform/Terminal Renewal) [PL Candidate]",
+      "url": "https://hrmos.co/pages/biprogy/jobs/26EN-34"
+    },
+    {
+      "location": "大宮オフィス（埼玉・大宮）",
+      "requirements": "必須：ソフトウェア開発経験2年以上。リーダー希望の場合はプロジェクトリーダーまたは準ずる役割での経験がある方。歓迎：顧客への提案活動経験、Webサービスの開発・運用経験、クラウド環境での開発・運用経験。開発言語はC/C++、Java、C#、PowerShell等。",
+      "requirements_en": "Required: 2+ years software development experience; leader applicants need project leader or equivalent experience. Preferred: customer proposal experience, web service development/operations, and cloud development/operations. Languages include C/C++, Java, C#, and PowerShell.",
+      "salary": "450万円～741万円",
+      "slug": "fujisoft",
+      "title": "【神奈川・東京・一部在宅勤務可】Webアプリ、Webサーバ開発エンジニア",
+      "title_en": "[Kanagawa/Tokyo, partial remote] Web Application / Web Server Development Engineer",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=2&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "location": "桜木町本社および関東周辺（東京・神奈川中心）",
+      "requirements": "必須：Webシステム開発経験5年以上、またはインフラエンジニアとしての設計・構築経験5年以上。加えてモバイル通信など通信サービスに関わる業務経験1年以上、要件定義・設計・開発/構築・試験など一連のシステム開発工程に携わった経験、PL・PMまたはテクニカルリーダーとしてプロジェクトをリードした経験。",
+      "requirements_en": "Required: 5+ years web system development or 5+ years infrastructure design/build experience, plus 1+ years in mobile/telecom services, experience across requirements/design/development-build/testing, and experience leading projects as PL/PM or technical leader.",
+      "salary": "550万円～741万円",
+      "slug": "fujisoft",
+      "title": "【東京・神奈川】Web・インフラエンジニア／通信キャリア向けシステム開発◆上流・PLPMへ／海外案件あり",
+      "title_en": "[Tokyo/Kanagawa] Web / Infrastructure Engineer for Telecom Carrier Systems, Upstream PL/PM Track, Overseas Projects",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=2&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "location": "桜木町本社（神奈川・横浜）、大宮オフィス（埼玉・大宮）",
+      "requirements": "必須：webアプリまたはサーバの開発経験、およびシステム開発経験5年以上（両方）。歓迎：AWSやAzure等クラウドを使用した環境構築または開発経験、クロスプラットフォーム環境での開発経験、スマホアプリや組込み環境等幅広い開発経験、アジャイル開発経験、チームマネジメント・リーダー経験、要件定義等の上流工程や提案経験。",
+      "requirements_en": "Required: both web application or server development experience and 5+ years system development experience. Preferred: AWS/Azure cloud build or development, cross-platform development, mobile/embedded development, agile, team management/leadership, and upstream requirements/proposal experience.",
+      "salary": "450万円～741万円",
+      "slug": "fujisoft",
+      "title": "【桜木町・都内・大宮】webアプリ、サーバ開発エンジニア",
+      "title_en": "[Sakuragicho/Tokyo/Omiya] Web Application / Server Development Engineer",
+      "url": "https://job.axol.jp/qd/c/fujisoft/job/pref?page=2&searchKey=9j0XcNstLtSopqwiKkveS"
+    },
+    {
+      "location": "THE LINKPILLAR 1 NORTH（東京都港区高輪）",
+      "requirements": "必須：業務要件定義・システム要件定義・基本設計などの上流工程をリードした経験（目安2年以上）、業務部門との折衝・合意形成の経験。歓迎：Operation Support System（OSS）の設計・開発・導入プロジェクト経験、通信系または業務システムの設計・開発経験、大規模システムの導入/リプレース経験、パブリッククラウド（OCI/AWS）でのアーキテクチャ設計・構築経験、ServiceNowやSalesforce、DatadogなどSaaSの導入・カスタマイズ経験、アジャイル開発経験。",
+      "requirements_en": "Required: experience leading upstream phases such as business/system requirements definition and basic design (about 2+ years) and negotiation/consensus-building with business departments. Preferred: OSS design/development/implementation, telecom or business-system design/development, large-scale system implementation/replacement, public cloud (OCI/AWS) architecture, SaaS implementation/customization (ServiceNow, Salesforce, Datadog), and agile development.",
+      "salary": "未取得",
+      "slug": "kddi",
+      "title": "TD301_次世代ネットワーク自動化プラットフォーム開発プロジェクトリーダー",
+      "title_en": "TD301 Project Leader, Next-Generation Network Automation Platform Development",
+      "url": "https://job.axol.jp/hy/c/kddi/job/detail/c9VjDSsSpzzig4PVg"
+    },
+    {
+      "location": "野村不動産市ヶ谷ビル（東京・市ヶ谷）、主な勤務地（上記以外）川崎ソリッドスクエア（神奈川・川崎）",
+      "requirements": "必須：システム要件定義や設計製造試験などの基本的な製造工程の実務経験、顧客/関係者との折衝・提案経験、課題整理および意思決定支援に資する論理的な思考力。歓迎：設計製造試験の各フェーズの工程管理の理解、プロジェクトマネジメントまたはリーダー経験、データ活用・DX推進・業務改革の経験、パブリッククラウド（特にAzure）に関する開発経験、ロジスティクスに関する業務理解。語学力はビジネス会話レベル、日本語はネイティブレベル希望。",
+      "requirements_en": "Required: practical experience in basic development processes such as system requirements definition and design/build/testing; negotiation/proposal experience with customers and stakeholders; logical thinking for issue structuring and decision support. Preferred: process management across design/build/test phases, project management or leadership, data utilization/DX/business reform, public cloud development (especially Azure), and logistics domain knowledge. Business-level English conversation and native-level Japanese preferred.",
+      "salary": "780万円～（年収7,800,000円～、職責に応じさらに高い処遇を設定）",
+      "slug": "fujitsu",
+      "title": "次期後方支援システム更改に関わるアプリケーション開発従事(1名募集)",
+      "title_en": "Application Development for Next-Generation Logistics Support System Renewal (1 position)",
+      "url": "https://www.jobs.global.fujitsu.com/job/%E6%AC%A1%E6%9C%9F%E5%BE%8C%E6%96%B9%E6%94%AF%E6%8F%B4%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%9B%B4%E6%94%B9%E3%81%AB%E9%96%A2%E3%82%8F%E3%82%8B%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%8B%E7%99%BA%E5%BE%93%E4%BA%8B%281%E5%90%8D%E5%8B%9F%E9%9B%86%29/15896-ja_JP/"
+    }
+  ]
+}
