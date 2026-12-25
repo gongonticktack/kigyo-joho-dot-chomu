@@ -186,9 +186,9 @@ function renderContent(){
       const official=cleanText(j.salary);
       const ref=(window.JOB_SALARY_REF||{})[j.url];
       if(official&&official!==t().notObtained&&official!=="未取得")
-        return `<div class="job-salary"><small>${t().salaryOfficial}</small><strong>${esc(official)}</strong></div>`;
+        return `<div class="job-salary"><small>${t().jobSalary}</small><strong>${esc(official)}</strong></div>`;
       if(ref&&ref.range)
-        return `<div class="job-salary ref"><small>${t().salaryRef}</small><strong>${esc(ref.range)}</strong><a class="salary-source" href="${esc(ref.source_url)}" target="_blank" rel="noopener">出典 ${esc(ref.source_name)} ↗</a></div>`;
+        return `<div class="job-salary"><small>${t().jobSalary}</small><strong>${esc(ref.range)}</strong><a class="salary-source" href="${esc(ref.source_url)}" target="_blank" rel="noopener">出典 ${esc(ref.source_name)} ↗</a></div>`;
       return `<div class="job-salary"><small>${t().jobSalary}</small><strong>${t().notObtained}</strong></div>`;
     };
     el.innerHTML=hero(c)+panel(t().jobs+" "+items.length+"件",items.length?`<div class="card-grid">${items.map(j=>
