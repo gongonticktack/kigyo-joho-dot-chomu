@@ -236,3 +236,5 @@ dialog{border-radius:34px;background:#f4fafd;box-shadow:var(--clay)}
 .job-salary.ref{background:linear-gradient(145deg,#fdf3e3,#f7e3c2);color:#6b4a12;border:2px dashed #d9a94e;box-shadow:inset 3px 3px 7px rgba(255,255,255,.5),inset -4px -4px 8px rgba(180,130,40,.25)}
 .job-salary.ref small{opacity:.9;font-weight:700}
 .salary-source{display:block;margin-top:4px;font-size:12px;font-weight:700;color:#8a5f14;text-decoration:underline}
+
+.brand-mark{object-fit:cover}

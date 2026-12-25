@@ -10,3 +10,6 @@
 !assets/*.png
 !assets/*.gif
 !shiba-gif.js
+!favicon.ico
+!favicon.png
+!apple-touch-icon.png

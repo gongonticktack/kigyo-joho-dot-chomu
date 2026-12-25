@@ -1,14 +1,14 @@
 let lang="ja"; try{lang=localStorage.getItem("kigyo-joho-lang")==="en"?"en":"ja";}catch(e){}
 const I18N={
  ja:{sort:"並び順",addCompany:"企業を追加",edit:"編集",search:"企業を検索",notObtained:"未取得",
-  tabs:{overview:"概要",business:"事業内容",press:"プレスリリース",jobs:"求人",hiring:"採用・働き方",tech:"技術・面接対策",compare:"30社比較",links:"公式リンク"},
+  tabs:{overview:"概要",business:"事業内容",press:"プレスリリース",jobs:"求人",hiring:"採用・働き方",tech:"技術・面接対策",compare:"43社比較",links:"公式リンク"},
   overview:"会社概要",financials:"業績・財務サマリ",hq:"本社",founded:"設立",employees:"従業員数",capital:"資本金",representative:"代表",listing:"上場区分",industry:"業界",
   business:"事業内容",press:"プレスリリース一覧",jobs:"求人一覧",hiring:"採用情報",workstyle:"働き方指標",avgSalary:"平均年収",overtime:"残業",paidLeave:"有給",
   tech:"技術スタック・開発環境",memo:"面接対策メモ",links:"公式リンク集",corporate:"コーポレート",recruit:"採用",ir:"IR",pressLink:"プレスリリース",
   sortSales:"売上順",sortName:"名前順",sortIndustry:"業界順",sortEmployees:"従業員数順",noData:"データがありません",source:"出典",
   psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る",revenue:"売上推移",profit:"営業利益推移",segments:"事業構成",highlights:"ポイント",kantoYes:"関東拠点あり",kantoNo:"関東拠点なし",detail:"詳しく読む",compareSalary:"平均年収 万円",compareOvertime:"月平均残業 時間",compareEmployees:"従業員数 人",compareNote:"年収・残業は公式値と二次集計が混在。詳細は各社ページ参照。",manYen:"万円",hours:"時間",jobSalary:"年収",jobReq:"必要条件",formal:"正式名称",salaryRef:"30代同職務の公開集計",salaryOfficial:"公式求人の年収"},
  en:{sort:"Sort",addCompany:"Add company",edit:"Edit",search:"Search companies",notObtained:"Not obtained",
-  tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",compare:"Compare 30",links:"Official links"},
+  tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",compare:"Compare 43",links:"Official links"},
   overview:"Company profile",financials:"Financial summary",hq:"Headquarters",founded:"Founded",employees:"Employees",capital:"Capital",representative:"Representative",listing:"Listing",industry:"Industry",
   business:"Business",press:"Press releases",jobs:"Job listings",hiring:"Hiring",workstyle:"Work-style indicators",avgSalary:"Average salary",overtime:"Overtime",paidLeave:"Paid leave",
   tech:"Tech stack / development environment",memo:"Interview preparation memo",links:"Official links",corporate:"Corporate",recruit:"Recruiting",ir:"IR",pressLink:"Press releases",
@@ -283,36 +283,56 @@ form.addEventListener("submit",async e=>{
 loadFromSupabase().then(render);
 render();
 
-/* --- shiba roamer: runs all over the viewport --- */
+/* --- shiba roamer: walk/dash/sidewalk/sit/paw/jump/lie, random states --- */
 (function(){
   const walker=document.querySelector(".shiba-walker");
   if(!walker||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
   const img=walker.querySelector("img");
-  if(window.SHIBA_GIF)img.src=window.SHIBA_GIF;
-  let x=40,y=innerHeight-140,vx=0,vy=0,tx=x,ty=y,speed=140,pauseUntil=0,last=performance.now(),facing=1;
-  function pickTarget(now){
-    const w=img.clientWidth||110,h=img.clientHeight||76;
+  const GIFS=window.SHIBA_GIFS||(window.SHIBA_GIF?{walk:window.SHIBA_GIF}:{});
+  let x=40,y=innerHeight-160,vx=0,vy=0,tx=x,ty=y,speed=140,state="walk",stateUntil=0,last=performance.now(),facing=1,jumpT=0;
+  function setGif(name){if(GIFS[name]&&img.dataset.state!==name){img.src=GIFS[name];img.dataset.state=name;}}
+  function pickTarget(){
+    const w=img.clientWidth||110,h=img.clientHeight||92;
     tx=Math.random()*Math.max(10,innerWidth-w-8);
     ty=Math.random()*Math.max(10,innerHeight-h-8);
-    speed=90+Math.random()*260; /* walk to dash */
-    if(Math.random()<0.22)pauseUntil=now+700+Math.random()*1800;
   }
-  pickTarget(performance.now());
+  function nextState(now){
+    const roll=Math.random();
+    if(roll<0.34){state="walk";speed=100+Math.random()*90;pickTarget();}
+    else if(roll<0.52){state="dash";speed=380+Math.random()*320;pickTarget();}
+    else if(roll<0.64){state="side";speed=70+Math.random()*50;tx=x+(Math.random()<0.5?-1:1)*(140+Math.random()*220);ty=y;}
+    else if(roll<0.76){state="sit";stateUntil=now+1800+Math.random()*2200;}
+    else if(roll<0.86){state="paw";stateUntil=now+1800+Math.random()*1800;}
+    else if(roll<0.94){state="jump";jumpT=0;stateUntil=now+900;pickTarget();}
+    else{state="lie";stateUntil=now+2600+Math.random()*3000;}
+    setGif(state==="side"?"walk":state);
+  }
+  nextState(performance.now());
   function frame(now){
     const dt=Math.min(0.05,(now-last)/1000);last=now;
-    if(now>=pauseUntil&&!document.hidden){
-      const dx=tx-x,dy=ty-y,dist=Math.hypot(dx,dy);
-      if(dist<14){pickTarget(now);}
-      else{
-        const want=dist<90?speed*Math.max(0.35,dist/90):speed;
-        vx+=(dx/dist*want-vx)*Math.min(1,dt*3.2);
-        vy+=(dy/dist*want-vy)*Math.min(1,dt*3.2);
-        x+=vx*dt;y+=vy*dt;
-        if(Math.abs(vx)>18)facing=vx>0?1:-1;
+    let bob=0,tilt=0;
+    if(!document.hidden){
+      if(state==="sit"||state==="paw"||state==="lie"){
+        vx*=0.85;vy*=0.85;
+        if(now>=stateUntil)nextState(now);
+      }else{
+        const dx=tx-x,dy=ty-y,dist=Math.hypot(dx,dy);
+        if(dist<16){nextState(now);}
+        else{
+          const want=dist<90?speed*Math.max(0.35,dist/90):speed;
+          const k=Math.min(1,dt*(state==="dash"?5:3.2));
+          vx+=(dx/dist*want-vx)*k;vy+=(dy/dist*want-vy)*k;
+          x+=vx*dt;y+=vy*dt;
+          if(Math.abs(vx)>18)facing=vx>0?1:-1;
+          if(state==="side")bob=Math.abs(Math.sin(now/90))*3;
+          if(state==="jump"){jumpT+=dt;bob=-Math.sin(Math.min(1,jumpT/0.9)*Math.PI)*70;if(now>=stateUntil)nextState(now);}
+          tilt=Math.max(-10,Math.min(10,vy*0.045))*facing;
+        }
       }
-    }else{vx*=0.9;vy*=0.9;}
-    const tilt=Math.max(-10,Math.min(10,vy*0.045))*facing;
-    walker.style.transform=`translate(${x}px,${y}px) scaleX(${facing}) rotate(${tilt}deg)`;
+    }
+    const w=img.clientWidth||110,h=img.clientHeight||92;
+    x=Math.max(0,Math.min(innerWidth-w,x));y=Math.max(0,Math.min(innerHeight-h,y));
+    walker.style.transform=`translate(${x}px,${y+bob}px) scaleX(${facing}) rotate(${tilt}deg)`;
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
