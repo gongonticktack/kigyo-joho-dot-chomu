@@ -3,4 +3,7 @@
 !styles.css
 !app.js
 !data.js
+!viz.js
 !favicon.svg
+!assets/
+!assets/*.svg

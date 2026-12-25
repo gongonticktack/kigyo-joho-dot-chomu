@@ -48,3 +48,7 @@ alter table public.company_research_press add column if not exists unique_approa
 alter table public.company_research_press add column if not exists unique_approach_en text;
 drop policy if exists "public update" on public.company_research_press;
 create policy "public update" on public.company_research_press for update using (true) with check (true);
+
+-- 2026-12-25 求人必要条件カラム（未実行。現状は viz.js の JOB_REQ で表示）
+alter table public.company_research_jobs add column if not exists requirements text;
+alter table public.company_research_jobs add column if not exists requirements_en text;

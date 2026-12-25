@@ -1,19 +1,19 @@
 let lang="ja"; try{lang=localStorage.getItem("kigyo-joho-lang")==="en"?"en":"ja";}catch(e){}
 const I18N={
  ja:{sort:"並び順",addCompany:"企業を追加",edit:"編集",search:"企業を検索",notObtained:"未取得",
-  tabs:{overview:"概要",business:"事業内容",press:"プレスリリース",jobs:"求人",hiring:"採用・働き方",tech:"技術・面接対策",links:"公式リンク"},
+  tabs:{overview:"概要",business:"事業内容",press:"プレスリリース",jobs:"求人",hiring:"採用・働き方",tech:"技術・面接対策",compare:"15社比較",links:"公式リンク"},
   overview:"会社概要",financials:"業績・財務サマリ",hq:"本社",founded:"設立",employees:"従業員数",capital:"資本金",representative:"代表",listing:"上場区分",industry:"業界",
   business:"事業内容",press:"プレスリリース一覧",jobs:"求人一覧",hiring:"採用情報",workstyle:"働き方指標",avgSalary:"平均年収",overtime:"残業",paidLeave:"有給",
   tech:"技術スタック・開発環境",memo:"面接対策メモ",links:"公式リンク集",corporate:"コーポレート",recruit:"採用",ir:"IR",pressLink:"プレスリリース",
   sortName:"名前順",sortIndustry:"業界順",sortEmployees:"従業員数順",noData:"データがありません",source:"出典",
-  psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る"},
+  psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る",revenue:"売上推移",profit:"営業利益推移",segments:"事業構成",highlights:"ポイント",nagoyaYes:"名古屋拠点あり",nagoyaNo:"名古屋拠点なし",detail:"詳しく読む",compareSalary:"平均年収（万円）",compareOvertime:"月平均残業（時間）",compareEmployees:"従業員数（人）",compareNote:"年収・残業は公式値と二次集計が混在。詳細は各社ページ参照。",manYen:"万円",hours:"時間",jobSalary:"年収",jobReq:"必要条件",careerOnly:"キャリア採用（中途）のみ"},
  en:{sort:"Sort",addCompany:"Add company",edit:"Edit",search:"Search companies",notObtained:"Not obtained",
-  tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",links:"Official links"},
+  tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",compare:"Compare 15",links:"Official links"},
   overview:"Company profile",financials:"Financial summary",hq:"Headquarters",founded:"Founded",employees:"Employees",capital:"Capital",representative:"Representative",listing:"Listing",industry:"Industry",
   business:"Business",press:"Press releases",jobs:"Job listings",hiring:"Hiring",workstyle:"Work-style indicators",avgSalary:"Average salary",overtime:"Overtime",paidLeave:"Paid leave",
   tech:"Tech stack / development environment",memo:"Interview preparation memo",links:"Official links",corporate:"Corporate",recruit:"Recruiting",ir:"IR",pressLink:"Press releases",
   sortName:"By name",sortIndustry:"By industry",sortEmployees:"By employees",noData:"No data",source:"Source",
-  psSummary:"Summary",psOutlook:"Outlook",psUnique:"Unique approach",psSource:"View official page"}
+  psSummary:"Summary",psOutlook:"Outlook",psUnique:"Unique approach",psSource:"View official page",revenue:"Revenue trend",profit:"Operating profit trend",segments:"Business mix",highlights:"Key points",nagoyaYes:"Nagoya office",nagoyaNo:"No Nagoya office",detail:"Read details",compareSalary:"Avg salary (¥10k)",compareOvertime:"Overtime (h/month)",compareEmployees:"Employees",compareNote:"Salary/overtime mix official and secondary data. See each company page.",manYen:"×¥10k",hours:"h",jobSalary:"Salary",jobReq:"Requirements",careerOnly:"Mid-career roles only"}
 };
 const t=()=>I18N[lang];
 const loc=(o,f)=>lang==="en"&&o[f+"_en"]?o[f+"_en"]:(o[f]||"");
@@ -58,47 +58,127 @@ function renderList(){
 function kv(label,value){return `<div class="kv"><small>${esc(label)}</small><strong>${esc(value||t().notObtained)}</strong></div>`;}
 function panel(title,body){return `<section class="panel"><h2>${esc(title)}</h2>${body}</section>`;}
 function textPanel(title,text){return panel(title,text?`<p>${esc(text)}</p>`:`<p class="empty">${t().notObtained}</p>`);}
+const viz=c=>(window.VIZ||{})[c.slug]||{};
+const COLORS=["#0f4c75","#3282b8","#7db9dd","#bbe1fa","#1b262c","#5b8db8"];
+const fmt=n=>Number(n).toLocaleString("ja-JP");
+function barChart(title,d,cls){
+  if(!d||!d.values||!d.values.length)return "";
+  const max=Math.max(...d.values.map(Math.abs));
+  const labels=lang==="en"&&d.labels_en?d.labels_en:d.labels;
+  const unit=lang==="en"&&d.unit_en?d.unit_en:d.unit;
+  return panel(title+"（"+unit+"）",`<div class="bars">${d.values.map((v,i)=>
+    `<div class="bar-row"><span>${esc(labels[i]||"")}</span><div class="bar-track"><div class="bar-fill ${cls||""}" style="width:${Math.max(3,Math.abs(v)/max*100)}%"></div></div><span class="bar-val">${fmt(v)}</span></div>`).join("")}</div>`);
+}
+function donut(title,segs){
+  if(!segs||!segs.length)return "";
+  const total=segs.reduce((a,s)=>a+s[1],0);let acc=0;const R=60,C=2*Math.PI*R;
+  const circles=segs.map((s,i)=>{const frac=s[1]/total;const el=`<circle cx="75" cy="75" r="${R}" fill="none" stroke="${COLORS[i%COLORS.length]}" stroke-width="26" stroke-dasharray="${frac*C} ${C}" stroke-dashoffset="${-acc*C}" transform="rotate(-90 75 75)"/>`;acc+=frac;return el;}).join("");
+  const legend=segs.map((s,i)=>`<span><i style="background:${COLORS[i%COLORS.length]}"></i>${esc(s[0])} <strong>${total>150?fmt(s[1]):s[1]+"%"}</strong></span>`).join("");
+  return panel(title,`<div class="donut-wrap"><svg class="donut" viewBox="0 0 150 150" role="img">${circles}</svg><div class="legend">${legend}</div></div>`);
+}
+function gauge(label,value,display,max){
+  if(value==null)return `<div class="gauge"><small>${esc(label)}</small><div class="big">${t().notObtained}</div></div>`;
+  return `<div class="gauge"><small>${esc(label)}</small><div class="big">${esc(display)}</div><div class="meter"><i style="width:${Math.min(100,value/max*100)}%"></i></div></div>`;
+}
+function fold(text){return text?`<details class="fold"><summary>${t().detail}</summary><p>${esc(text)}</p></details>`:"";}
+function hero(c){
+  const v=viz(c);if(!v.photo)return "";
+  const badge=v.nagoya?`<span class="badge nagoya">📍 ${t().nagoyaYes}：${esc(lang==="en"?v.nagoyaNote_en:v.nagoyaNote)}</span>`
+    :`<span class="badge no-nagoya">📍 ${t().nagoyaNo}</span>`;
+  return `<section class="hero"><img src="./${esc(v.photo)}" alt="${esc(loc(c,"name"))}">
+    <div class="hero-body"><div class="badges"><span class="badge">${esc(loc(c,"industry"))}</span>${badge}</div>
+    <h2>${esc(loc(c,"name"))}</h2><div class="photo-label">${esc(lang==="en"?v.photoLabel_en:v.photoLabel)}</div></div></section>`;
+}
+function statCards(c){
+  const v=viz(c);
+  const cards=[
+    [t().employees,v.employeesLabel?(lang==="en"?v.employeesLabel_en:v.employeesLabel):c.employees],
+    [t().avgSalary,v.salary?fmt(v.salary)+t().manYen:null],
+    [t().overtime,v.overtime?v.overtime+t().hours:null],
+    [t().paidLeave,v.paidLeave?v.paidLeave+"%":null],
+    [t().capital,c.capital],[t().founded,c.founded]
+  ].filter(([,x])=>x);
+  return `<div class="stat-grid">${cards.map(([l,x],i)=>`<div class="stat-card ${i%2?"alt":""}"><small>${esc(l)}</small><div class="big">${esc(x)}</div></div>`).join("")}</div>`;
+}
+function highlights(c){
+  const v=viz(c);const items=lang==="en"?v.highlights_en:v.highlights;
+  if(!items||!items.length)return "";
+  return panel(t().highlights,`<div class="highlight-grid">${items.map(h=>`<div class="highlight-card">${esc(h)}</div>`).join("")}</div>`);
+}
+const ICONS={
+ business:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>',
+ tech:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>',
+ memo:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+ hiring:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 15.3c1.6.7 2.7 2.2 3 4.7"/></svg>'};
+function iconCard(icon,title,text){
+  const first=(text||"").split("。")[0];
+  return `<div class="icon-card"><div class="ic">${ICONS[icon]||""}</div><h3>${esc(title)}</h3><p>${esc(first?first+"。":t().notObtained)}</p>${fold(text)}</div>`;
+}
+function comparePanel(title,key,unit){
+  const rows=companies.map(c=>({c,v:viz(c)[key]})).filter(r=>r.v!=null).sort((a,b)=>b.v-a.v);
+  const max=Math.max(...rows.map(r=>r.v));
+  return panel(title,rows.map(r=>`<div class="compare-row"><button type="button" data-goto="${esc(r.c.slug)}">${esc(loc(r.c,"name"))}</button><div class="bar-track"><div class="bar-fill" style="width:${Math.max(2,r.v/max*100)}%"></div></div><span class="bar-val">${fmt(r.v)}${unit}</span></div>`).join(""));
+}
 function renderContent(){
   const c=current(); if(!c){document.getElementById("content").innerHTML="";return;}
   document.getElementById("company-title").textContent=loc(c,"name");
   document.getElementById("company-subtitle").textContent=loc(c,"industry");
   const el=document.getElementById("content");
+  const v=viz(c);
   if(currentTab==="overview"){
-    el.innerHTML=panel(t().overview,`<div class="grid">
+    el.innerHTML=hero(c)+statCards(c)+highlights(c)
+      +`<div class="chart-grid">${barChart(t().revenue,v.revenue)}${barChart(t().profit,v.profit,"profit")}</div>`
+      +donut(t().segments,lang==="en"?v.segments_en:v.segments)
+      +panel(t().overview,`<div class="grid">
       ${kv(t().industry,loc(c,"industry"))}${kv(t().hq,c.hq)}${kv(t().founded,c.founded)}
       ${kv(t().employees,c.employees)}${kv(t().capital,c.capital)}${kv(t().representative,c.representative)}
       ${kv(t().listing,c.listing)}</div>`)
-      +textPanel(t().financials,loc(c,"financials"));
+      +panel(t().financials,fold(loc(c,"financials"))||`<p class="empty">${t().notObtained}</p>`);
   }else if(currentTab==="business"){
-    el.innerHTML=textPanel(t().business,loc(c,"business"));
+    el.innerHTML=hero(c)+highlights(c)+donut(t().segments,lang==="en"?v.segments_en:v.segments)
+      +`<div class="icon-cards">${iconCard("business",t().business,loc(c,"business"))}</div>`;
   }else if(currentTab==="press"){
     const items=c.press_releases||[];
-    el.innerHTML=panel(t().press,items.length?`<div class="list">${items.map(p=>{
+    el.innerHTML=panel(t().press,items.length?`<div class="card-grid">${items.map(p=>{
       const sum=loc(p,"summary"),out=loc(p,"outlook"),uni=loc(p,"unique_approach");
-      const body=sum?`<div class="press-summary">
-        <p><span class="ps-label">${esc(t().psSummary)}</span>${esc(sum)}</p>
+      const body=sum?`<p><span class="ps-label">${esc(t().psSummary)}</span>${esc(sum)}</p>
         ${out?`<p><span class="ps-label ps-outlook">${esc(t().psOutlook)}</span>${esc(out)}</p>`:""}
-        ${uni?`<p><span class="ps-label ps-unique">${esc(t().psUnique)}</span>${esc(uni)}</p>`:""}
-        </div>`:`<div class="press-summary"><p class="empty">${esc(t().notObtained)}</p></div>`;
-      return `<div class="list-item"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(loc(p,"title"))}</a><div class="meta">${esc(p.date||"")}</div>${body}<a class="press-source" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t().psSource)} ↗</a></div>`;}).join("")}</div>`
+        ${uni?`<p><span class="ps-label ps-unique">${esc(t().psUnique)}</span>${esc(uni)}</p>`:""}`
+        :`<p class="empty">${esc(t().notObtained)}</p>`;
+      return `<article class="press-card">${v.photo?`<div class="thumb"><img src="./${esc(v.photo)}" alt=""><span class="date">${esc(p.date||"")}</span></div>`:""}
+        <div class="body"><h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(loc(p,"title"))}</a></h3>
+        <div class="press-summary">${body}</div>
+        <a class="press-source" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t().psSource)} ↗</a></div></article>`;}).join("")}</div>`
       :`<p class="empty">${t().noData}</p>`);
   }else if(currentTab==="jobs"){
     const items=c.jobs||[];
-    el.innerHTML=panel(t().jobs,items.length?`<div class="list">${items.map(j=>
-      `<div class="list-item"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(loc(j,"title"))}</a>
-       <div class="meta">${esc(j.location||"")}${j.salary?" ／ "+esc(j.salary):""}</div></div>`).join("")}</div>`
+    el.innerHTML=hero(c)+panel(t().jobs+"（"+t().careerOnly+"）",items.length?`<div class="card-grid">${items.map(j=>
+      `<article class="job-card"><h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(loc(j,"title"))}</a></h3>
+       <div class="job-salary"><small>${t().jobSalary}</small><strong>${esc(j.salary||t().notObtained)}</strong></div>
+       <div class="job-req"><small>${t().jobReq}</small><p>${esc(loc(j,"requirements")||loc((window.JOB_REQ||{})[j.url]||{},"requirements")||t().notObtained)}</p></div>
+       <div class="chips">${j.location?`<span class="chip">📍 ${esc(j.location)}</span>`:""}</div></article>`).join("")}</div>`
       :`<p class="empty">${t().noData}</p>`);
   }else if(currentTab==="hiring"){
-    el.innerHTML=panel(t().workstyle,`<div class="grid">${kv(t().avgSalary,c.avg_salary)}${kv(t().overtime,c.overtime)}${kv(t().paidLeave,c.paid_leave)}</div>`)
-      +textPanel(t().hiring,loc(c,"hiring"));
+    el.innerHTML=hero(c)+panel(t().workstyle,`<div class="gauge-grid">
+      ${gauge(t().avgSalary,v.salary,v.salary?fmt(v.salary)+t().manYen:"",1400)}
+      ${gauge(t().overtime,v.overtime,v.overtime?v.overtime+t().hours:"",50)}
+      ${gauge(t().paidLeave,v.paidLeave,v.paidLeave?v.paidLeave+"%":"",100)}</div>
+      <div class="grid" style="margin-top:14px">${kv(t().avgSalary,c.avg_salary)}${kv(t().overtime,c.overtime)}${kv(t().paidLeave,c.paid_leave)}</div>`)
+      +`<div class="icon-cards">${iconCard("hiring",t().hiring,loc(c,"hiring"))}</div>`;
   }else if(currentTab==="tech"){
-    el.innerHTML=textPanel(t().tech,loc(c,"tech_stack"))+textPanel(t().memo,loc(c,"interview_memo"));
+    el.innerHTML=hero(c)+`<div class="icon-cards">${iconCard("tech",t().tech,loc(c,"tech_stack"))}${iconCard("memo",t().memo,loc(c,"interview_memo"))}</div>`;
+  }else if(currentTab==="compare"){
+    el.innerHTML=comparePanel(t().compareSalary,"salary",t().manYen)
+      +comparePanel(t().compareOvertime,"overtime",t().hours)
+      +comparePanel(t().compareEmployees,"employees","")
+      +`<p class="empty">${esc(t().compareNote)}</p>`;
+    el.querySelectorAll("[data-goto]").forEach(b=>b.onclick=()=>{currentSlug=b.dataset.goto;currentTab="overview";render();});
   }else if(currentTab==="links"){
     const links=c.links||{};
     const cards=[["corporate",links.corporate],["recruit",links.recruit],["ir",links.ir],["pressLink",links.press]]
       .filter(([,u])=>u).map(([k,u])=>`<a class="link-card" href="${esc(u)}" target="_blank" rel="noopener">${esc(t()[k])}</a>`).join("");
     const sources=(c.sources||[]).map(u=>`<div class="list-item"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></div>`).join("");
-    el.innerHTML=panel(t().links,cards?`<div class="link-grid">${cards}</div>`:`<p class="empty">${t().noData}</p>`)
+    el.innerHTML=hero(c)+panel(t().links,cards?`<div class="link-grid">${cards}</div>`:`<p class="empty">${t().noData}</p>`)
       +(sources?panel(t().source,`<div class="list">${sources}</div>`):"");
   }
 }
