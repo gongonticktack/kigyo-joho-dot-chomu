@@ -238,3 +238,92 @@ dialog{border-radius:34px;background:#f4fafd;box-shadow:var(--clay)}
 .salary-source{display:block;margin-top:4px;font-size:12px;font-weight:700;color:#8a5f14;text-decoration:underline}
 
 .brand-mark{object-fit:cover}
+
+/* --- dark mode (always dark, matte clay) --- */
+/* Color Hunt #1B262C #0F4C75 #3282B8 #BBE1FA — dark-side tonal ramp */
+:root{color-scheme:dark;
+  --bg:#0a1218;--surface:#16222c;--surface-raised:#1d2c39;--surface-inset:#0d161f;
+  --text:#e8f1f7;--muted:#9db4c2;--border:rgba(187,225,250,.10);
+  --accent:#5db0e0;--accent-hover:#8fc9ec;
+  --clay-out:8px 10px 22px rgba(0,0,0,.50),-4px -4px 10px rgba(187,225,250,.045);
+  --clay-in:inset 3px 3px 7px rgba(255,255,255,.055),inset -5px -5px 10px rgba(0,0,0,.38);
+  --clay:var(--clay-out),var(--clay-in);
+  --clay-sm:5px 6px 13px rgba(0,0,0,.45),-3px -3px 7px rgba(187,225,250,.04),inset 2px 2px 5px rgba(255,255,255,.05),inset -4px -4px 8px rgba(0,0,0,.34)}
+body{background:linear-gradient(160deg,#08111a,#0e1a24 55%,#0a141e);color:var(--text)}
+.sidebar{background:linear-gradient(170deg,#14202a,#0c151d);box-shadow:12px 0 28px rgba(0,0,0,.55);color:#e8f1f7}
+.brand small{color:#7db9dd}
+.sort-label{color:#7db9dd}
+select,input[type=search]{background:#0a141c;color:#e8f1f7;box-shadow:inset 4px 4px 9px rgba(0,0,0,.65),inset -3px -3px 8px rgba(187,225,250,.07)}
+.company-button{color:#dbe9f2}
+.company-button:hover{background:#1d2c39}
+.company-button.active{background:linear-gradient(145deg,#2b74a6,#0f4c75);box-shadow:6px 6px 14px rgba(0,0,0,.5),inset 3px 3px 7px rgba(255,255,255,.14),inset -4px -4px 8px rgba(0,0,0,.35)}
+.company-button small,.company-rank{color:#8fc9ec}
+.add-button{background:linear-gradient(145deg,#3d90c4,#1d6a9e);color:#fff}
+.sidebar-bottom{color:#7db9dd}.sidebar-bottom strong{color:#e8f1f7}
+.eyebrow{color:#5db0e0}
+h1{color:#f2f8fc}
+.subtitle{color:var(--muted)}
+.lang-button,.edit-button{background:var(--surface-raised);color:var(--text);box-shadow:var(--clay-sm)}
+.lang-button:hover,.edit-button:hover{color:#fff}
+.tab{background:#182631;color:var(--muted);box-shadow:var(--clay-sm)}
+.tab.active{background:linear-gradient(145deg,#2b74a6,#0f4c75);color:#fff;box-shadow:6px 6px 14px rgba(0,0,0,.5),inset 3px 3px 7px rgba(255,255,255,.14),inset -4px -4px 8px rgba(0,0,0,.35)}
+.panel{background:var(--surface);box-shadow:var(--clay)}
+.panel h2{color:#cfe7f5}
+.panel p{color:#d7e5ee}
+.hero{box-shadow:10px 12px 26px rgba(0,0,0,.55)}
+.hero::after{background:linear-gradient(180deg,rgba(4,12,20,.18),rgba(4,12,20,.88))}
+.badge{background:rgba(10,22,33,.55);color:#e8f1f7;box-shadow:4px 4px 10px rgba(0,0,0,.45),inset 2px 2px 5px rgba(255,255,255,.12)}
+.badge.nagoya{background:linear-gradient(145deg,#2b74a6,#0f4c75)}
+.badge.no-nagoya{background:rgba(6,12,18,.7)}
+.stat-card{background:linear-gradient(145deg,#2b74a6,#0d4066);box-shadow:var(--clay-out),inset 5px 5px 11px rgba(255,255,255,.13),inset -6px -6px 12px rgba(0,0,0,.45)}
+.stat-card.alt{background:linear-gradient(145deg,#3c5262,#16222c)}
+.highlight-card{background:#1a2a38;color:#e2eef6;box-shadow:var(--clay-sm)}
+.kv{background:#1a2a38;box-shadow:var(--clay-sm)}
+.kv small{color:var(--muted)}.kv strong{color:#eef5fa}
+.bar-track,.meter{background:#0c1620;box-shadow:inset 3px 3px 7px rgba(0,0,0,.6),inset -3px -3px 7px rgba(187,225,250,.06)}
+.bar-fill{background:linear-gradient(90deg,#3282b8,#5db0e0);box-shadow:inset 2px 2px 5px rgba(255,255,255,.20),inset -3px -3px 6px rgba(0,0,0,.35)}
+.bar-fill.profit{background:linear-gradient(90deg,#7db9dd,#3282b8)}
+.meter i{background:linear-gradient(90deg,#3282b8,#7db9dd);box-shadow:inset 2px 2px 5px rgba(255,255,255,.20),inset -3px -3px 6px rgba(0,0,0,.35)}
+.bar-val{color:#cfe7f5}
+.legend{color:#d7e5ee}
+.gauge{background:#182631;box-shadow:var(--clay-sm)}
+.gauge small{color:var(--muted)}.gauge .big{color:#eef5fa}
+.icon-card{background:var(--surface);box-shadow:var(--clay)}
+.icon-card .ic{background:#1d3247;color:#8fc9ec;box-shadow:var(--clay-sm)}
+.icon-card h3{color:#eef5fa}.icon-card p{color:#c9dae6}
+.press-card{background:var(--surface);box-shadow:var(--clay)}
+.press-card h3 a{color:#eef5fa}
+.press-card .thumb{box-shadow:6px 6px 14px rgba(0,0,0,.5)}
+.press-card .thumb .date{background:rgba(6,16,26,.88)}
+.press-summary{color:#c9dae6}
+.press-summary .ps-label{background:#1d3247;color:#bfe0f4;box-shadow:3px 3px 7px rgba(0,0,0,.4),inset 2px 2px 4px rgba(255,255,255,.08)}
+.press-summary .ps-unique{background:#24425e;color:#d6ecfa}
+.press-summary .ps-outlook{background:#2b74a6;color:#fff}
+.press-source{color:#8fc9ec}
+.job-card{background:var(--surface);box-shadow:var(--clay)}
+.job-card h3 a{color:#eef5fa}
+.job-salary{background:linear-gradient(145deg,#2b74a6,#0d4066);box-shadow:inset 4px 4px 9px rgba(255,255,255,.13),inset -5px -5px 10px rgba(0,0,0,.45)}
+.job-req{background:#1a2a38;box-shadow:var(--clay-sm)}
+.job-req small{color:var(--muted)}.job-req p{color:#d7e5ee}
+.chip{background:#1d3247;color:#cfe7f5;box-shadow:var(--clay-sm)}
+.list-item{background:#182631;box-shadow:var(--clay-sm)}
+.list-item a{color:#8fc9ec}
+.list-item .meta{color:var(--muted)}
+.link-card{background:#182631;color:#8fc9ec;box-shadow:var(--clay-sm)}
+.link-card:hover{background:#1d3247;color:#cfe7f5}
+.empty{color:var(--muted)}
+.compare-row{color:#d7e5ee}
+.compare-row button{color:#eef5fa}
+details.fold summary{background:#1a2a38;color:#8fc9ec;box-shadow:var(--clay-sm)}
+.bullets li{background:rgba(50,130,184,.16);color:#d7e5ee}
+dialog{background:#16222c;color:var(--text);box-shadow:14px 16px 36px rgba(0,0,0,.65),inset 3px 3px 7px rgba(255,255,255,.05)}
+dialog::backdrop{background:rgba(2,6,10,.72)}
+.form-grid label{color:var(--muted)}
+.form-grid input,.form-grid textarea{background:#0d1822;color:#e8f1f7;box-shadow:inset 4px 4px 9px rgba(0,0,0,.6),inset -3px -3px 8px rgba(187,225,250,.06)}
+.form-actions button{background:#1d2c39;color:var(--text);border:0;box-shadow:var(--clay-sm)}
+.form-actions .primary{background:linear-gradient(145deg,#2b74a6,#0f4c75);color:#fff}
+.form-note{color:#8fc9ec}
+.job-salary.ref{background:linear-gradient(145deg,#2b74a6,#0d4066);color:#fff;border:0;box-shadow:inset 4px 4px 9px rgba(255,255,255,.13),inset -5px -5px 10px rgba(0,0,0,.45)}
+.salary-source{color:#bfe0f4}
+.shiba{filter:drop-shadow(4px 6px 9px rgba(0,0,0,.6))}
+::selection{background:#2b74a6;color:#fff}

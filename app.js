@@ -79,7 +79,7 @@ function kv(label,value){return `<div class="kv"><small>${esc(label)}</small><st
 function panel(title,body){return `<section class="panel"><h2>${esc(title)}</h2>${body}</section>`;}
 function textPanel(title,text){return panel(title,text?`<p>${esc(text)}</p>`:`<p class="empty">${t().notObtained}</p>`);}
 const viz=c=>(window.VIZ||{})[c.slug]||{};
-const COLORS=["#0f4c75","#3282b8","#7db9dd","#bbe1fa","#1b262c","#5b8db8"];
+const COLORS=["#3282b8","#7db9dd","#bbe1fa","#5b8db8","#4a9bcb","#9fd3f2"];
 const fmt=n=>Number(n).toLocaleString("ja-JP");
 function barChart(title,d,cls){
   if(!d||!d.values||!d.values.length)return "";
