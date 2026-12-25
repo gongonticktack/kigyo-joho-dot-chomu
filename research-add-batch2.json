@@ -1,0 +1,607 @@
+{
+  "companies": [
+    {
+      "slug": "nssol",
+      "name": "日鉄ソリューションズ株式会社",
+      "name_en": "NS Solutions Corporation",
+      "industry": "情報・通信業（SIer）",
+      "industry_en": "IT services (systems integrator)",
+      "hq": "東京都港区虎ノ門一丁目17番1号 虎ノ門ヒルズビジネスタワー",
+      "founded": "1980年10月1日",
+      "employees": "連結10,276名（単体4,102名、2026年3月期）",
+      "capital": "129億5,276万3,000円",
+      "representative": "代表取締役社長 玉置 和彦",
+      "listing": "東証プライム（2327）",
+      "business": "日本製鉄グループのユーザー系SIerで、単体従業員は4,102名と5,000名未満だが連結では10,276名（2026年3月期）と5,000名を大きく上回る。製鉄システムを50年以上支えてきた製造業の業務知見を核に、製造・鉄鋼、流通・プラットフォーマー、金融、官公庁・教育、通信など幅広い業界へコンサルティングから設計・開発・運用まで一貫提供する。2024年度の事業構成はビジネスソリューション約58％、コンサルティング＆デジタルサービス約27％、グループ事業約15％。代表的な取り組みに、標準ITサービス基盤「Nestorium」、生成AI活用のシステム開発ソリューション「NSDevia」、惣菜・精肉部門の販売計画を支援する「Delifit AI」などがある。強みは大規模・高可用性システムの実績と業界知識、プライムSIerとしての受注力で、グループ外売上比率も高いとされる（二次情報）。一方、従来型の受託SI依存からの脱却が課題で、次世代SI（T型）・アセット活用型（A型）・プラットフォーム型（M型）を組み合わせる「TAM型収益モデル」への転換を進めている。競合のNRIやNTTデータと比べ製造業・鉄鋼領域の深さが際立ち、富士ソフトのような組込・制御の比重は小さい。名古屋には中部支社（西区牛島町6-1 名古屋ルーセントタワー18F）と東海事業所があり、中部圏の製造業向けDB・データ統合・BI、サーバ・ネットワーク・クラウド基盤、Oracle領域を担う。",
+      "business_en": "NS Solutions is the systems integrator of the Nippon Steel group. Standalone headcount is 4,102, below 5,000, but consolidated employees total 10,276 (FY2025), well above the threshold. Built on more than 50 years of supporting steelmaking systems, it serves manufacturing and steel, distribution and platformers, finance, government and education, and telecom clients end to end, from consulting through design, development, and operations. The FY2024 mix was roughly 58% business solutions, 27% consulting and digital services, and 15% group business. Representative offerings include Nestorium, its standard IT service platform; NSDevia, a generative-AI system development solution; and Delifit AI, which supports sales planning for deli and meat departments. Its strengths are large-scale, high-availability systems, deep industry knowledge, and prime-integrator order power, with a high share of sales outside the parent group according to secondary sources. The key challenge is moving beyond bespoke SI, hence its TAM revenue model combining next-generation SI (T), asset-driven services (A), and multi-company platforms (M). Versus NRI or NTT DATA, its manufacturing and steel depth stands out, while embedded/control work is far smaller than at Fuji Soft. In Nagoya it has the Chubu Branch (Nagoya Lucent Tower 18F, Nishi-ku) and the Tokai office, covering database, data integration and BI, infrastructure and cloud, and Oracle work for Chubu manufacturers.",
+      "financials": "連結業績（IFRS）は2023年度売上収益3,106億円・営業利益350億円、2024年度3,383億円・385億円、2025年度3,813億円・442億円で、2025年度は売上+13％、営業利益+15％、営業利益率11.6％、親会社帰属純利益308億円といずれも過去最高を更新した。2026年度見通しは売上4,170億円、営業利益475億円。2025-2027中期経営計画では2027年度に売上4,500億円、営業利益600億円、営業利益率13％、ROE約13％を掲げ、3年間で1,500億円のM&A投資を計画する。さらに「NSSOL 2030ビジョン」で売上5,000億円、営業利益1,000億円、営業利益率20％、ROE約15％を目指す。TAM型収益の比率は2024年度約5％から2027年度約76％へ高める計画とされ、アセット・プラットフォーム型への転換が利益率20％目標の成否を握る。買収による成長も積極的で、2026年12月にはシフト管理クラウドのオーエムネットワークをグループ会社化した。",
+      "financials_en": "Consolidated IFRS results were revenue of ¥310.6bn and operating profit of ¥35.0bn in FY2023, ¥338.3bn and ¥38.5bn in FY2024, and ¥381.3bn and ¥44.2bn in FY2025. FY2025 set records, with revenue up 13%, operating profit up 15%, an 11.6% operating margin, and net profit attributable to owners of ¥30.8bn. The FY2026 outlook is ¥417.0bn revenue and ¥47.5bn operating profit. The 2025-2027 medium-term plan targets FY2027 revenue of ¥450bn, operating profit of ¥60bn, a 13% margin, ROE of about 13%, and ¥150bn of M&A investment over three years. The NSSOL 2030 Vision goes further: ¥500bn revenue, ¥100bn operating profit, a 20% margin, and ROE of about 15%. The TAM-model revenue ratio is planned to rise from about 5% in FY2024 to about 76% in FY2027, so the shift to asset and platform businesses is central to the 20% margin goal. Acquisitions are active too, including OM Network, a shift-management cloud provider, brought into the group in December 2026.",
+      "avg_salary": "2026年3月期有価証券報告書の単体平均年間給与は935.7万円（従業員4,102名、平均年齢39.8歳、平均勤続12.6年）で、国内SIerの中でも高水準。採用ページでは2024年度平均年収905万円と公表されていた。キャリア採用の水準は二次集計で担当者月給34万～39万円、マネージャー年俸789万～1,194万円とされ、公式求人ページ自体には給与レンジの記載がないため、個別オファー条件は未取得。離職率は2024年度2.8％、2025年度3.1％（公式データをまとめた二次集計）と低く、高年収と低残業が定着を支えているとみられる。教育投資は2024年度一人あたり約32万円と求人情報に記載がある。",
+      "overtime": "公式「データで見るNSSOL」をまとめた二次集計では、月平均残業時間は2024年度9.0時間、2025年度8.3時間と、SIerとしては極めて少ない。所定労働時間は9:00～17:20の7時間30分で、フレックスタイム制（コアタイム10:00～15:00と二次集計に記載）を導入。年間休日は126日（2026年度、東京地区の求人記載）。リモートワーク比率は2024年度57.4％、2025年度54.0％。副業は求人媒体掲載では可とされているが、公式ポリシー本文での確認は未取得。リフレッシュ連9制度により年1回以上9連休の取得が推奨され、男性育児休業取得率は2024年度96.6％と採用情報にある。低残業は受託SIの生産性改善とTAM型への転換が背景とみられるが、プロジェクトによる差は面接で確認したい。",
+      "paid_leave": "有給休暇の平均取得日数は2024年度15.1日、取得率73.2％（採用情報）。2025年度は平均取得15.2日と二次集計にあり、取得率は同水準とみられるが公式の最新取得率は未取得。年間休日126日に加え、リフレッシュ連9制度で年1回以上の9連休取得を後押ししており、まとまった休暇を取りやすい環境。離職率2.8～3.1％、男性育休取得率96.6％と合わせ、ワークライフバランス指標は同業他社比で良好。ただし顧客常駐や運用案件では取得しやすさが変わる可能性があるため、配属先の実績を確認するのがよい。名古屋の中部支社・東海事業所でも制度自体は全社共通とみられるが、拠点別の取得率は未取得。休暇制度の充実は低離職率とも整合的で、長期就業を前提としたキャリア形成に向く。",
+      "hiring": "キャリア採用は公式サイトで100件以上の求人を公開し、アプリケーションスペシャリスト、ITスペシャリスト、プロジェクトマネージャ、ITコンサルタント、ITアーキテクト、営業、研究開発などを募集する。入社比率は2024年度実績で新卒62％・キャリア38％（公式採用ページ）。選考は二次情報の求人例では面接2～3回と筆記・適性試験があるとされるが、全職種共通の公式選考フロー詳細は未取得。資格取得奨励制度、専門技術研修、フォローアップ研修、海外留学制度、eラーニングなどを用意するが、資格手当の具体的な金額は未取得。名古屋勤務の求人もあり、インフラエンジニア（PM候補）は初任地名古屋または東京在勤可で募集されている。DX・生成AI、データ活用、Oracle・クラウド基盤など成長領域の採用が目立つ。",
+      "hiring_en": "The official career site lists more than 100 openings, including application specialists, IT specialists, project managers, IT consultants, IT architects, sales, and R&D roles. In FY2024, 62% of hires were new graduates and 38% mid-career hires, per the official recruiting page. A secondary job posting example mentions two to three interviews plus written and aptitude tests, but a single official selection flow for all roles was not obtained. Support includes a qualification incentive program, specialist technical training, follow-up training, overseas study, and e-learning, although exact qualification allowance amounts were not obtained. Nagoya-based hiring exists too: an infrastructure engineer (PM candidate) role allows Nagoya as the initial location or Tokyo instead. Hiring is visibly focused on growth areas such as DX and generative AI, data utilization, and Oracle and cloud infrastructure.",
+      "tech_stack": "技術基盤はJava等の業務系開発、Oracle DB（日本オラクルとの提携・出資の歴史がある）、AWS・Azure・GCPのクラウド、Snowflake・Databricks・Dataiku・Board・Anaplanなどのデータ／計画系プラットフォームが中心。注力領域は生成AI活用のシステム開発「NSDevia」、標準ITサービス基盤「Nestorium」、業界特化デジタルサービス「NS Eclipa」、数理最適化を使った「Delifit AI」など、AIとアセットを組み合わせたTAM型事業。2026年のCCCMKホールディングス事例ではDataikuとSnowflake連携、生成AIエージェントによるセルフサービス分析、RBACや監査ログのガバナンスまで含めた導入支援を行った。研究開発部門も持ち、製造業の現場知見とAI・データ技術の融合が差別化要因。組込・制御系は富士ソフトほど厚くなく、業務系・データ・基盤が主戦場。",
+      "tech_stack_en": "The core stack spans enterprise development such as Java, Oracle Database (backed by a long alliance with and investment in Oracle Japan), AWS, Azure, and GCP cloud, and data and planning platforms including Snowflake, Databricks, Dataiku, Board, and Anaplan. Focus areas combine AI with reusable assets under the TAM model: NSDevia for generative-AI system development, Nestorium as the standard IT service platform, NS Eclipa industry digital services, and Delifit AI using mathematical optimization. In the 2026 CCCMK Holdings case, NSSOL delivered Dataiku and Snowflake integration, self-service analysis with generative AI agents, and governance including RBAC and audit logs. With its own R&D organization, the differentiator is fusing manufacturing domain knowledge with AI and data technology. Embedded and control engineering is much thinner than at Fuji Soft; enterprise systems, data, and infrastructure are the main battlefield.",
+      "interview_memo": "志望動機の切り口は複数用意したい。①製造業・鉄鋼で培った業務知見を活かし、受託SIからTAM型（アセット・プラットフォーム型）への転換に参画したい、②NSDeviaなど生成AIを開発プロセス自体に組み込む取り組みに惹かれた、③Delifit AIやシフト管理連携のように「モノとヒト」を最適化するサービス事業を育てたい、④中部圏製造業のDXを名古屋拠点から支援したい、⑤平均年収935.7万円・残業月8.3時間という生産性の高い働き方で長く専門性を磨きたい、など。想定質問は、TAM型モデルをどう理解しているか、顧客の業務課題をどう掘り下げるか、アセット化・再利用の経験、生成AI活用の実績、プロジェクトの炎上・調整経験、配属希望と転勤可否。逆質問は、配属部門のTAM比率と目標、アセットの所有・評価方法、名古屋と東京の案件比率、キャリア入社者の昇格・評価の実例、資格奨励制度の具体額（未取得のため確認価値が高い）を聞くとよい。",
+      "interview_memo_en": "Prepare several motivation angles: (1) applying manufacturing and steel domain knowledge while joining the shift from bespoke SI to the TAM asset and platform model; (2) attraction to NSDevia and embedding generative AI into the development process itself; (3) building service businesses that optimize both goods and people, like Delifit AI linked with shift management; (4) supporting Chubu manufacturers' DX from the Nagoya base; and (5) growing expertise long-term in a high-productivity environment averaging ¥9.357M salary and 8.3 overtime hours a month. Expect questions on your understanding of the TAM model, how you uncover client business issues, asset reuse experience, generative AI track record, difficult project coordination, and location or transfer preferences. Good reverse questions cover the target department's TAM ratio and goals, how assets are owned and evaluated, the Nagoya versus Tokyo project mix, promotion examples for mid-career hires, and the exact qualification incentive amounts, which were not obtained publicly and are worth confirming.",
+      "links": {
+        "corporate": "https://www.nssol.nipponsteel.com/",
+        "recruit": "https://www.nssol.nipponsteel.com/recruiting/saiyolp/",
+        "ir": "https://www.nssol.nipponsteel.com/ir/report/pdf/2025_03_all.pdf",
+        "press": "https://www.nssol.nipponsteel.com/press/index.html"
+      },
+      "press_releases": [
+        {
+          "title": "AIで店舗運営を支える「店舗経営プラットフォーム」の実現に向けオーエムネットワーク株式会社をグループ会社化",
+          "title_en": "OM Network joins the group to build an AI-powered store management platform",
+          "date": "2026-12-07",
+          "url": "https://www.nssol.nipponsteel.com/press/2026/20261207_160000.html",
+          "summary": "シフト管理クラウド「アールシフト」（25,000店舗超・70万人超利用）を提供するオーエムネットワークを2026年12月24日付でグループ会社化する。NSSOLの販売計画支援「Delifit AI」とシフト管理を連携し、売上予測から必要人員・作業量の算出、タスク割当まで「モノ」と「ヒト」を一体最適化する店舗経営プラットフォームを目指す。惣菜・精肉部門から開始し順次拡大する。",
+          "summary_en": "NSSOL will bring OM Network, provider of the R-Shift shift-management cloud used by over 25,000 stores and 700,000 users, into the group on December 24, 2026. By linking its Delifit AI sales-planning support with shift management, it aims to build a store management platform that jointly optimizes goods and people, from sales forecasting to required staffing, workload calculation, and task assignment, starting with deli and meat departments.",
+          "outlook": "将来的には店舗経営を支援するAIエージェントの提供を構想し、開発には生成AI活用の「NSDevia」も用いる。受託SIではなくアセット型事業の拡大を示す事例で、2030年営業利益率20％目標に向けた収益構造転換の試金石になる。",
+          "outlook_en": "The company envisions AI agents supporting store management and will use NSDevia AI-driven development to build them. It exemplifies expansion of asset-driven business rather than bespoke SI, a test case for the revenue-structure shift behind the 20% operating margin target for 2030.",
+          "unique_approach": "両社の技術はいずれも数理最適化を基盤としており、販売計画と人員配置という別々の最適化を接続する点が独自。既存アセットの買収と自社AIサービスの連携でプラットフォーム化を速める手法も特徴的。",
+          "unique_approach_en": "Both companies' technologies rest on mathematical optimization, and the distinctive move is connecting two separate optimizations, sales planning and staffing. Acquiring an existing asset and linking it with in-house AI services also accelerates platform building."
+        },
+        {
+          "title": "データ活用でマーケティング施策を支援するCCCMKHDがAI活用プラットフォーム「Dataiku」を全社導入",
+          "title_en": "CCCMK Holdings adopts Dataiku company-wide with NSSOL support",
+          "date": "2026-02-24",
+          "url": "https://www.nssol.nipponsteel.com/press/2026/20260224_110000.html",
+          "summary": "約1.3億人のVポイント会員データを扱うCCCMKホールディングスが、NSSOLとDataiku Japanの支援でAI活用プラットフォーム「Dataiku」を全社導入した。抽出・可視化・モデリングの繰り返しや分析の属人化を解消し、Snowflake連携と生成AIエージェントによるセルフサービス分析を実現。営業担当者が基礎分析を行い、アナリストは仮説検証や高度なAI・機械学習、戦略提案へ注力できる体制を目指す。",
+          "summary_en": "CCCMK Holdings, which handles V Point data for about 130 million members, adopted the Dataiku AI platform company-wide with support from NSSOL and Dataiku Japan. The rollout removes repetitive extraction, visualization, and modeling and person-dependent analysis, enabling Snowflake integration and self-service analysis via generative AI agents. Sales staff can run basic analyses while analysts focus on hypothesis testing, advanced AI and machine learning, and strategic proposals.",
+          "outlook": "今後はコンサルティング部門などへの展開や、将来的な顧客向けデータサービスの可能性も示唆される。データ基盤導入から定着・運用まで担う案件として、金融・流通領域への横展開が期待できる。",
+          "outlook_en": "Expansion to consulting divisions and possible future client-facing data services are suggested. As a case covering data platform adoption through embedding and operations, it should be replicable across finance and distribution clients.",
+          "unique_approach": "単なるツール移行ではなく、Python・R・BIからの移行、ワークフローとAIエージェントのノウハウ、RBAC・監査ログのガバナンス、利用者教育まで含めた運用モデル構築が独自の価値。",
+          "unique_approach_en": "The distinctive value is not mere tool migration but building the operating model: migrating from Python, R, and BI, workflow and AI-agent know-how, RBAC and audit-log governance, and user training."
+        }
+      ],
+      "jobs": [
+        {
+          "title": "DX/ITコンサルタント",
+          "title_en": "DX/IT Consultant",
+          "location": "東京（港区）",
+          "salary": "未取得",
+          "requirements": "コンサルティング会社・SIerでDX/IT戦略策定、企画・構想策定、新規ソリューション・サービス企画の経験、または事業会社でDX/IT戦略・企画・新規デジタルサービス企画の経験。Board・Anaplan、経営・S&OP・SCM計画、ERP・基幹系DXコンサルティング、リーダーシップ、開発・運用経験があれば尚可。",
+          "requirements_en": "Experience in DX/IT strategy, planning and concept design, or new solution and service planning at a consultancy or SIer, or DX/IT strategy and digital service planning at an operating company. Board or Anaplan, management, S&OP or SCM planning, ERP and core-system DX consulting, leadership, and development or operations experience are pluses.",
+          "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=127"
+        },
+        {
+          "title": "AI・生成AI活用×業務変革プロジェクトリーダー",
+          "title_en": "Project Leader for AI/Generative-AI Business Transformation",
+          "location": "東京（港区）",
+          "salary": "未取得",
+          "requirements": "ITを活用した業務変革プロジェクトのリード経験、ステークホルダーとの交渉・調整力、コミュニケーション力、チームマネジメント、論理的思考力、基本情報技術者レベルのIT・AI基礎知識、強い当事者意識。生成AI・AIエージェントや予測AIの導入、AI・データ基盤構築、上流コンサルティング、SIのPM・SE、フルスタック・アーキテクト経験、業界知識があれば尚可。",
+          "requirements_en": "Experience leading IT-enabled business transformation projects, stakeholder negotiation and coordination, communication, team management, logical thinking, basic IT and AI knowledge around Fundamental IT Engineer level, and strong ownership. Generative AI or AI-agent deployment, predictive AI, AI/data platform implementation, upstream consulting, SI PM/SE, full-stack or architect experience, and industry knowledge are pluses.",
+          "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=495"
+        },
+        {
+          "title": "インフラエンジニア（PM候補）（初任地：名古屋）※東京在勤も可能",
+          "title_en": "Infrastructure Engineer (PM Candidate), Nagoya or Tokyo",
+          "location": "名古屋または東京",
+          "salary": "未取得",
+          "requirements": "Oracle DBの設計・構築、またはOracle DBを用いたアプリケーション開発の経験1年以上。提案・実行フェーズでのPM経験、顧客・メンバー・ベンダーとのコミュニケーション力。クラウドIaaS・DBaaS案件、Oracle GoldenGate・WebLogic・Analyticsの経験があれば尚可。中部圏製造業向け基盤案件を担う。",
+          "requirements_en": "At least one year of Oracle DB design and build experience or application development using Oracle DB, PM experience in proposal and delivery phases, and communication skills with customers, members, and vendors. Cloud IaaS/DBaaS projects and Oracle GoldenGate, WebLogic, or Analytics experience are pluses. The role covers infrastructure projects for Chubu manufacturers.",
+          "url": "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=361"
+        }
+      ],
+      "sources": [
+        "https://www.nssol.nipponsteel.com/recruiting/saiyolp/",
+        "https://nssol-career.jposting.net/u/ns/job.phtml",
+        "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=127",
+        "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=495",
+        "https://nssol-career.jposting.net/u/ns/job.phtml?job_code=361",
+        "https://www.nssol.nipponsteel.com/press/2026/20261207_160000.html",
+        "https://www.nssol.nipponsteel.com/press/2026/20260224_110000.html",
+        "https://www.nssol.nipponsteel.com/ir/report/pdf/2025_03_all.pdf",
+        "https://www.nssol.nipponsteel.com/chubu/company/",
+        "https://offers.jp/media/articles/nssol-salary",
+        "https://cloud.watch.impress.co.jp/docs/special/2039213.html",
+        "https://job.mynavi.jp/27/pc/search/corp68657/outline.html"
+      ]
+    },
+    {
+      "slug": "biprogy",
+      "name": "BIPROGY株式会社",
+      "name_en": "BIPROGY Inc.",
+      "industry": "情報・通信業（SIer）",
+      "industry_en": "IT services (systems integrator)",
+      "hq": "東京都江東区豊洲1-1-1（豊洲ONビル）",
+      "founded": "1958年3月29日",
+      "employees": "連結8,801名（単体4,359名、2026年3月31日時点）",
+      "capital": "54億8,317万円",
+      "representative": "代表取締役社長 齊藤 昇",
+      "listing": "東証プライム（8056）",
+      "business": "旧日本ユニシスで2022年4月にBIPROGYへ社名変更した独立系SIer。単体従業員は4,359名と5,000名未満だが、連結では8,801名（2026年3月31日時点）と5,000名を上回る。2025年度の売上構成はシステムサービス32.5％、アウトソーシング22.4％、ハードウェア17.4％、サポートサービス13.8％、ソフトウェア10.9％、その他3.0％で、開発だけでなく運用・保守や製品販売の比重が大きい。注力領域はファイナンシャル、リテール、エネルギー、モビリティ、OTインフラ。代表サービスに地域金融機関向けオープン勘定系「BankVision」（クラウド版BankVision on Azure）、国際勘定系「OpenE'ARK-ONE」、外国送金受付ワークフロー「SurFIN」、小売向けAI発注予測、現場AI「BRaVS」などがある。強みは地域金融・小売など業界特化アセットと長期顧客基盤、アウトソーシング・サポートの安定収益。弱みはハードウェア販売の変動、単体平均年齢46.3歳と高く世代交代と新ケイパビリティ獲得が急務な点。NSSOLの製造業の深さや富士ソフトの組込規模とは異なり、業界ソリューションと製品・サービスの組み合わせが特徴。名古屋には中部支社（中区栄1-3-3 朝日会館）と豊田営業所があり、自動車・製造業の設計生産システムや電力・小売・金融を担う。大日本印刷との連携も進めている。",
+      "business_en": "BIPROGY, formerly Nihon Unisys and renamed in April 2022, is an independent SIer. Standalone headcount is 4,359, below 5,000, but consolidated employees total 8,801 as of March 31, 2026, above the threshold. FY2025 sales mix was 32.5% system services, 22.4% outsourcing, 17.4% hardware, 13.8% support services, 10.9% software, and 3.0% other, so operations, maintenance, and product sales weigh heavily alongside development. Focus areas are financial, retail, energy, mobility, and OT infrastructure. Representative offerings include BankVision, the open core banking system for regional financial institutions (including BankVision on Azure), OpenE'ARK-ONE international core banking, SurFIN foreign-remittance workflow, AI demand forecasting for retail, and BRaVS field AI. Strengths are industry-specific assets in regional finance and retail, a long-term customer base, and stable outsourcing and support revenue. Weaknesses include hardware sales volatility and a high standalone average age of 46.3, making generational turnover and new capability acquisition urgent. Unlike NSSOL's manufacturing depth or Fuji Soft's embedded scale, BIPROGY combines industry solutions with products and services. In Nagoya it has the Chubu Branch (Asahi Kaikan, Sakae, Naka-ku) and a Toyota office, covering automotive and manufacturing design-production systems, electric power, retail, and finance.",
+      "financials": "連結業績（IFRS）は2023年度売上収益3,701億円・営業利益333億円、2024年度4,040億円・391億円、2025年度4,337億円・426億円（調整後営業利益436億円、営業利益率9.8％、調整後10.0％、純利益312億円）。2026年度見通しは売上4,700億円、営業利益484億円。経営方針（2024-2026）では2027年3月期目標を上方修正し、売上4,400億円、調整後営業利益率11.0％、ROE17.0％以上、配当性向40％以上を掲げる。2026年度見通しの売上4,700億円は目標を既に上回っており、M&Aによる連結範囲拡大などが背景とみられるが詳細は未取得。ハードウェアは大型案件の反動で四半期により大きく変動するため、システムサービスとアウトソーシングの伸びが業績の安定性を左右する。ROEは2025年度17.9％と二次集計にあり、資本効率は高い。株主還元も配当性向40％以上を掲げており、成長投資と還元の両立が経営方針の柱になっている。",
+      "financials_en": "Consolidated IFRS results were revenue of ¥370.1bn and operating profit of ¥33.3bn in FY2023, ¥404.0bn and ¥39.1bn in FY2024, and ¥433.7bn and ¥42.6bn in FY2025, with adjusted operating profit of ¥43.6bn, a 9.8% operating margin (10.0% adjusted), and net profit of ¥31.2bn. The FY2026 outlook is ¥470.0bn revenue and ¥48.4bn operating profit. Under its 2024-2026 management policy, targets for the year ending March 2027 were raised to ¥440bn revenue, an 11.0% adjusted operating margin, ROE of at least 17.0%, and a dividend payout ratio of at least 40%. The FY2026 revenue outlook of ¥470bn already exceeds that target, likely reflecting M&A-driven consolidation, though details were not obtained. Hardware swings sharply by quarter after large deals, so growth in system services and outsourcing determines earnings stability.",
+      "avg_salary": "2026年3月期有価証券報告書の単体平均年間給与は884.6万円、中央値は827.3万円（従業員4,359名、平均年齢約46.3歳、平均勤続20.4年）。前年は846.2万円、その前年は850.3万円で、年齢構成の高さも平均を押し上げている。キャリア採用の求人ではSE・技術職の月給28.4万～82.4万円、賞与2025年度実績5.35ヶ月、残業代別途支給と明示されるものが多い。例えば名古屋の中部案件は年収450万～1,000万円、小売AI発注予測は550万～900万円、生成AIモダナイゼーションのリーダーは550万～1,050万円。離職率はBIPROGY＋ユニアデックスで2025年度2.7％、単体3.1％と低水準。",
+      "overtime": "サステナビリティ関連の社会データ（BIPROGY＋ユニアデックス対象）では、2025年度の月平均残業時間は16.9時間、年間総労働時間1,832時間。2024年度は16.6時間で横ばい。所定労働時間は9:00～17:30、フレックスタイム制（コアタイム10:30～15:00）。年間休日は現行求人で121日。テレワークは可能だがプロジェクト依存で、原則出社のプロジェクトルーム勤務の求人もある。副業は求人媒体掲載では可。地域定住オプション制度が存在するが、詳細な適用条件は未取得。全国転勤の可能性は一般に残る一方、初任地で約3年勤務とする求人も多い。残業16.9時間はNSSOLより多いが富士ソフトより少なく、業界中位の水準。",
+      "paid_leave": "有給休暇取得率はBIPROGY＋ユニアデックス対象で2025年度85.93％、平均取得14.6日。2024年度も85.67％・14.5日と高水準を維持しており、国内SIerの中でも取得しやすい環境といえる。離職率2.7％（同対象）と合わせ、定着と休暇取得の両立が進んでいる。ただし顧客常駐や原則出社のプロジェクトでは取得のしやすさに差が出る可能性があるため、配属プロジェクトの実態確認が重要。名古屋の中部支社・豊田営業所でも制度は共通とみられるが、拠点別の取得率は未取得。年間休日121日と取得率85％超の組み合わせは、休暇面では3社中最も手厚い。休暇の取りやすさは定着率の高さとも整合しており、長期的なキャリア形成を考えやすい環境である。",
+      "hiring": "キャリア採用は公式HRMOSで公開され、調査時点で20件、うちSE・技術職15件。PM・PL、クラウド・インフラ、アプリケーションSE、AI・データ、金融・小売・エネルギー・モビリティ領域に加え、法務・購買・M&A・コーポレート職種も募集する。選考は多くの求人で面接2回、コーポレート・M&A系では3回とされ、履歴書・職務経歴書の提出と適性検査が用いられる場合がある。会社指定資格取得支援制度と研修支援制度、新人・フォローアップ・職種別専門・階層別研修、英会話、公的資格取得・通信教育の自己啓発援助を用意するが、資格手当の具体額は未取得。新ケイパビリティ獲得に向けダイレクトリクルーティング、リファラル、カムバック採用を進めており、現在のキャリア採用人数の正確な数値は未取得。",
+      "hiring_en": "Experienced hiring is posted on the official HRMOS site, with 20 openings at the time of research, 15 of them SE and technical roles. They span PM/PL, cloud and infrastructure, application SE, AI and data, and the financial, retail, energy, and mobility domains, plus legal, purchasing, M&A, and corporate roles. Most postings state two interviews, three for corporate and M&A roles, with resume and work-history submission and possible aptitude tests. Support includes a designated-qualification acquisition program, training support, new-hire, follow-up, role-specific and level-specific training, English conversation, and self-development aid for public qualifications and correspondence courses, although exact allowance amounts were not obtained. Direct recruiting, referrals, and comeback hiring are used to acquire new capabilities, but the current exact number of mid-career hires was not obtained.",
+      "tech_stack": "技術基盤はJava・C#・Python等の業務系開発、SQL Server・PostgreSQL、AWS・Azureクラウド、Microsoft 365・Fabric・Copilot支援、勘定系システム「BankVision」を中核とする金融プラットフォームが中心。注力領域は金融・小売・エネルギー・モビリティ・OTインフラで、AI活用ではBankVision専用AI「BankVision DevAI」、画像・3D・音声・言語を認識する現場AI「BRaVS」、小売のAI発注予測、生成AIによるレガシーモダナイゼーション（COBOL・メインフレーム移行）などが目立つ。ハードウェア・ソフトウェア販売とサポート・アウトソーシングを併せ持つため、製品選定から運用まで一貫対応できる点が技術面の特徴。組込・制御は富士ソフトほど前面に出ず、業務系と業界プラットフォーム、運用基盤が主戦場。",
+      "tech_stack_en": "The core stack covers enterprise development in Java, C#, and Python, SQL Server and PostgreSQL, AWS and Azure cloud, Microsoft 365, Fabric, and Copilot support, and financial platforms centered on the BankVision core banking system. Focus areas are finance, retail, energy, mobility, and OT infrastructure. Notable AI work includes BankVision DevAI, a dedicated AI for core banking development; BRaVS field AI recognizing images, 3D data, audio, and language; AI demand forecasting for retail; and generative-AI legacy modernization including COBOL and mainframe migration. Because hardware and software sales sit alongside support and outsourcing, end-to-end coverage from product selection to operations is a technical hallmark. Embedded and control work is less prominent than at Fuji Soft; enterprise systems, industry platforms, and operations infrastructure are the main battlefield.",
+      "interview_memo": "志望動機の切り口は、①地域金融機関の勘定系「BankVision」と専用AIによる内製化支援など、業界プラットフォームを進化させたい、②小売AI発注予測や現場AI「BRaVS」など現場課題にAIを実装したい、③金融・小売・エネルギー・モビリティという注力領域で専門性を深めたい、④名古屋・豊田で自動車・製造業の設計生産システムに携わりたい、⑤有給取得率85.93％・離職率2.7％の定着環境で長くキャリアを築きたい、など。想定質問は、業界知識と技術のどちらを強みとするか、レガシーモダナイゼーションやクラウド移行の経験、顧客常駐・出社勤務への適応、転勤可否、平均年齢の高い組織での若手・中途としての貢献。逆質問は、プロジェクトのリモート・出社比率、地域定住オプションの適用条件、BankVision AIのロードマップ、ハードウェア変動への対策、キャリア入社者の昇格実例、資格支援の具体額を聞くとよい。",
+      "interview_memo_en": "Motivation angles include: (1) evolving industry platforms such as BankVision core banking and its dedicated AI for customer in-house development; (2) implementing AI for field problems through retail demand forecasting and BRaVS field AI; (3) deepening expertise in the focus domains of finance, retail, energy, and mobility; (4) working on automotive and manufacturing design-production systems in Nagoya and Toyota; and (5) building a long career in a high-retention environment with 85.93% paid-leave usage and 2.7% turnover. Expect questions on whether your strength is industry knowledge or technology, legacy modernization and cloud migration experience, adaptability to on-site customer work, transfer availability, and how a mid-career hire contributes in an older workforce. Good reverse questions cover remote versus on-site ratios by project, eligibility for the regional settlement option, the BankVision AI roadmap, responses to hardware volatility, promotion examples for mid-career hires, and exact qualification support amounts.",
+      "links": {
+        "corporate": "https://www.biprogy.com/",
+        "recruit": "https://hrmos.co/pages/biprogy/jobs?category=1943616269890748416",
+        "ir": "https://www.biprogy.com/invest-j/uploads/presentation2026q4_j.pdf",
+        "press": "https://www.biprogy.com/news/2026/"
+      },
+      "press_releases": [
+        {
+          "title": "勘定系の開発生産性30%向上、「BankVision」専用AIで変化に強い内製開発体制へ",
+          "title_en": "BankVision dedicated AI boosts core banking development productivity by 30%",
+          "date": "2026-10-23",
+          "url": "https://www.biprogy.com/pdf/news/nr_261023.pdf",
+          "summary": "「BankVision2.0」第三弾として、勘定系システムBankVisionの内製開発・保守に特化したSaaS型AIプラットフォーム「BankVision DevAI Starter Kit」を2026年11月から提供する。BankVisionの資産に加え各金融機関のルール・設計書・ソースを参照し、要件定義からテストまでを支援する。BankVision利用11金融機関との共同PoCと追加検証で、開発生産性30％以上の向上を確認した。",
+          "summary_en": "As the third installment of BankVision 2.0, BIPROGY will offer the BankVision DevAI Starter Kit from November 2026, a SaaS AI platform specialized for in-house development and maintenance of the BankVision core banking system. It references BankVision assets plus each institution's rules, design documents, and source code, supporting work from requirements definition through testing. A joint PoC with 11 BankVision institutions and further verification confirmed over 30% development productivity improvement.",
+          "outlook": "支援機能やAIエージェントの追加、障害解析・運用、ログ分析・規制対応への拡張が計画される。地域金融機関のIT人材不足と知識継承が課題となる中、内製化支援は継続収益につながる可能性がある。",
+          "outlook_en": "Additional support functions and AI agents, plus expansion into failure analysis, operations, log analysis, and regulatory compliance, are planned. As regional financial institutions face IT talent shortages and knowledge succession issues, in-house development support could become recurring revenue.",
+          "unique_approach": "汎用コーディング支援ではなく、勘定系という高信頼領域の資産・ルール・設計書をMCP連携と共通・個別RAGで参照させるドメイン特化AIである点が独自。顧客の内製能力と知識継承を強める方向性も特徴。",
+          "unique_approach_en": "Rather than a generic coding assistant, it is domain-specific AI for the high-reliability core banking field, referencing assets, rules, and design documents via MCP linkage and shared and individual RAG. Strengthening customers' in-house capability and knowledge succession is also distinctive."
+        },
+        {
+          "title": "現場の「探す、確認する、判断する」をAIで支援する「BRaVS AIパッケージ」を提供開始",
+          "title_en": "BRaVS AI Package launched to support searching, checking, and judging in the field",
+          "date": "2026-12-10",
+          "url": "https://www.biprogy.com/pdf/news/nr_261210.pdf",
+          "summary": "現場AI「BRaVS」の知見をパッケージ化した「BRaVS AIパッケージ」の提供を開始した。第一弾は、文書・画像・音声・動画を横断検索して業務上の示唆を提示する「BRaVS Wisdom Hub」と、確認内容を文章で指定するだけで画像・映像から現場状態をAIが判定する「BRaVS Gemba Checker」。人手不足と熟練者減少の中、知識継承と判断の標準化を支援し、個別構築より導入期間とコストを抑える。",
+          "summary_en": "BIPROGY launched the BRaVS AI Package, packaging know-how from its BRaVS field AI. The first products are BRaVS Wisdom Hub, which cross-searches documents, images, audio, and video to present business insights, and BRaVS Gemba Checker, where specifying checks in text lets AI judge field conditions from images and video. Amid labor shortages and loss of experienced workers, it supports knowledge succession and standardized judgment at lower cost and shorter lead time than bespoke AI.",
+          "outlook": "対応データ形式・機能の拡充、クラウドドライブやカメラ連携の拡大を進め、2030年までに6パッケージを提供して年間売上10億円を目指す。現場AIの製品化が進めば、受託開発以外の収益源になる。",
+          "outlook_en": "The company will expand supported data formats and functions and cloud-drive and camera integration, aiming to offer six packages by 2030 with ¥1bn in annual sales. Productizing field AI could become a revenue source beyond bespoke development.",
+          "unique_approach": "画像・3D・音声・言語のマルチモーダル認識に、顧客固有の業務知識と判断基準を取り込む点が独自。「探す、確認する、判断する」という現場業務の型でパッケージ化し、SaaS・API連携・顧客クラウド構築など導入形態も柔軟。",
+          "unique_approach_en": "The distinctive approach combines multimodal recognition of images, 3D data, audio, and language with each customer's business knowledge and judgment criteria. Packaging around the field-work pattern of searching, checking, and judging, with flexible SaaS, API, or customer-cloud deployment, is also characteristic."
+        }
+      ],
+      "jobs": [
+        {
+          "title": "製造業向け製品設計・生産領域におけるシステム提案・開発@中部",
+          "title_en": "System Proposal and Development for Manufacturing Design and Production, Chubu",
+          "location": "名古屋市中区栄1-3-3 朝日会館（中部支社）または豊田市御幸本町1-138 TSビル（豊田営業所）、テレワーク併用可",
+          "salary": "450万～1,000万円",
+          "requirements": "業務系・Webアプリケーション開発経験3年以上。20人月以上のプロジェクトマネジメント、アーキテクチャ・インフラ設計、自動車BOM・PLM、設計・生産領域の業務知識があれば尚可。月給322,000～582,000円、残業代別途、賞与2025年度実績5.35ヶ月。",
+          "requirements_en": "At least three years of business or web application development experience. Project management of 20+ person-months, architecture and infrastructure design, automotive BOM/PLM, and design and production domain knowledge are pluses. Monthly salary ¥322,000-582,000, overtime paid separately, bonus 5.35 months in FY2025.",
+          "url": "https://hrmos.co/pages/biprogy/jobs/23EN-65"
+        },
+        {
+          "title": "小売業向けAI発注予測サービスDX／PM候補／導入・適用／業界経験不問",
+          "title_en": "Retail AI Demand-Forecasting DX, PM Candidate",
+          "location": "東京・豊洲本社、テレワーク週2日程度",
+          "salary": "550万～900万円",
+          "requirements": "Java・C#・Python等でのWebシステム開発経験、チーム開発プロジェクト経験3年以上。小売業界経験は不問。小規模チームのリーダー・サブリーダー、SQL Server・PostgreSQL、ウォーターフォール・アジャイル、小売業務知識、AWS・Azure、AI・機械学習・統計への関心があれば尚可。月給334,000～519,000円。",
+          "requirements_en": "Web system development experience in Java, C#, Python, or similar, and at least three years of team development project experience. Retail industry experience is not required. Small-team leadership, SQL Server or PostgreSQL, waterfall or agile, retail knowledge, AWS or Azure, and interest in AI, machine learning, or statistics are pluses. Monthly salary ¥334,000-519,000.",
+          "url": "https://hrmos.co/pages/biprogy/jobs/26EN-21"
+        },
+        {
+          "title": "生成AIを活用し、大規模レガシーモダナイゼーションを変革するリーダー／PM候補",
+          "title_en": "Leader/PM Candidate Transforming Large-Scale Legacy Modernization with Generative AI",
+          "location": "プロジェクトルーム（東京23区内）、原則出社",
+          "salary": "550万～1,050万円",
+          "requirements": "システム開発のリーダー・PM経験、設計・開発・テスト・導入の一連の経験、顧客・社内・パートナーとの調整・交渉力。モダナイゼーション、COBOL・メインフレーム移行、Visual COBOL・SQL Server、物流業務、生成AIによる開発・プロセス改善の経験があれば尚可。月給334,000～594,000円。",
+          "requirements_en": "Leader or PM experience in system development, experience across design, development, testing, and implementation, and coordination and negotiation skills with customers, internal teams, and partners. Modernization, COBOL or mainframe migration, Visual COBOL or SQL Server, logistics knowledge, and generative-AI development or process improvement experience are pluses. Monthly salary ¥334,000-594,000.",
+          "url": "https://hrmos.co/pages/biprogy/jobs/26EN-32"
+        }
+      ],
+      "sources": [
+        "https://www.biprogy.com/pdf/com/010901003-0_Corporate_Profile-2607.pdf",
+        "https://www.biprogy.com/invest-j/uploads/presentation2026q4_j.pdf",
+        "https://www.biprogy.com/pdf/news/nr_260430_3.pdf",
+        "https://www.biprogy.com/invest-j/uploads/presentation2025q4_s_j.pdf",
+        "https://www.biprogy.com/recruit/workstyle/",
+        "https://hrmos.co/pages/biprogy/jobs?category=1943616269890748416",
+        "https://hrmos.co/pages/biprogy/jobs/23EN-65",
+        "https://hrmos.co/pages/biprogy/jobs/26EN-21",
+        "https://hrmos.co/pages/biprogy/jobs/26EN-32",
+        "https://www.biprogy.com/pdf/news/nr_261023.pdf",
+        "https://www.biprogy.com/pdf/news/nr_261210.pdf",
+        "https://www.biprogy.com/news/2026/",
+        "https://offers.jp/media/articles/biprogy-salary"
+      ]
+    },
+    {
+      "slug": "fujisoft",
+      "name": "富士ソフト株式会社",
+      "name_en": "FUJI SOFT INCORPORATED",
+      "industry": "情報・通信業（SIer／組込・制御）",
+      "industry_en": "IT services (SIer / embedded and control)",
+      "hq": "神奈川県横浜市中区桜木町1-1",
+      "founded": "1970年5月15日",
+      "employees": "連結20,678名（単体10,153名、2025年12月31日時点）",
+      "capital": "1億円",
+      "representative": "代表取締役 社長執行役員 兼 CEO 室岡 光浩",
+      "listing": "非上場（2025年5月16日に東証プライム上場廃止）",
+      "business": "独立系SIerの大手で、従業員は単体10,153名、連結20,678名（2025年12月31日時点）と単体でも5,000名を大きく上回る。2025年5月にKKRによるTOBを経て上場廃止し、現在は非上場。2024年12月期の売上構成はSI事業が約94.5％を占め、内訳は業務系ソフトウェア1,177億円、組込系・制御系ソフトウェア829億円、プロダクト・サービス等994億円。業務系は製造・流通・金融・公共・エネルギー等の基幹システム、組込・制御は自動車のEV・ADAS・自動運転、機械制御、モバイル、社会インフラ、ロボティクスが柱。製品・サービスにはIoT通信機器「+F」シリーズ、moreNOTE、教育メタバース「FAMcampus」などがある。2026年からは新戦略「富士ソフト Gen.2」を掲げ、AI×IT×OT、フィジカルAI・スマートファクトリー、エージェンティックコマース、45の中核アセット「AI Asset Fabric」を推進する。強みは業務系と組込・制御の両方を持つ大規模な技術者集団と自動車・製造業の深さ。弱みは営業利益率・平均年収がNSSOLやBIPROGYより低く、離職率も高めな点、非上場化後の変革実行リスク。名古屋には新名古屋オフィス（中村区名駅4-21-10 富士ソフトビル）と2026年10月開設の名古屋Lab（中区錦1-18-33 KDDI名古屋ビル1階）、刈谷オフィス等がある。",
+      "business_en": "Fuji Soft is a major independent SIer with 10,153 standalone and 20,678 consolidated employees as of December 31, 2025, well above 5,000 even standalone. It delisted in May 2025 after a KKR tender offer and is now private. In FY2024, the SI business accounted for about 94.5% of sales, comprising ¥117.7bn of business software, ¥82.9bn of embedded and control software, and ¥99.4bn of products and services. Business systems cover core systems for manufacturing, distribution, finance, public sector, and energy, while embedded and control work spans automotive EV, ADAS and autonomous driving, machinery control, mobile, social infrastructure, and robotics. Products include the +F IoT communication device series, moreNOTE, and the FAMcampus education metaverse. Since 2026, the Fuji Soft Gen.2 strategy promotes AI x IT x OT, physical AI and smart factories, agentic commerce, and 45 core assets under AI Asset Fabric. Strengths are a large engineer base spanning both business systems and embedded/control, and depth in automotive and manufacturing. Weaknesses are lower operating margin and average salary than NSSOL or BIPROGY, higher turnover, and transformation execution risk after privatization. In Nagoya it has the Shin-Nagoya Office (Fuji Soft Building, Meieki, Nakamura-ku), Nagoya Lab opened in October 2026 (KDDI Nagoya Building 1F, Nishiki, Naka-ku), and a Kariya office.",
+      "financials": "連結業績は2023年12月期売上高2,989億円・営業利益207億円、2024年12月期売上高3,175億円（+6.2％）・営業利益220億円（+6.5％、営業利益率6.9％、純利益211億円は不動産売却益で大幅増）。2025年12月期は公式会社概要で連結売上高3,340億円と公表されているが、非上場化のため営業利益の公式数値は未取得。中期経営計画2028では当初2028年度売上4,350億円、営業利益450億円を掲げていたと報じられ、2026年12月のGen.2発表では2028年以降に調整後連結営業利益500億円以上（のれん償却前等）を目標とした。利益率6％台から二桁近くへの改善が変革の焦点で、AIアセット活用と高付加価値領域へのシフトが鍵になる。2025年12月期第1四半期は売上高835億円、営業利益63億円だったが、通期の営業利益は未取得のため単純な年換算はしていない。非上場化後は開示が限られるため、業績の裏取りは公式発表と採用情報が中心になる。",
+      "financials_en": "Consolidated results were sales of ¥298.9bn and operating profit of ¥20.7bn in FY2023, and sales of ¥317.5bn, up 6.2%, with operating profit of ¥22.0bn, up 6.5% for a 6.9% margin, in FY2024; net profit of ¥21.1bn was lifted by a real-estate sale gain. FY2025 consolidated sales are stated as ¥334.0bn in the official company overview, but official operating profit was not obtained because the company is now private. The Medium-Term Plan 2028 originally targeted FY2028 sales of ¥435bn and operating profit of ¥45bn according to reports, and the December 2026 Gen.2 announcement set a target of at least ¥50bn adjusted consolidated operating profit, before goodwill amortization and similar items, from 2028 onward. Lifting the margin from the 6% range toward double digits is the focus of transformation, hinging on AI asset reuse and shifting to higher-value domains.",
+      "avg_salary": "2024年12月期有価証券報告書の単体平均年間給与は640万円（従業員9,806名、平均年齢約35.6歳、平均勤続約10年）で、NSSOLやBIPROGYより低いが、若い年齢構成も一因とみられる。キャリア採用の公式求人では想定年収450万～741万円（月20時間残業代含む）、月給238,000～392,000円の提示が多く、モデル年収例として37歳主任・PM相当750万円、30歳リーダー・PL相当650万円、26歳メンバー520万円が示される。賞与は求人により約5ヶ月。離職率は2023年度約7.0％（二次集計）と3社中最も高く、新卒3年以内離職率約21％という古いデータもある。給与水準と定着の改善がGen.2変革の論点になる。",
+      "overtime": "月平均残業時間は2024年度23.4時間（採用媒体に掲載された会社提示数値をまとめた二次集計）で、2023年度は23時間54分とされる。公式の最新数値は未取得。所定労働時間は7時間30分で、コアタイムのない完全フレックスタイム制「ウルトラフレックス」を導入。リモートワークは2013年から全社員へ拡大しているが、実際の可否は配属・顧客常駐状況に依存する。年間休日は2025年度125日（名古屋求人の記載）。副業は求人媒体掲載では可とされている。男性育児休業取得率は2024年度82.3％（二次集計）。残業23.4時間は3社中最も多く、プロジェクトや顧客先による差が大きいとみられるため、配属先の実績確認が重要。",
+      "paid_leave": "有給休暇の平均取得日数は2024年度11.8日（二次集計）、取得率は2023年度68.9％（二次集計）とされ、公式の最新取得率は未取得。年間休日125日とウルトラフレックス、リモートワークにより柔軟な働き方は制度上整っているが、取得実績はBIPROGYの85.93％やNSSOLの73.2％より低め。離職率約7.0％と合わせ、働き方の実態は配属プロジェクトに左右されやすい。名古屋の新名古屋オフィス・名古屋Labでも制度は共通とみられるが、拠点別の取得率は未取得。面接では配属候補プロジェクトの残業・有給取得実績、顧客常駐の有無を具体的に確認したい。制度と実績の差は配属先次第であり、入社前の確認が満足度を左右するポイントになる。",
+      "hiring": "キャリア採用は公式AXOLで公開され、調査時点で約189件の求人があった。システムエンジニア、インフラ・ネットワークエンジニア、ハードウェアエンジニア、システムデザイン、アカウント・ソリューション営業、管理系に加え、組込・制御、自動車、IoT・ロボティクス、クラウド、AI・データ、セキュリティ、PM・PLなど幅広い。全職種共通の公式選考フローの詳細は未取得で、求人ページには選考ポイントの記載がある。自己啓発奨励として取得資格に応じた一時金、プロジェクトマネージャー認定制度とスペシャリスト認定制度による認定給があるが、具体額は未取得。技術研修、PM実践研修、リスク・コスト管理、交渉・プレゼンテーション、品質分析、PMBOKベースのPM研修、eラーニングを用意。キャリア入社者には約1ヶ月のBS（Brother & Sister）サポートが付く。名古屋勤務の求人も多い。",
+      "hiring_en": "Career hiring is posted on the official AXOL site, with about 189 openings at the time of research. Roles span system engineers, infrastructure and network engineers, hardware engineers, system design, account and solution sales, and corporate functions, plus embedded and control, automotive, IoT and robotics, cloud, AI and data, security, and PM/PL positions. A single official selection flow for all roles was not obtained, though job pages describe selection points. Incentives include lump-sum self-development awards by qualification and certification pay under the project manager and specialist certification systems, but exact amounts were not obtained. Training covers technical skills, practical PM training, risk and cost management, negotiation and presentation, quality analysis, PMBOK-based PM training, and e-learning. Career hires receive about one month of Brother and Sister support. Many Nagoya-based openings are available.",
+      "tech_stack": "技術基盤はJava・C#の業務系Web開発、C・C++の組込・制御開発、Python、JavaScript、Windows・Linux、Oracle・SQL Server・PostgreSQL・MySQL、クラウド、セキュリティ、データ・AI、CAE、ERP・BizSaaSなど幅広い。自動車領域では車載ECUソフトウェア、AUTOSAR統合、モデルベース開発、A-SPICE・機能安全・サイバーセキュリティ規格対応が求められる。注力領域はGen.2戦略のAI×IT×OTで、フィジカルAI・スマートファクトリー、ロボット制御（ROS等）、MES・生産管理、エージェンティックコマース、ACTIONABLE AI HubによるAI BPR、45の中核アセット「AI Asset Fabric」。名古屋Labでは大型産業用ロボットによる実機検証が可能で、組込・制御と業務系・AIを接続できる点がNSSOLやBIPROGYとの違い。",
+      "tech_stack_en": "The stack is broad: Java and C# enterprise web development, C and C++ embedded and control development, Python, JavaScript, Windows and Linux, Oracle, SQL Server, PostgreSQL, and MySQL, plus cloud, security, data and AI, CAE, and ERP/BizSaaS. Automotive work requires vehicle ECU software, AUTOSAR integration, model-based development, and A-SPICE, functional safety, and cybersecurity standards. The focus is Gen.2 AI x IT x OT: physical AI and smart factories, robot control including ROS, MES and production management, agentic commerce, AI BPR through ACTIONABLE AI Hub, and 45 core assets in AI Asset Fabric. Nagoya Lab enables real-machine verification with large industrial robots, and connecting embedded/control with enterprise systems and AI is the differentiator versus NSSOL and BIPROGY.",
+      "interview_memo": "志望動機の切り口は、①業務系と組込・制御の両方を持つ技術者集団で、AI×IT×OTのGen.2変革に参画したい、②自動車・スマートファクトリーなど中部圏製造業の現場に近い名古屋Lab・新名古屋オフィスで働きたい、③フィジカルAIやロボティクスの実機検証環境に惹かれた、④非上場化後の変革期にアセット型・高付加価値事業づくりへ挑戦したい、⑤ウルトラフレックスやリモートワークの柔軟性を活かし専門性を磨きたい、など。想定質問は、業務系と組込のどちらを軸にするか、顧客常駐への適応、PM・スペシャリストどちらのキャリアを描くか、資格・認定への取り組み、給与水準への納得感。逆質問は、配属候補の顧客常駐比率と残業・有給実績、Gen.2のKPIと部門目標、スペシャリスト・PM認定給の基準と金額、名古屋Labのプロジェクト内容、非上場化後に変わった評価・昇給の仕組みを聞くとよい。",
+      "interview_memo_en": "Motivation angles include: (1) joining the Gen.2 AI x IT x OT transformation in an engineer base spanning both enterprise systems and embedded/control; (2) working close to Chubu manufacturing at Nagoya Lab and the Shin-Nagoya Office in automotive and smart factory fields; (3) attraction to real-machine verification for physical AI and robotics; (4) taking on asset-based, higher-value business building during post-privatization transformation; and (5) using ultra-flex and remote work to deepen expertise. Expect questions on whether your axis is enterprise systems or embedded work, adaptability to customer-site assignments, whether you aim for PM or specialist careers, qualification and certification efforts, and acceptance of the salary level. Good reverse questions cover customer-site ratios and overtime and leave records for candidate assignments, Gen.2 KPIs and department goals, criteria and amounts for specialist and PM certification pay, Nagoya Lab project content, and how evaluation and raises changed after delisting.",
+      "links": {
+        "corporate": "https://www.fsi.co.jp/",
+        "recruit": "https://www.fsi.co.jp/recruit/career/index.html",
+        "ir": "https://tdnet-pdf.kabutan.jp/20250213/140120250212571374.pdf",
+        "press": "https://www.fsi.co.jp/company/news/index.html"
+      },
+      "press_releases": [
+        {
+          "title": "富士ソフト、Gen.2「構想から実装へ」 2026年の変革成果と2027年度の重点領域を発表 ～AI戦略が実装フェーズへ、フィジカルAIの共創やACTIONABLE AI Hubが始動～",
+          "title_en": "Fuji Soft Gen.2: from concept to implementation, 2026 transformation results and FY2027 focus areas",
+          "date": "2026-12-16",
+          "url": "https://www.fsi.co.jp/company/news/20261216.html",
+          "summary": "2025年の非上場化を経て2026年4月に開始した新戦略「Gen.2」の成果と2027年度重点領域を発表した。フィジカルAIではSchmalzとの協業、Qualcomm Partner NetworkへのSIパートナー参加とRobotics Center、NEDOのAMRリファレンスシステム、顧客PoCやスターターパッケージが進展。エージェンティックコマースの支援パッケージとStripe連携、ACTIONABLE AI HubとAI BPRプログラム、45の中核アセット「AI Asset Fabric」も始動した。2027年度は製造・流通・社会インフラ・エンタープライズDXに注力し、2027年1月1日に新組織へ移行する。",
+          "summary_en": "Fuji Soft announced results of Gen.2, launched in April 2026 after privatization in 2025, and its FY2027 focus areas. In physical AI, progress includes collaboration with Schmalz, SI partner participation in the Qualcomm Partner Network and a Robotics Center, NEDO's AMR reference system, customer PoCs, and starter packages. Agentic commerce support packages with Stripe collaboration, ACTIONABLE AI Hub and the AI BPR program, and 45 core assets in AI Asset Fabric also launched. FY2027 focuses on manufacturing, distribution, social infrastructure, and enterprise DX, with a new organization from January 1, 2027.",
+          "outlook": "2028年以降に調整後連結営業利益500億円以上を目標とし、AI戦略は構想から実装フェーズへ移ったと位置づける。利益率改善とアセット型収益の拡大が実現すれば、非上場化後の企業価値向上につながる。",
+          "outlook_en": "The company targets at least ¥50bn adjusted consolidated operating profit from 2028 onward and positions its AI strategy as moving from concept to implementation. Margin improvement and growth in asset-based revenue would lift enterprise value after privatization.",
+          "unique_approach": "組込・制御（OT）と業務系（IT）の両方を持つ強みをAIで接続する「AI×IT×OT」が独自。45アセットの再利用基盤と、業務成果に結びつけるAI BPRまで含める点も特徴。",
+          "unique_approach_en": "The distinctive approach is AI x IT x OT, connecting embedded/control (OT) with enterprise systems (IT) through AI, backed by a reuse platform of 45 assets and AI BPR that ties AI to business outcomes."
+        },
+        {
+          "title": "富士ソフト初となるロボット開発・実証の専用拠点「名古屋Lab」を開設 スマート工場とフィジカルAIの実装に向け、開発・共創・人財育成機能を強化",
+          "title_en": "Nagoya Lab opened as Fuji Soft's first dedicated robot development and verification base",
+          "date": "2026-10-01",
+          "url": "https://www.fsi.co.jp/company/news/20261001_2.html",
+          "summary": "富士ソフト初となるロボット開発・実証の専用拠点「名古屋Lab」を、名古屋市中区錦1-18-33 KDDI名古屋ビル1階（376㎡）に開設した。大型産業用ロボットを設置し、開発と実機検証、顧客との共創・デモ・導入前評価、エンジニア育成を行う。NEDOのポスト5Gロボティクスソフトウェアプラットフォーム事業の拠点でもあり、スマート工場とフィジカルAIの実装を中部圏から推進する。",
+          "summary_en": "Fuji Soft opened Nagoya Lab, its first dedicated robot development and verification base, on the first floor of the KDDI Nagoya Building in Nishiki, Naka-ku, Nagoya (376 sqm). Equipped with large industrial robots, it supports development and real-machine verification, customer co-creation, demos, pre-implementation evaluation, and engineer training. It also serves as a base for NEDO's post-5G robotics software platform project, advancing smart factories and physical AI from the Chubu region.",
+          "outlook": "製造業が集積する中部圏で、顧客工場への導入前検証や共創案件の獲得が期待できる。フィジカルAIのスターターパッケージやPoCと連動すれば、組込・制御の強みを高付加価値事業へ転換する拠点になる。",
+          "outlook_en": "In manufacturing-heavy Chubu, the lab should help win pre-implementation verification and co-creation projects for customer factories. Linked with physical AI starter packages and PoCs, it can convert embedded/control strength into higher-value business.",
+          "unique_approach": "ソフトウェア開発だけでなく大型ロボットの実機検証環境を自社拠点に持つ点が独自。組込・制御、AI、IT、顧客工場の実装を物理的に接続できる環境は、業務系中心のSIerにはない強み。",
+          "unique_approach_en": "Owning a real-machine verification environment with large robots, not just software development space, is distinctive. Physically connecting embedded/control, AI, IT, and customer factory implementation is a strength enterprise-focused SIers lack."
+        }
+      ],
+      "jobs": [
+        {
+          "title": "IoTエンジニア、ロボット制御エンジニア",
+          "title_en": "IoT Engineer / Robot Control Engineer",
+          "location": "新名古屋オフィス、名古屋Lab（在宅勤務補足あり）",
+          "salary": "450万～741万円",
+          "requirements": "生産管理・MESの設計・開発・QA・評価経験、ROS等を用いたロボット制御開発経験、または表面実装機の管理・周辺ソフトウェアの企画・開発・検査経験のいずれか。ソフトウェア開発、生産管理、生産性・品質の課題解決、PowerPoint資料作成ができれば尚可。使用言語・環境はC#、C++、Python、JavaScript、Windows・Linux、Oracle・SQL Server。",
+          "requirements_en": "Experience in production management or MES design, development, QA, or evaluation; robot control development using ROS or similar; or surface-mount equipment management and peripheral software planning, development, or inspection. Software development, production management, productivity and quality problem-solving, and PowerPoint documentation are pluses. Languages and environment include C#, C++, Python, JavaScript, Windows/Linux, and Oracle/SQL Server.",
+          "url": "https://job.axol.jp/qd/c/fujisoft/job/detail/EELv7NKeP9kVYJEDS"
+        },
+        {
+          "title": "モビリティ関連ソフトウェアエンジニア",
+          "title_en": "Mobility-Related Software Engineer",
+          "location": "新名古屋オフィス、刈谷オフィス",
+          "salary": "500万～576万円",
+          "requirements": "C言語開発経験5年以上、組込ソフトウェア開発経験。車載ECUソフトウェア、AUTOSAR統合、モデルベース開発、A-SPICE・機能安全・サイバーセキュリティ規格対応などの業務を担う可能性がある。月給261,000～301,000円と提示され、一般職種よりレンジが狭い点に注意。",
+          "requirements_en": "At least five years of C development experience and embedded software development experience. Work may include vehicle ECU software, AUTOSAR integration, model-based development, and A-SPICE, functional safety, and cybersecurity standards. Monthly salary is stated as ¥261,000-301,000, a narrower range than general roles.",
+          "url": "https://job.axol.jp/qd/c/fujisoft/job/detail/DGLX3zsTZKQG-"
+        },
+        {
+          "title": "業務系エンジニア",
+          "title_en": "Enterprise Systems Engineer",
+          "location": "新名古屋オフィス、名古屋オフィス（刈谷・豊田の東海圏メーカー・顧客先含む）",
+          "salary": "450万～741万円",
+          "requirements": "JavaまたはC#での開発経験4年以上。東海圏の大手メーカー向けWebアプリケーション・サービス、調達・物流基幹システム、パブリッククラウド製品などの開発を担う。環境はJava・C#、Windows・Linux、Oracle・SQL Server・PostgreSQL・MySQL。",
+          "requirements_en": "At least four years of development experience with Java or C#. Work covers web applications and services for major Tokai manufacturers, procurement and logistics core systems, and public-cloud products. Environment includes Java/C#, Windows/Linux, and Oracle, SQL Server, PostgreSQL, and MySQL.",
+          "url": "https://job.axol.jp/qd/c/fujisoft/job/detail/DePhqNz82D32-"
+        }
+      ],
+      "sources": [
+        "https://www.fsi.co.jp/company/about.html",
+        "https://www.fsi.co.jp/company/news/index.html",
+        "https://www.fsi.co.jp/company/news/20261216.html",
+        "https://www.fsi.co.jp/company/news/20261001_2.html",
+        "https://www.fsi.co.jp/recruit/works/occupation.html",
+        "https://www.fsi.co.jp/recruit/career/index.html",
+        "https://job.axol.jp/qd/c/fujisoft/job/detail/EELv7NKeP9kVYJEDS",
+        "https://job.axol.jp/qd/c/fujisoft/job/detail/DGLX3zsTZKQG-",
+        "https://job.axol.jp/qd/c/fujisoft/job/detail/DePhqNz82D32-",
+        "https://tdnet-pdf.kabutan.jp/20250213/140120250212571374.pdf",
+        "https://kitaishihon.com/company/9749/business",
+        "https://paiza.jp/career/job_offers/38757",
+        "https://paiza.jp/career/job_offers/38098"
+      ]
+    }
+  ],
+  "viz": {
+    "nssol": {
+      "photoLabel": "虎ノ門ヒルズビジネスタワー（本社）",
+      "photoLabel_en": "Toranomon Hills Business Tower (HQ)",
+      "nagoya": true,
+      "nagoyaNote": "中部支社・名古屋ルーセントタワー",
+      "nagoyaNote_en": "Chubu Branch, Nagoya Lucent Tower",
+      "salary": 936,
+      "overtime": 8.3,
+      "paidLeave": 73.2,
+      "employees": 10276,
+      "employeesLabel": "連結10,276名（単体4,102名）",
+      "employeesLabel_en": "10,276 consolidated (4,102 standalone)",
+      "revenue": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年度",
+          "2024年度",
+          "2025年度"
+        ],
+        "labels_en": [
+          "FY2023",
+          "FY2024",
+          "FY2025"
+        ],
+        "values": [
+          3106,
+          3383,
+          3813
+        ]
+      },
+      "profit": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年度",
+          "2024年度",
+          "2025年度"
+        ],
+        "labels_en": [
+          "FY2023",
+          "FY2024",
+          "FY2025"
+        ],
+        "values": [
+          350,
+          385,
+          442
+        ]
+      },
+      "segments": [
+        [
+          "ビジネスソリューション",
+          58
+        ],
+        [
+          "コンサルティング＆デジタルサービス",
+          27
+        ],
+        [
+          "グループ事業",
+          15
+        ]
+      ],
+      "segments_en": [
+        [
+          "Business Solutions",
+          58
+        ],
+        [
+          "Consulting & Digital Services",
+          27
+        ],
+        [
+          "Group Business",
+          15
+        ]
+      ],
+      "highlights": [
+        "平均年収935.7万円・残業月8.3時間",
+        "TAM型モデルで2030年営業利益率20％目標",
+        "名古屋に中部支社・東海事業所"
+      ],
+      "highlights_en": [
+        "¥9.357M average salary, 8.3h monthly overtime",
+        "TAM model targeting 20% operating margin by 2030",
+        "Chubu Branch and Tokai office in Nagoya area"
+      ]
+    },
+    "biprogy": {
+      "photoLabel": "豊洲ONビル（本社）",
+      "photoLabel_en": "Toyosu ON Building (HQ)",
+      "nagoya": true,
+      "nagoyaNote": "中部支社（栄・朝日会館）",
+      "nagoyaNote_en": "Chubu Branch (Asahi Kaikan, Sakae)",
+      "salary": 885,
+      "overtime": 16.9,
+      "paidLeave": 85.93,
+      "employees": 8801,
+      "employeesLabel": "連結8,801名（単体4,359名）",
+      "employeesLabel_en": "8,801 consolidated (4,359 standalone)",
+      "revenue": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年度",
+          "2024年度",
+          "2025年度"
+        ],
+        "labels_en": [
+          "FY2023",
+          "FY2024",
+          "FY2025"
+        ],
+        "values": [
+          3701,
+          4040,
+          4337
+        ]
+      },
+      "profit": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年度",
+          "2024年度",
+          "2025年度"
+        ],
+        "labels_en": [
+          "FY2023",
+          "FY2024",
+          "FY2025"
+        ],
+        "values": [
+          333,
+          391,
+          426
+        ]
+      },
+      "segments": [
+        [
+          "システムサービス",
+          32.5
+        ],
+        [
+          "アウトソーシング",
+          22.4
+        ],
+        [
+          "ハードウェア",
+          17.4
+        ],
+        [
+          "サポートサービス",
+          13.8
+        ],
+        [
+          "ソフトウェア",
+          10.9
+        ],
+        [
+          "その他",
+          3.0
+        ]
+      ],
+      "segments_en": [
+        [
+          "System Services",
+          32.5
+        ],
+        [
+          "Outsourcing",
+          22.4
+        ],
+        [
+          "Hardware",
+          17.4
+        ],
+        [
+          "Support Services",
+          13.8
+        ],
+        [
+          "Software",
+          10.9
+        ],
+        [
+          "Other",
+          3.0
+        ]
+      ],
+      "highlights": [
+        "有給取得率85.93％・離職率2.7％",
+        "BankVisionなど地域金融に強い業界アセット",
+        "名古屋・栄に中部支社、豊田営業所も"
+      ],
+      "highlights_en": [
+        "85.93% paid-leave usage, 2.7% turnover",
+        "Industry assets strong in regional finance, incl. BankVision",
+        "Chubu Branch in Sakae, Nagoya, plus Toyota office"
+      ]
+    },
+    "fujisoft": {
+      "photoLabel": "横浜・桜木町（本社）",
+      "photoLabel_en": "Sakuragicho, Yokohama (HQ)",
+      "nagoya": true,
+      "nagoyaNote": "新名古屋オフィス・名古屋Lab",
+      "nagoyaNote_en": "Shin-Nagoya Office and Nagoya Lab",
+      "salary": 640,
+      "overtime": 23.4,
+      "paidLeave": 68.9,
+      "employees": 20678,
+      "employeesLabel": "連結20,678名（単体10,153名）",
+      "employeesLabel_en": "20,678 consolidated (10,153 standalone)",
+      "revenue": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年12月期",
+          "2024年12月期",
+          "2025年12月期"
+        ],
+        "labels_en": [
+          "FY2023 (Dec)",
+          "FY2024 (Dec)",
+          "FY2025 (Dec)"
+        ],
+        "values": [
+          2989,
+          3175,
+          3340
+        ]
+      },
+      "profit": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年12月期",
+          "2024年12月期"
+        ],
+        "labels_en": [
+          "FY2023 (Dec)",
+          "FY2024 (Dec)"
+        ],
+        "values": [
+          207,
+          220
+        ]
+      },
+      "segments": [
+        [
+          "業務系ソフトウェア",
+          37.1
+        ],
+        [
+          "組込系/制御系",
+          26.1
+        ],
+        [
+          "プロダクト・サービス等",
+          31.3
+        ],
+        [
+          "その他・ファシリティ",
+          5.5
+        ]
+      ],
+      "segments_en": [
+        [
+          "Business Software",
+          37.1
+        ],
+        [
+          "Embedded/Control",
+          26.1
+        ],
+        [
+          "Products & Services etc.",
+          31.3
+        ],
+        [
+          "Other/Facility",
+          5.5
+        ]
+      ],
+      "highlights": [
+        "単体10,153名・連結20,678名の大規模技術者集団",
+        "AI×IT×OTのGen.2変革（非上場化後）",
+        "名古屋Labでロボット実機検証"
+      ],
+      "highlights_en": [
+        "Large engineer base: 10,153 standalone, 20,678 consolidated",
+        "Gen.2 AI x IT x OT transformation after privatization",
+        "Real-machine robot verification at Nagoya Lab"
+      ]
+    }
+  }
+}

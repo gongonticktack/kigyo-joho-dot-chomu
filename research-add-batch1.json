@@ -1,0 +1,608 @@
+{
+  "companies": [
+    {
+      "slug": "scsk",
+      "name": "SCSK",
+      "name_en": "SCSK Corporation",
+      "industry": "情報・通信業（総合ITサービス／SIer）",
+      "industry_en": "IT services (general IT services / systems integrator)",
+      "hq": "東京都江東区豊洲3-2-20 豊洲フロント",
+      "founded": "1969年10月25日",
+      "employees": "連結21,015名（2026年3月31日）",
+      "capital": "22,088百万円",
+      "representative": "代表取締役 執行役員 社長 當麻隆昭",
+      "listing": "非上場（2026年3月に上場廃止、住友商事グループ）",
+      "business": "住友商事グループの総合ITサービス企業で、ITコンサルティング、システム開発、検証サービス、ITインフラ構築、ITマネジメント、ITハード・ソフト販売、BPOまでを手がけるフルラインアップ型SIer。2026年3月期のサービス別売上構成は保守運用・サービス38.2％、システム開発32.4％、システム販売29.4％。セグメント別ではITプラットフォームが売上の約43％を占め、産業IT約27％、ITマネジメント約9.8％、金融IT約8.7％、ITソリューション約7.9％が続く。主要顧客は製造・自動車／モビリティ、通信、エネルギー、流通・サービス、メディア、銀行・証券等の金融機関。代表サービスはAIエージェント基盤『NebulaCore』、AI駆動開発『NebulaCore DevCond』、ITインフラ技術体系『NebulaShift』、ERP『PROACTIVE』、グループのベリサーブによる検証サービス『TESTRA』、ネットワンシステムズ経由のネットワーク／セキュリティ製品・構築。強みは商社グループの顧客基盤に加え、ネットワーク・セキュリティ、データセンター／クラウド運用、BPO、検証まで自前で揃う幅広さ。弱み・留意点はネットワン連結でシステム販売・製品比率が急拡大し、製品市況や統合実行の影響を受けやすくなったこと、自動車向け検証など一部事業の利益圧力。CTCとは商社系・製品販売型で似るが、SCSKは運用・BPO・検証とネットワンのネットワーク基盤が厚く、TISのような決済特化型とは性格が異なる。",
+      "business_en": "Sumitomo Corporation group's full-lineup IT services company covering consulting, system development, verification, infrastructure, IT management, hardware/software sales and BPO. FY2026/3 revenue mix: maintenance/operations/services 38.2%, system development 32.4%, system sales 29.4%. By segment, IT Platform is about 43% of revenue, followed by Industrial IT 27%, IT Management 9.8%, Financial IT 8.7% and IT Solutions 7.9%. Customers span manufacturing/automotive mobility, telecom, energy, distribution, media, banks and securities. Key offerings include the NebulaCore AI-agent platform, NebulaCore DevCond AI-driven development, NebulaShift infrastructure framework, PROACTIVE ERP, Veriserve's TESTRA verification, and Net One Systems' network/security products. Strengths: trading-house customer base plus in-house network/security, data-center/cloud operations, BPO and verification. Risks: the Net One consolidation sharply raised product-sales exposure and integration execution matters; some automotive verification profit pressure was noted. Similar to CTC as a trading-house-affiliated vendor, but with thicker managed services/BPO/verification and network base, unlike payment-focused TIS.",
+      "financials": "連結売上収益は2024年3月期4,803億円→2025年3月期5,961億円→2026年3月期7,803億円、営業利益は570億円→661億円→863億円（営業利益率11.1％）と3期連続で拡大した。2026年3月期は売上+30.9％、営業利益+30.5％で、ネットワンシステムズの連結子会社化に加え、システム開発、保守運用・サービス、システム販売がいずれも伸長したことが主因。セグメント営業利益はITプラットフォーム341億円、産業IT296億円、ITマネジメント129億円、金融IT102億円等。新中期経営計画『Next Dimension 2030』（2026〜2030年度）では2030年度に利益を2025年度比で概ね倍増、営業利益率15％以上を掲げ、2年以内のAI駆動開発100％適用や2027年4月のネットワンシステムズ吸収合併も示されている。統合検討時の前提として2030年度売上1兆円到達や営業利益1,500億〜1,700億円規模も語られたが、確定目標とは分けて読む必要がある。",
+      "financials_en": "Consolidated revenue rose from ¥480.3bn (FY2024/3) to ¥596.1bn (FY2025/3) to ¥780.3bn (FY2026/3); operating profit from ¥57.0bn to ¥66.1bn to ¥86.3bn (11.1% margin). FY2026 growth (+30.9% revenue, +30.5% operating profit) was driven mainly by consolidating Net One Systems plus growth in development, maintenance/services and system sales. The new mid-term plan 'Next Dimension 2030' targets roughly doubling FY2025 profit by FY2030 with operating margin of at least 15%, 100% AI-driven development within two years, and absorbing Net One Systems in April 2027. Figures such as ¥1tn revenue by 2030 were discussed as integration assumptions and should be read separately from formal targets.",
+      "avg_salary": "平均年収は単体2026年3月期で796.9万円（平均年齢約42歳8か月、賞与・基準外賃金含む）。前年2025年3月期は787.7万円だった。これらは有価証券報告書等の公式開示をまとめた二次集計に基づく。大塚商会（1,027.6万円）やTIS（828.9万円）と比べると水準はやや低めで、平均年齢の高さも踏まえて読む必要がある。公式求人のモデル例では銀行向けモバイルアプリ開発で若手クラス450万〜600万円、チームリーダークラス650万〜850万円と示されており、職種・等級で幅がある。全社員対象の『学び手当』月5,000円や在宅勤務手当・出社手当月5,000円などの制度も求人ページに記載がある。年齢別年収の公式開示は未取得。",
+      "overtime": "月平均残業時間は22時間とされる（公式開示をまとめた二次集計、年度・集計範囲は資料により2025年3月期／2026年3月期と表記が分かれるため定義に留意）。勤務は9:00〜17:30の7.5時間制が基本で、コアタイムなしのフルフレックス（フレキシブルタイム5:00〜22:00）が公式求人に明記されている。離職率は3.6％と低水準で、後述の有給取得率の高さと合わせ、ワークライフバランス面の評価が高い会社と言える。リモートワークは制度として導入され、求人では会社が認めた就業場所での勤務や在宅勤務手当が示されるが、プロジェクトにより出社頻度は異なる。副業・兼業は『スマートワーク・プラス』制度で事前許可・届出により可能とされる。",
+      "paid_leave": "有給休暇取得率は88.6％（平均取得17.1日、2026年3月期の公式開示をまとめた二次集計）。前年は89.4％・17.2日とされ、SIerの中でも突出して高い水準を維持している。離職率3.6％と合わせて、休暇の取りやすさと定着率の両面で強みがある。名古屋拠点は中部オフィス（名古屋市中区錦2-16-26 SC伏見BLDG.）で、製造業・自動車関連プロジェクトの求人が公式に出ており、伏見エリアで勤務できる。グループのSCSKサービスウェアも同ビルに名古屋センターを置く。転勤・配属の希望がどこまで通るかは選考時に確認したい点で、プロジェクト単位の常駐有無も職種ごとに異なる。",
+      "hiring": "キャリア採用はアプリケーションエンジニア（製造業・金融・モビリティ等）、AD/ADAS開発基盤エンジニア、SAPコンサルタント／エンジニア、PM/PL、インフラ・セキュリティ系など幅広い職種で募集されている。選考は職種別で、共通の標準フロー詳細は公式ページで確認できず未取得。資格取得報奨制度や、7段階の専門性認定制度（段階に応じた手当・一時金）があるが、金額の詳細は未取得。研修は『SCSK i-University』に200以上のコースがあり、全社員に学び手当月5,000円が支給される。人材公募制度・社内FA制度、CDPによるキャリア面談など、社内異動・キャリア形成の仕組みも整備されている。名古屋勤務の製造業向け求人もあり、地元志向でも応募先がある。",
+      "hiring_en": "Mid-career hiring covers application engineers (manufacturing, finance, mobility), AD/ADAS platform engineers, SAP consultants/engineers, PM/PLs, and infrastructure/security roles. Selection is role-specific; a standardized common flow was not confirmed on official pages (not obtained). There are qualification incentive and 7-level specialist certification systems, but exact amounts were not obtained. Training includes 200+ courses at SCSK i-University, a ¥5,000/month learning allowance for all employees, internal job posting/FA systems and CDP career meetings. Nagoya-based manufacturing roles are also posted.",
+      "tech_stack": "技術スタックはJava、C#、Kotlin、Swift、Flutter等のアプリ開発に加え、AWS（ECS、Lambda、VPC、CloudWatch、CDKによるIaC）、Jenkins、GitHub、Jira、Confluence等の開発基盤。求人ではClaude CodeやGitHub Copilotの活用経験も歓迎要件に挙がる。注力領域はAIで、AIエージェントの開発・実行・管理を支援する『NebulaCore』、要件定義からテストまで全工程をAIエージェントで支援するAI駆動開発ワークフロー（品質プロセス『SmartEpisode Plus (SE+)』を組み込み、独立したAI品質チェックエージェントとベリサーブの『TESTRA』を併用）を展開。2026年度末までに約4,000名のエンジニアへ実践研修を行う計画も公表されている。ネットワーク・セキュリティはネットワンシステムズとの統合で強化され、2030年にセキュリティ事業1,600億円超を目指す構想も示された。",
+      "tech_stack_en": "Stack includes Java, C#, Kotlin, Swift and Flutter; AWS (ECS, Lambda, VPC, CloudWatch, CDK IaC); Jenkins, GitHub, Jira and Confluence. Job postings welcome Claude Code / GitHub Copilot experience. AI is a focus: NebulaCore for agent development/execution/management, and an AI-driven development workflow covering requirements through testing, embedding the SmartEpisode Plus quality process, an independent AI quality-check agent and Veriserve's TESTRA, with practical training for about 4,000 engineers by end-FY2026. Network/security is being strengthened through Net One Systems integration.",
+      "interview_memo": "志望動機の切り口は複数用意したい。①住友商事グループ＋ネットワン統合でネットワーク／セキュリティまで含めた総合力に惹かれた、②NebulaCoreやAI駆動開発など『AX Enabler』としての変革支援に参画したい、③製造・モビリティや金融など自分のドメイン経験を活かせる、④名古屋・中部オフィスで地場の製造業顧客を支援したい、⑤有給取得率88.6％・離職率3.6％・学び手当など働き方と成長支援。逆質問は、ネットワン合併（2027年4月）で組織・担当顧客がどう変わるか、AI駆動開発の適用率と品質・生産性の指標、配属決定プロセスと名古屋案件の構成、資格報奨・専門性認定手当の金額、プロジェクトごとのリモート頻度。想定質問は、なぜSCSKか（CTC・TIS・NTTデータとの違い）、顧客・ベンダーを巻き込んだリード経験、生成AIの活用と出力検証の方法、製造／金融ドメイン知識の深さ。",
+      "interview_memo_en": "Motivation angles: (1) Sumitomo group + Net One integration giving end-to-end network/security capability; (2) joining NebulaCore / AI-driven development as an 'AX Enabler'; (3) applying manufacturing/mobility or finance domain experience; (4) supporting local manufacturers from the Nagoya Chubu Office; (5) 88.6% paid-leave usage, 3.6% turnover and learning support. Reverse questions: how the April 2027 Net One merger changes organization/accounts; AI workflow adoption and quality/productivity metrics; assignment process and Nagoya project mix; qualification/specialist allowance amounts; remote frequency by project. Likely questions: why SCSK vs CTC/TIS/NTT DATA; leading customers/vendors; generative AI use and verification; domain depth.",
+      "links": {
+        "corporate": "https://www.scsk.jp/",
+        "recruit": "https://www.scsk.jp/recruit/career/hr/",
+        "ir": "https://www.scsk.jp/ir/library/valuable/pdf/scsk/yuho202603_4Q.pdf",
+        "press": "https://www.scsk.jp/news/2026/pdf/20261019.pdf"
+      },
+      "press_releases": [
+        {
+          "title": "システム開発・保守の全工程をカバーする「AI駆動開発ワークフロー」の導入開始",
+          "title_en": "Launch of AI-driven development workflow covering the full system development and maintenance process",
+          "date": "2026-11-30",
+          "url": "https://www.scsk.jp/news/2026/pdf/20261130.pdf",
+          "summary": "2026年10月から、要件定義・設計・実装・テストの全工程をAIエージェントが支援するAI駆動開発ワークフローを導入。品質プロセス『SmartEpisode Plus (SE+)』を組み込み、15年分の成果物品質チェック観点を持つ独立したAI品質チェックエージェントと、ベリサーブのテスト設計エージェント『TESTRA』を併用する。2026年度末までに単体約8,000名の半数にあたる約4,000名のエンジニアへ実践研修を行う計画。",
+          "summary_en": "From October 2026, SCSK introduced an AI-driven development workflow where AI agents support requirements, design, implementation and testing, embedding its SmartEpisode Plus quality process, an independent AI quality-check agent built on 15 years of review viewpoints, and Veriserve's TESTRA test-design agent. Practical training for about 4,000 engineers is planned by end-FY2026.",
+          "outlook": "プロジェクトマネジメントやセキュア・バイ・デザインへの拡張、保守ワークフローと品質チェックエージェントの『NebulaCore DevCond』への搭載を2026年度中に進める計画。",
+          "outlook_en": "Planned expansion to project management and secure-by-design, plus adding the maintenance workflow and quality-check agent to NebulaCore DevCond during FY2026.",
+          "unique_approach": "コーディング支援など部分最適ではなく、ウォーターフォール全工程をつないで工程間の手戻り・見えない作業を減らす設計。人とAIの二重品質チェックで、速度と品質を両立させる点が独自性。",
+          "unique_approach_en": "Rather than isolated coding assistance, it connects the whole waterfall process to cut handoff rework, with double human/AI quality checks balancing speed and quality."
+        },
+        {
+          "title": "AIエージェント活用による企業変革を支援する「NebulaCore」をリリース",
+          "title_en": "Release of NebulaCore to support corporate transformation through AI agents",
+          "date": "2026-10-19",
+          "url": "https://www.scsk.jp/news/2026/pdf/20261019.pdf",
+          "summary": "AIエージェントの開発・実行・管理をセキュリティ／ガバナンス込みで支援するサービス『NebulaCore』をリリース。構想から定着までのプロフェッショナルサービスとプラットフォームを組み合わせ、エージェントライブラリでベストプラクティスを共有・再利用できる。ITインフラ技術体系『NebulaShift』の上に構築されている。",
+          "summary_en": "SCSK released NebulaCore, a service for developing, running and managing AI agents with security and governance, combining a platform with professional services from concept to adoption and an agent library for sharing best practices, built on the NebulaShift framework.",
+          "outlook": "製造・流通・金融向けの業界／業務テンプレート拡充、基幹システム連携、エージェント同士が自律連携するAgent-to-Agentへの発展、ガバナンス／セキュリティの継続強化を掲げる。",
+          "outlook_en": "Roadmap includes industry templates for manufacturing, distribution and finance, core-system integration, Agent-to-Agent autonomous collaboration, and continued governance/security strengthening.",
+          "unique_approach": "部門ごとの単発ツールではなく、エージェントを再利用可能な企業資産として扱い、導入時点から標準ガバナンス・ガードレール・監査ログを組み込む点が独自アプローチ。",
+          "unique_approach_en": "Treats agents as reusable corporate assets rather than one-off departmental tools, with standard governance, guardrails and audit logs from introduction."
+        }
+      ],
+      "jobs": [
+        {
+          "title": "アプリケーションエンジニア│大手製造業プロジェクトでPL・PMを目指す（名古屋）",
+          "title_en": "Application Engineer aiming for PL/PM on major manufacturing projects (Nagoya)",
+          "location": "中部オフィス（愛知県名古屋市中区錦・伏見）および会社が認めた就業場所",
+          "salary": "未取得",
+          "requirements": "Java/C#によるアプリケーション開発経験3年以上、基本情報技術者等の基礎資格、チームリード／PMへ役割を広げる意向。歓迎：製造業システム経験、サブリーダー／レビュー経験、進捗・品質・課題管理、業務知識、GitHub Copilot／Claude Code活用経験。",
+          "requirements_en": "3+ years of Java/C# application development, basic IT qualification (e.g. Fundamental Information Technology Engineer), intent to grow into team lead/PM. Preferred: manufacturing systems, sub-leader/review, progress/quality/issue management, domain knowledge, GitHub Copilot/Claude Code.",
+          "url": "https://hrmos.co/pages/scsk-recruit/jobs/0621"
+        },
+        {
+          "title": "自動車向けAD/ADAS開発基盤エンジニア（AWS）",
+          "title_en": "AD/ADAS Development Platform Engineer for Automotive (AWS)",
+          "location": "客先常駐（大宮）",
+          "salary": "未取得（応相談）",
+          "requirements": "AWS等クラウドの設計・構築経験1年以上、Webフロントエンドまたはバックエンド開発経験2年以上、関係者との合意形成力、英語コミュニケーションへの抵抗のなさ。リード候補は5〜10名規模のPL/PM経験2年以上。歓迎：クラウド運用、IaC/CI/CD/テスト自動化、生成AI評価、組込み・自動車ソフト経験。",
+          "requirements_en": "1+ years AWS/cloud design and build, 2+ years web frontend or backend development, consensus-building skills, willingness to communicate in English; lead candidates need 2+ years PL/PM managing 5-10 people. Preferred: cloud operations, IaC/CI/CD/test automation, generative AI evaluation, embedded/automotive software.",
+          "url": "https://hrmos.co/pages/scsk-recruit/jobs/0661"
+        },
+        {
+          "title": "銀行向けモバイルアプリ開発エンジニア／将来の組織リーダー候補",
+          "title_en": "Mobile App Development Engineer for Banking / Future Organization Leader",
+          "location": "豊洲本社（東京都江東区）",
+          "salary": "モデル例：若手クラス450万〜600万円、チームリーダークラス650万〜850万円",
+          "requirements": "iOS（Objective-C/Swift）2年以上、またはAndroid（Java/Kotlin）2年以上、またはFlutter 2年以上の開発経験。歓迎：約5名規模のPM/PL経験2年以上、アジャイル／スクラム経験。",
+          "requirements_en": "2+ years iOS (Objective-C/Swift), Android (Java/Kotlin), or Flutter development. Preferred: 2+ years PM/PL experience with about 5 people, agile/Scrum experience.",
+          "url": "https://hrmos.co/pages/scsk-recruit/jobs/0423"
+        }
+      ],
+      "sources": [
+        "https://www.scsk.jp/news/2026/pdf/20260325_3.pdf",
+        "https://www.scsk.jp/ir/library/valuable/pdf/scsk/yuho202603_4Q.pdf",
+        "https://www.scsk.jp/news/2026/pdf/20261130.pdf",
+        "https://www.scsk.jp/news/2026/pdf/20261019.pdf",
+        "https://hrmos.co/pages/scsk-recruit/jobs/0621",
+        "https://hrmos.co/pages/scsk-recruit/jobs/0661",
+        "https://hrmos.co/pages/scsk-recruit/jobs/0423",
+        "https://www.scsk.jp/recruit/career/hr/",
+        "https://www.scsk.jp/corp_en/base.html",
+        "https://www.sumitomocorp.com/-/media/Files/hq/ir/explain/business/20260527Presentation.pdf?sc_lang=ja",
+        "https://www.scsk.jp/ir/library/report/pdf/scsk/scsk_report2026_07.pdf",
+        "https://venture-rookies.com/articles/detail/1381/"
+      ]
+    },
+    {
+      "slug": "otsuka-shokai",
+      "name": "大塚商会",
+      "name_en": "OTSUKA CORPORATION",
+      "industry": "情報・通信業（IT商社／SIer）",
+      "industry_en": "IT services (IT distributor / systems integrator)",
+      "hq": "東京都千代田区飯田橋2-18-4",
+      "founded": "1961年7月17日",
+      "employees": "単体8,287名、連結子会社含む10,079名（2025年末）",
+      "capital": "10,374百万円",
+      "representative": "代表取締役社長 大塚裕司",
+      "listing": "東証プライム市場（4768）",
+      "business": "国内中堅・中小企業を主顧客とするIT商社／SIerで、『オフィスまるごと』を掲げITからオフィス用品まで一窓口で提案するのが最大の特徴。事業は2セグメントで、2025年12月期はシステムインテグレーション事業が売上9,029億円（約68％）、サービス＆サポート事業が4,199億円（約32％）。SI事業はPC・複合機・サーバ・ソフト・ネットワーク機器の販売と受託開発・ネットワーク構築、サービス＆サポートはオフィス用品通販『たのめーる』、保守・サポート『たよれーる』、サプライ、教育・アウトソーシングが柱。取引企業数は31.1万社（2025年、+5.4％）、1社当たり売上高373万円。代表サービスは『たのめーる』『たよれーる』、基幹業務パッケージ『SMILE』、ドキュメントソリューションODS、セキュリティOSM、『たよれーる ビジネスAIエージェント』、CAD/PDM/PLMソリューション等。強みは全国の対面営業・サポート網、中小企業のIT人材不足を補う伴走型支援、保守・サプライのストック型収益、マルチベンダーの中立性。弱みは製品販売比率が高く営業利益率は約6.8％と開発・サービス中心のSIerより低めで、PC買替サイクルやWindows EOS需要の反動を受けやすいこと。大企業向け受託開発中心のSCSK/TISとは顧客層・収益構造が大きく異なる。",
+      "business_en": "IT distributor/SIer serving mainly domestic mid-sized and SME customers, proposing everything from IT to office supplies through one window. FY2025/12 segments: System Integration ¥902.9bn (about 68%) and Service & Support ¥419.9bn (about 32%). SI covers PCs, multifunction printers, servers, software and network equipment sales plus contract development; Service & Support covers the Tanome-ru office-supply mail order, Tayore-ru maintenance/support, supplies, education and outsourcing. Trading companies numbered 311,000 in 2025 with ¥3.73m sales per company. Key offerings: Tanome-ru, Tayore-ru, SMILE core package, ODS document solutions, OSM security, Tayore-ru Business AI Agent, CAD/PDM/PLM. Strengths: nationwide face-to-face sales/support, accompaniment for SMEs lacking IT staff, recurring maintenance/supply revenue, multi-vendor neutrality. Weakness: product-sales-heavy mix with about 6.8% operating margin and exposure to PC replacement/EOS demand cycles, unlike large-enterprise development-centric SCSK/TIS.",
+      "financials": "連結売上高は2023年12月期9,774億円→2024年12月期1兆1,077億円→2025年12月期1兆3,228億円、営業利益は630億円→744億円→899億円と、売上・利益とも3年連続で過去最高を更新した。2025年12月期は売上+19.4％、営業利益+21.0％で、Windows 10 EOSに伴うPC販売の急増（PC出荷215万台、+51.1％）やセキュリティOSMの伸長（+26.1％）が牽引した。2026年12月期の期初計画は売上1兆3,110億円（-0.9％）、営業利益900億円（+0.1％）で、SI事業の反動減をサービス＆サポート事業の成長（+8.1％計画）で補う構図。中・長期経営方針では営業利益率・経常利益率7％以上の定着を掲げ、2025年実績の営業利益率は約6.8％。KPIとして取引企業数成長率2％、1社当たり売上高成長率3％、営業利益成長率6％、ROE13％以上、配当性向50％以上が示されている（二次集計含む）。",
+      "financials_en": "Consolidated revenue: ¥977.4bn (FY2023/12) → ¥1,107.7bn (FY2024/12) → ¥1,322.8bn (FY2025/12); operating profit ¥63.0bn → ¥74.4bn → ¥89.9bn, record highs for three straight years. FY2025 growth (+19.4% revenue, +21.0% operating profit) was driven by Windows 10 EOS PC demand (2.15m PCs, +51.1%) and OSM security growth (+26.1%). Initial FY2026 plan: revenue ¥1,311bn (-0.9%), operating profit ¥90bn (+0.1%), with Service & Support growth offsetting SI pullback. Mid/long-term policy targets sustained operating/ordinary margins of at least 7% (FY2025 operating margin about 6.8%).",
+      "avg_salary": "平均年収は単体2025年12月期で1,027.6万円（平均年齢42.0歳、平均勤続17.6年）。採用サイトの公表値でも役員除く1,027万円とされ、SIer・IT商社の中でもトップクラスに高い。中途技術職のモデル年収は20代後半620万円、30代半ば800万円、40代半ば1,000万円と紹介されている（二次集計含む）。年齢別では25歳664万円、45歳1,212万円という集計例もある。勤続年数の長さと合わせて、長く働くほど報われる賃金カーブが特徴で、離職率3.0％の低さとも整合する。業績連動の賞与・インセンティブの詳細な算定方法は未取得のため、選考時に確認したい。",
+      "overtime": "残業時間は定義により数値が分かれる。サステナビリティデータに基づく二次集計では法定外労働時間は月14.3時間とされる一方、別の二次集計では月24.9時間、求人票では職種により月平均20〜30時間、裁量労働制では固定残業30時間含みと記載される例もある。比較時は定義の違いに注意が必要で、本ページの数値表示は法定外労働時間14.3時間を採用した。勤務は9:00〜17:30の7.5時間制が基本で、職種によりコアなしフレックスや専門業務型裁量労働制が適用される。リモートワークは職種依存で、週1〜2日または週2〜3日の在宅勤務例が求人に示されている。副業については求人媒体に『副業可（相談）』の記載例があるが、公式制度としての確認は未取得。",
+      "paid_leave": "有給休暇取得率は63.9％（平均取得11.5日、2025年の二次集計）。採用関連の集計では約65％ともされる。SCSK（88.6％）やTIS（66.0％）と比べると取得率は低めだが、年間休日は127日（2025年）で、ストック休暇（最大100日）や5年ごとのリフレッシュ休暇・慰労金など長期休暇制度は充実している。離職率は3.0％（2025年、公式採用FAQ）、新卒3年定着率は85.6％。名古屋拠点は中部支社（名古屋市中区丸の内3-23-20 HF桜通ビルディング13階）で、インフラエンジニア、サービスエンジニア、CADシステムエンジニア、営業などの職種が置かれている。全国転勤の可能性は職種により異なるため要確認。",
+      "hiring": "キャリア採用は職種別採用で、ITソリューション営業（エリア営業、通信・ネットワーク営業、業種SI営業、CAD営業、大型顧客営業、たのめーる、販売パートナー卸営業）、SE（アプリケーションエンジニア、Web開発／プリセールス支援、インフラエンジニア、サービスエンジニア、CADシステムエンジニア、社内SE）、スタッフ（データサイエンティスト、MD／販促企画、海外調達、AI活用営業DX企画推進）などから1職種を選んで応募する。複数職種への同時応募・再受験は原則不可で、各職種とも採用は若干名。選考はエントリー→書類選考→筆記・適性検査→複数回面接→内定が目安とされる（二次集計含む）。共通要件は大卒程度、多くの職種で普通自動車免許。資格取得支援は一時金・月額加算があるとされるが金額は未取得。研修は職種別の中途研修、トレーナー指導、社内外IT研修が用意されている。",
+      "hiring_en": "Mid-career hiring is by job type: IT solution sales (area, telecom/network, industry SI, CAD, large-account, Tanome-ru, partner wholesale), SE roles (application, web/pre-sales, infrastructure, service, CAD system, internal SE), and staff roles (data scientist, MD/promotion, overseas procurement, AI sales-DX planning). Applicants choose one job type; concurrent applications and re-examination are in principle not accepted, and each role hires only a few people. Flow is roughly entry, document screening, written/aptitude test, multiple interviews, offer. Common requirements: university degree or equivalent and, for many roles, a driver's license. Qualification support includes lump sums and monthly additions, but amounts were not obtained.",
+      "tech_stack": "技術・注力領域はMicrosoft 365／Azure／Copilot・Copilot Studio、VMware／Hyper-V等の仮想化、UTM/VPN等のネットワーク・セキュリティ、基幹パッケージSMILE、CAD/PDM/PLM/MESなど、中堅・中小企業の現場で使われる実務技術が中心。AI活用ではJAPAN AI AGENTを基盤にした『たよれーる ビジネスAIエージェント』、生成AIチャット『たよれーる neoAI Chat/mini』、DifyやAzure AI Foundry Agent Service、Azure OpenAI Serviceの導入支援、dotDataによるデータ分析・モデル評価支援を展開。2026年度はAIとセキュリティが重点領域で、クラウド／Webサービス利用者は約490万人、クラウド関連売上は約720億円規模と報告されている（資料により集計範囲に留意）。自社開発の先端技術よりも、顧客のIT人材不足を補う導入・運用・伴走支援の実装力が強み。",
+      "tech_stack_en": "Focus technologies are practical SME-oriented: Microsoft 365/Azure/Copilot, VMware/Hyper-V virtualization, UTM/VPN network security, SMILE core package, CAD/PDM/PLM/MES. AI offerings include Tayore-ru Business AI Agent built on JAPAN AI AGENT, neoAI Chat, Dify / Azure AI Foundry / Azure OpenAI adoption support, and dotData analytics support. AI and security are FY2026 focus areas; cloud/web-service users were reported at about 4.9 million with roughly ¥72bn cloud-related revenue. Strength lies in implementation and accompaniment support compensating for customers' IT staffing gaps rather than frontier in-house R&D.",
+      "interview_memo": "志望動機の切り口は、①31.1万社の取引企業基盤と『オフィスまるごと』の一窓口提案、②『たのめーる』『たよれーる』のストック型収益モデル、③平均年収1,027.6万円・離職率3.0％・勤続17.6年の安定性、④IT人材不足の中堅・中小企業へのAI／セキュリティ伴走支援、⑤名古屋・中部支社で地場企業を支援したい、など。逆質問は、職種別採用後の異動・ローテーションの実態、全国転勤の頻度と希望反映、営業とSEの協働体制と評価・インセンティブ、職種ごとのリモート頻度、資格手当の金額、AIエージェントの顧客導入・定着の進み具合。想定質問は、なぜその職種か・なぜ大塚商会か（他SIer／IT商社との違い）、新規開拓や顧客課題発見の経験、普通免許と全国転勤への対応可否、パッケージ／インフラ／CAD／セキュリティの経験、中小企業と長期関係を築く工夫。",
+      "interview_memo_en": "Motivation angles: (1) 311,000 trading companies and one-window 'whole office' proposals; (2) recurring Tanome-ru/Tayore-ru model; (3) ¥10.28m average salary, 3.0% turnover, 17.6-year tenure; (4) AI/security accompaniment for SMEs lacking IT staff; (5) supporting local companies from the Nagoya Chubu branch. Reverse questions: job-type transfer/rotation reality; nationwide transfer frequency and preference handling; sales-SE collaboration and incentives; remote frequency by role; qualification allowance amounts; AI agent adoption progress. Likely questions: why this job type and why Otsuka vs other SIers/distributors; new-business development; license and transfer acceptance; package/infrastructure/CAD/security experience; building long-term SME relationships.",
+      "links": {
+        "corporate": "https://www.otsuka-shokai.co.jp/",
+        "recruit": "https://jinzai.otsuka-shokai.co.jp/career/recruit/",
+        "ir": "https://www.otsuka-shokai.co.jp/corporate/ir/",
+        "press": "https://www.otsuka-shokai.co.jp/corporate/release/"
+      },
+      "press_releases": [
+        {
+          "title": "各種システムと連携するAIエージェントサービスを提供開始 「たよれーる ビジネスAIエージェント」で中堅・中小企業の業務効率化を支援",
+          "title_en": "Launch of Tayore-ru Business AI Agent service integrating with various systems to support SME efficiency",
+          "date": "2026-02-03",
+          "url": "https://www.otsuka-shokai.co.jp/corporate/release/2026/260203.html",
+          "summary": "JAPAN AI AGENTを基盤に大塚商会独自のエージェントとサポートを組み合わせた『たよれーる ビジネスAIエージェント』を提供開始（2026年3月中旬サービス開始）。業務別エージェント110種以上を用意し、SMILE販売のデータ分析エージェントや、Outlook／SFA／ニュースを活用する営業訪問準備エージェントなどを展開。価格はスタンダード月額13万円＋1ユーザー月額1,400円、プレミアム月額20万円＋1,900円（税別）で、年間300社への販売を目標とする。",
+          "summary_en": "Otsuka launched Tayore-ru Business AI Agent, combining JAPAN AI AGENT with its own agents and support (service from mid-March 2026), offering 110+ job-specific agents including SMILE sales data analysis and sales-visit preparation using Outlook/SFA/news. Pricing starts at ¥130,000/month plus ¥1,400/user (tax excluded), targeting 300 companies per year.",
+          "outlook": "エージェント機能の拡充、他業務システムとの連携拡大、業種特化エージェントの追加を進め、SMILEデータ分析エージェントは2026年6月提供予定とされた。",
+          "outlook_en": "Plans include expanding agent functions and system integrations and adding industry-specific agents; the SMILE data-analysis agent was scheduled for June 2026.",
+          "unique_approach": "モデル単体の提供ではなく、中堅・中小企業が既に使う基幹システムや営業ワークフローに接続した即戦力エージェントを、『たよれーる』のサポート体制とセットで届ける点が独自アプローチ。",
+          "unique_approach_en": "Rather than a standalone model, it delivers ready-to-use agents connected to SMEs' existing core systems and sales workflows, bundled with Tayore-ru support."
+        },
+        {
+          "title": "「たよれーる AIまるごと伴走支援サービス」を提供開始",
+          "title_en": "Launch of Tayore-ru AI Whole-Accompaniment Support Service",
+          "date": "2026-05-12",
+          "url": "https://www.otsuka-shokai.co.jp/corporate/release/2026/260512.html",
+          "summary": "AI SaaSの導入・定着をチケット制で横断支援する『たよれーる AIまるごと伴走支援サービス』を開始。4チケット年額99,600円（税別、月額換算8,300円）で、相談、再教育、モデル評価、エージェント作成などに対応。対象はMicrosoft 365 Copilot／Copilot Studio、『たよれーる』各種エージェント、neoAI Chat、Azure OpenAIフォローアップ、Dify／Azure AI Foundryなど。開始後12か月で300契約を目標とする。",
+          "summary_en": "Otsuka launched a ticket-based cross-solution support service for AI SaaS adoption and retention: 4 tickets for ¥99,600/year (tax excluded), covering consultation, retraining, model evaluation and agent creation across Microsoft 365 Copilot, Tayore-ru agents, neoAI Chat, Azure OpenAI, Dify/Azure AI Foundry and more, targeting 300 contracts in 12 months.",
+          "outlook": "対象AIサービスを順次拡大していく計画。",
+          "outlook_en": "Eligible AI services will be expanded sequentially.",
+          "unique_approach": "ベンダー・製品ごとに都度契約や社内稟議を繰り返す負担をなくし、1契約のチケットプールで横断支援を受けられ、利用状況を顧客マイページで可視化できる点が独自性。",
+          "unique_approach_en": "One contract and ticket pool across vendors/products avoids repeated spot contracts and internal approvals, with usage visible in the customer My Page."
+        }
+      ],
+      "jobs": [
+        {
+          "title": "インフラエンジニア（中部支社）",
+          "title_en": "Infrastructure Engineer (Chubu Branch)",
+          "location": "中部支社（愛知県名古屋市中区丸の内3-23-20 HF桜通ビルディング）",
+          "salary": "未取得",
+          "requirements": "大卒程度。サーバ／インフラ／ネットワークの設計・構築経験、顧客対応経験。歓迎：PL/PM経験、Windows、Microsoft 365／Azure、スイッチ／ルータの知識。業務はM365/Azure、vSphere/Hyper-V、UTM/VPN等の提案・設計・導入・サポート。",
+          "requirements_en": "University degree or equivalent; server/infrastructure/network design and build experience and customer-facing experience. Preferred: PL/PM, Windows, Microsoft 365/Azure, switches/routers. Work covers proposal, design, implementation and support for M365/Azure, vSphere/Hyper-V and UTM/VPN.",
+          "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/"
+        },
+        {
+          "title": "アプリケーションエンジニア（SE）",
+          "title_en": "Application Engineer (SE)",
+          "location": "全国拠点（職種別採用、配属は選考時に確認）",
+          "salary": "未取得",
+          "requirements": "大卒程度。上流工程の経験、業務パッケージ等の知識。職種別採用のため応募は1職種のみで、複数職種同時応募・再受験は原則不可。普通自動車免許が求められる職種が多い。",
+          "requirements_en": "University degree or equivalent; upstream process experience and business package knowledge. Job-type hiring: apply to one role only, concurrent applications/re-examination in principle not accepted. Many roles require a driver's license.",
+          "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/"
+        },
+        {
+          "title": "業種SI営業（システム営業）",
+          "title_en": "Industry SI Sales (Systems Sales)",
+          "location": "全国拠点（職種別採用、配属は選考時に確認）",
+          "salary": "未取得",
+          "requirements": "大卒程度。新規開拓を含む法人営業経験、普通自動車免許。歓迎：IT業界経験。業務はSMILEを中心とした基幹システム提案、SEとの協働、受注から導入・フォローまでの一貫対応。",
+          "requirements_en": "University degree or equivalent; corporate sales experience including new-business development and a driver's license. Preferred: IT industry experience. Work: SMILE-centered core-system proposals with SE collaboration, from order acquisition through implementation and follow-up.",
+          "url": "https://jinzai.otsuka-shokai.co.jp/career/recruit/"
+        }
+      ],
+      "sources": [
+        "https://www.otsuka-shokai.co.jp/corporate/release/2026/260203.html",
+        "https://www.otsuka-shokai.co.jp/corporate/release/2026/260512.html",
+        "https://www.otsuka-shokai.co.jp/corporate/release/",
+        "https://jinzai.otsuka-shokai.co.jp/career/recruit/",
+        "https://jinzai.otsuka-shokai.co.jp/career/faq/",
+        "https://jinzai.otsuka-shokai.co.jp/career/education/",
+        "https://www.otsuka-shokai.co.jp/koushin-kenshu/location/",
+        "https://www.otsuka-shokai.co.jp/corporate/ir/",
+        "https://www2.jpx.co.jp/disc/47680/081220260130543790_tse-acedjpsm-47680-20260202347680-ixbrl.htm",
+        "https://cloud.watch.impress.co.jp/docs/news/2082898.html",
+        "https://bizi-mo.com/c/otsukashokai",
+        "https://offers.jp/media/articles/otsuka-shokai-salary"
+      ]
+    },
+    {
+      "slug": "tis",
+      "name": "TIS（現TISI）",
+      "name_en": "TIS (now TISI Inc.)",
+      "industry": "情報・通信業（独立系SIer）",
+      "industry_en": "IT services (independent systems integrator)",
+      "hq": "東京都新宿区西新宿8-17-1 住友不動産新宿グランドタワー",
+      "founded": "2008年4月1日（創業1971年4月28日）",
+      "employees": "連結21,598名（2026年3月31日）、TIS＋インテック単体合算9,547名",
+      "capital": "10,001百万円",
+      "representative": "代表取締役 社長執行役員 岡本安史",
+      "listing": "東証プライム市場（3626）",
+      "business": "2026年7月1日にTISがインテックを吸収合併し、TISI株式会社へ商号変更した独立系SIer。顧客は4,500社超、サービス／ソリューションは300超。2026年3月期セグメント売上（セグメント間売上含む）は広域ITソリューション1,842億円、オファリングサービス1,606億円、産業IT1,334億円、金融IT987億円、BPM441億円。主要顧客は金融・決済、製造、流通、サービス、公共、通信、エネルギー・社会インフラ、ヘルスケア。最大の強みは決済領域で、クレジットカード基幹システムは主要25社の年間クレジット取扱高ベースで国内シェア約50％、ブランドデビットカードは取扱金融機関数ベースで80％超とされる（いずれも自社調査）。代表サービスは決済総合ブランド『PAYCIERGE』、COBOL/PL/IからJavaへの書き換え『Xenlon～神龍 モダナイゼーションサービス』、40年超の実績を持つEDI／データ連携、ERP/SAP・Oracle・クラウド、AI Security Control Plane等。弱み・留意点はオファリングサービスの営業利益率が先行投資で6.5％と低めなこと、金融IT売上が2026年3月期に微減したこと、インテック統合とVertical AIによるストック型収益への転換が途上であること。商社系のSCSKや中小企業向けIT商社の大塚商会と違い、独立系で決済・金融基幹に深いのが差別化点。",
+      "business_en": "Independent SIer formed when TIS absorbed INTEC and renamed itself TISI Inc. on July 1, 2026. Over 4,500 customers and 300+ services/solutions. FY2026/3 segment revenue (including intersegment) was Wide-area IT Solutions ¥184.2bn, Offering Services ¥160.6bn, Industrial IT ¥133.4bn, Financial IT ¥98.7bn and BPM ¥44.1bn. Customers span finance/payments, manufacturing, distribution, services, public sector, telecom, energy/social infrastructure and healthcare. Its core strength is payments: about 50% domestic share in credit-card core systems by client handling volume among major 25 companies, and over 80% in brand debit by institutions handled (company research). Key offerings include PAYCIERGE payment platform, Xenlon COBOL/PL/I-to-Java modernization, 40+ years of EDI/data integration, ERP/SAP/Oracle/cloud, and AI Security Control Plane. Risks: Offering Services margin is only 6.5% due to upfront investment, Financial IT revenue dipped slightly in FY2026, and INTEC integration plus the shift to Vertical AI stock revenue are still in progress. Unlike trading-house-affiliated SCSK or SME-focused distributor Otsuka, TISI is independent with deep payment/finance core-system expertise.",
+      "financials": "連結売上高は2024年3月期5,490億円→2025年3月期5,717億円→2026年3月期5,965億円、営業利益は646億円→690億円→762億円（2026年3月期営業利益率12.8％）と3期連続で増収増益。2026年3月期は売上+4.3％、営業利益+10.4％だったが、親会社株主に帰属する当期純利益は466億円と-6.8％だった。2027年3月期計画は売上6,200億円、営業利益810億円（利益率13.1％）、純利益570億円。中期経営計画（2024〜2026年度）の目標は売上6,200億円、営業利益810億円、EPS年平均成長率10％超、ROIC13％超・ROE16％超、1人当たり営業利益350万円超で、2027年3月期計画がその到達点にあたる。次期計画ではAI駆動開発による収益構造の質的転換、決済等のVertical AIによるストック型収益拡大、Group Vision 2032に向けた戦略投資が方向性として示されている。",
+      "financials_en": "Consolidated revenue: ¥549.0bn (FY2024/3) → ¥571.7bn (FY2025/3) → ¥596.5bn (FY2026/3); operating profit ¥64.6bn → ¥69.0bn → ¥76.2bn (12.8% margin), three straight years of growth, though FY2026 net profit fell 6.8% to ¥46.6bn. FY2027/3 plan: revenue ¥620bn, operating profit ¥81bn (13.1%), net profit ¥57bn, matching the 2024-2026 mid-term targets (EPS CAGR over 10%, ROIC over 13%, ROE over 16%, operating profit per employee over ¥3.5m). The next plan direction emphasizes AI-driven development, Vertical AI stock-type revenue in payments, and strategic investment toward Group Vision 2032.",
+      "avg_salary": "平均年収は合併前TIS単体2026年3月期で828.9万円（平均年齢約40歳8か月、平均勤続14年5か月、賞与・基準外賃金含む）。公式開示をまとめた二次集計に基づく。SCSK（796.9万円）より高く、大塚商会（1,027.6万円）より低い水準。公式求人の給与は『応相談』で、経験・能力・前職給与と社内規程により決定されるため、職種別レンジの公式開示は未取得。住宅手当は東京31,000円・大阪16,000円・名古屋12,000円、家族手当は扶養子1人15,000円（最大3人）といった求人媒体の記載例があるが、最新の公式確認は選考時に行いたい。年齢別年収の公式開示は未取得。",
+      "overtime": "月平均の法定外労働時間は14.0時間（2025年3月期、TIS＋国内連結子会社、公式非財務データをまとめた二次集計）。前年は11.4時間とされる。定義の異なる古い求人記載では全社月23.6時間（2023年度）という数値もあり、比較時は定義・範囲に注意が必要。勤務はコアタイムなしフレックスで、テレワークは全社員対象とされ、求人では原則テレワーク＋チーム連携のため週1〜2日出社という運用例が示されている。有給は5日分まで1時間単位で取得可能。副業は求人媒体に『副業可』の記載例があるが、公式制度の詳細は未取得。離職率は2025年3月期に国内グループ全体5.5％、自己都合離職4.0％、中途入社者の3年定着率77.7％とされる。",
+      "paid_leave": "有給休暇取得率は66.0％（平均取得12.5日、2025年3月期、TIS＋国内連結子会社、二次集計）。SCSKの88.6％には及ばないが、大塚商会の63.9％と同程度の水準。1時間単位取得（5日分まで）など柔軟な取得制度がある。名古屋拠点は名古屋ルーセントタワー（名古屋市西区牛島町6-1）で、社会インフラ向けPMやアプリケーション開発エンジニアの公式求人が出ている。名古屋では社会インフラ、製造・商社系の輸出入・鉄鋼／非鉄金属の基幹システム、カーボンニュートラルDX、IT企画支援などの案件が示されており、地元勤務で大規模基幹系に携わる選択肢がある。配属・常駐の実態は案件により異なるため選考時に確認したい。",
+      "hiring": "キャリア採用は大規模で、公式HRMOS求人一覧では確認時点で192件の求人が掲載されていた。職種はアーキテクト／リードエンジニア、アプリケーションエンジニア、PM/PL、決済系エンジニア、SAP/ERPコンサルタント、クラウド／セキュリティ、データ／AI、営業、BPM/BPOなど多岐にわたる。共通の標準選考フロー詳細は公式ページで確認できず未取得で、職種ごとの要件が中心になる。給与は応相談で経験・能力・前職と社内規程により決定。研修は階層別・職種別研修があり、教育日数は1人当たり年12日という求人記載例がある。資格手当の金額は未取得。技術知見共有の『Fintan』、アーキテクト／リードエンジニア育成、1on1やキャリア支援など、技術者としての成長環境を前面に出す採用が特徴。",
+      "hiring_en": "Mid-career hiring is large-scale, with 192 postings on the official HRMOS list when checked. Roles include architects/lead engineers, application engineers, PM/PLs, payment engineers, SAP/ERP consultants, cloud/security, data/AI, sales and BPM/BPO. A standardized common selection flow was not confirmed on official pages (not obtained); requirements are role-specific and salary is negotiable based on experience, ability, prior pay and internal rules. Training includes hierarchical/job-type programs (about 12 education days per person per year in job listings); qualification allowance amounts were not obtained. Fintan knowledge sharing and architect/lead-engineer development are highlighted.",
+      "tech_stack": "技術スタックはJavaバックエンド、React/TypeScriptフロントエンド、モバイル／Webアプリケーション、AWS・Amazon Bedrock、Datadog、AgenticSec等のクラウド／セキュリティ基盤。求人ではClaude CodeやGitHub Copilotの活用も歓迎要件に挙がり、全社的なAI中心開発（AI駆動開発）を推進している。注力領域は決済特化のVertical AI／エージェントAI（発行・与信・不正検知・加盟店管理・請求・回収への適用）、ステーブルコインやオンチェーン金融、認可・クリアリング等の決済ネットワーク、COBOL/PL/I資産をJavaへ書き換えるXenlonモダナイゼーション。技術知見を社外公開する『Fintan』による再利用可能な知見共有も特徴で、アーキテクト／リードエンジニア組織が技術的リードを担う。",
+      "tech_stack_en": "Stack includes Java backend, React/TypeScript frontend, mobile/web apps, AWS/Amazon Bedrock, Datadog and AgenticSec. Postings welcome Claude Code/GitHub Copilot, and AI-centered development is promoted company-wide. Focus areas: payment-specific Vertical AI/agent AI (issuance, credit, fraud detection, merchant management, billing, collection), stablecoin/on-chain finance, authorization/clearing payment networks, and Xenlon modernization rewriting COBOL/PL/I to Java. Fintan publishes reusable technical knowledge externally, led by the architect/lead-engineer organization.",
+      "interview_memo": "志望動機の切り口は、①クレジット基幹シェア約50％・ブランドデビット80％超という決済領域の圧倒的基盤とPAYCIERGEのVertical AI戦略、②独立系SIerの中立性、③アーキテクト／リードエンジニア文化とFintanの知見共有、④TIS＋インテック合併とGroup Vision 2032という変革期への参画、⑤名古屋ルーセントタワーで社会インフラ・製造系基幹案件に携わりたい、⑥XenlonモダナイゼーションやAI中心開発。逆質問は、合併後の組織・担当顧客の割り当て、Vertical AIの収益モデルと顧客導入状況、アーキテクトとPMのキャリアパス分岐、テレワーク頻度と名古屋案件の体制、資格支援の金額、AI駆動開発で見積・品質責任がどう変わるか。想定質問は、なぜTISIか（SCSK・NRI・NTTデータとの違い）、プライムベンダーとしてのプロジェクトリードと利害調整、決済／金融ドメイン知識、Java／クラウドのアーキテクチャ判断、生成AI活用と検証方法。",
+      "interview_memo_en": "Motivation angles: (1) payment dominance (about 50% credit core share, over 80% brand debit) and PAYCIERGE Vertical AI; (2) independent SIer neutrality; (3) architect/lead-engineer culture and Fintan knowledge sharing; (4) joining the TIS+INTEC merger and Group Vision 2032 transformation; (5) Nagoya Lucent Tower social-infrastructure/manufacturing core projects; (6) Xenlon modernization and AI-centered development. Reverse questions: post-merger organization/account assignment; Vertical AI revenue model and adoption; architect vs PM career paths; telework frequency and Nagoya staffing; qualification support amounts; how AI-driven development changes estimation/quality responsibility. Likely questions: why TISI vs SCSK/NRI/NTT DATA; prime-vendor leadership and stakeholder negotiation; payment/finance domain knowledge; Java/cloud architecture decisions; generative AI use and verification.",
+      "links": {
+        "corporate": "https://www.tisi.jp/",
+        "recruit": "https://hrmos.co/pages/tissaiyo/jobs",
+        "ir": "https://www.tisi.jp/documents/jp/ir/finance_meeting260508_1.pdf",
+        "press": "https://www.tisi.jp/news/2026/tisi_news/20260729_1.html"
+      },
+      "press_releases": [
+        {
+          "title": "TISI、決済領域に特化したVertical AIと専門人材を掛け合わせた「PAYCIERGE」の次世代決済プラットフォーム戦略を始動",
+          "title_en": "TISI launches next-generation PAYCIERGE payment platform strategy combining payment-specific Vertical AI with specialists",
+          "date": "2026-07-29",
+          "url": "https://www.tisi.jp/news/2026/tisi_news/20260729_1.html",
+          "summary": "決済特化のVertical AIと、コンサルティング・設計・エンジニアリング・BPOの専門人材を掛け合わせた『PAYCIERGE』次世代決済プラットフォーム戦略を始動。発行、与信、不正検知、加盟店管理、請求、回収といった決済業務へAIを適用し、決済ナレッジベースを構築する。ステーブルコインや将来のAI同士の自律取引も視野に入れる。",
+          "summary_en": "TISI launched its next-generation PAYCIERGE payment platform strategy, combining payment-specific Vertical AI with consulting, design, engineering and BPO specialists, applying AI to issuance, credit, fraud detection, merchant management, billing and collection while building a payment knowledge base, with stablecoin and future AI-to-AI autonomous transactions in view.",
+          "outlook": "フェーズ1（2026年度）は決済業務へのエージェントAI適用、セキュリティ、決済マーケティング連携。フェーズ2（2027年度）はエージェント連携による自動化・最適化と人-AI／AI-AI取引、フェーズ3はオンチェーン金融・ステーブルコインによる自律経済プラットフォームを目指す。",
+          "outlook_en": "Phase 1 (FY2026): agent AI in payment operations, security and payment-marketing linkage. Phase 2 (FY2027): linked agents, automation/optimization and human-AI/AI-AI transactions. Phase 3: on-chain finance/stablecoin autonomous economy platform.",
+          "unique_approach": "汎用AIではなく、高シェアのカード／決済業務と自社ナレッジを起点に、AIと専門人材・BPOを組み合わせて業務そのものを変える点が独自アプローチ。",
+          "unique_approach_en": "Starts from high-share card/payment operations and proprietary knowledge rather than generic AI, combining AI with professional services and BPO to transform the work itself."
+        },
+        {
+          "title": "TISI、フロンティアAIを悪用したサイバー攻撃に対応するセキュリティ運用基盤「AI Security Control Plane」の取り組みを開始",
+          "title_en": "TISI starts AI Security Control Plane initiative against cyberattacks abusing frontier AI",
+          "date": "2026-09-15",
+          "url": "https://www.tisi.jp/news/2026/tisi_news/20260915_1.html",
+          "summary": "フロンティアAIを悪用したサイバー攻撃に対応するセキュリティ運用基盤『AI Security Control Plane』の取り組みを開始し、2026年9月30日からMVPを提供。脆弱性情報、インフラ構成、アプリケーション資産、診断結果、攻撃状況を統合し、AIが継続分析・優先順位付け・対応支援を行う。自社検証では対応開始までの時間を最短2日に短縮できるとされ、承認・監査証跡を持つヒューマン・イン・ザ・ループを前提とする。パートナーはAgenticSec、Datadog Japan、AWS Japan（Amazon Bedrock／Amazon Quick）。",
+          "summary_en": "TISI started its AI Security Control Plane for cyberattacks abusing frontier AI, with an MVP from September 30, 2026. It integrates vulnerability data, infrastructure configuration, application assets, diagnosis results and attack status for continuous AI analysis, prioritization and response support, shortening time to start response to as little as 2 days in internal verification, with human-in-the-loop approval and audit trails. Partners include AgenticSec, Datadog Japan and AWS Japan.",
+          "outlook": "実運用を通じた改善を進め、金融機関から他の高セキュリティ業界へ展開し、PAYCIERGE戦略への組み込みも図る。",
+          "outlook_en": "Improve through real operations, expand from financial institutions to other high-security industries, and embed into the PAYCIERGE strategy.",
+          "unique_approach": "LLM非依存で、脆弱性検証、可観測性、診断、自動パッチ、バックアップを束ね、金融業界の承認・監査要件に合わせた運用基盤として設計する点が独自性。",
+          "unique_approach_en": "LLM-agnostic design bundling vulnerability verification, observability, diagnosis, auto-patching and backup, tailored to financial-sector approval and audit requirements."
+        }
+      ],
+      "jobs": [
+        {
+          "title": "TISの様々な開発に組織横断で取り組むアーキテクト・リードエンジニア募集",
+          "title_en": "Architect / Lead Engineer working across TIS development organizations",
+          "location": "東京都江東区豊洲2-2-1 豊洲ベイサイドクロスタワー／大阪府大阪市北区堂島浜1-2-1 新ダイビル",
+          "salary": "未取得（応相談）",
+          "requirements": "開発チームのリーダー経験、または技術エキスパートとしてチームを技術的に牽引した経験。Javaバックエンド経験が望ましく、クラウド理解とゼロからソフトウェア／サービスを構築した経験でも可。Javaやフレームワーク特性を活かして開発を推進できること。歓迎：Claude Code／GitHub Copilot、スクラム／アジャイル、メンタリング、英語コミュニケーション。",
+          "requirements_en": "Development team leader experience or technical expert leading a team technically; Java backend experience preferred, or cloud understanding with experience building software/services from zero. Preferred: Claude Code/GitHub Copilot, Scrum/agile, mentoring, English communication.",
+          "url": "https://hrmos.co/pages/tissaiyo/jobs/26100400001"
+        },
+        {
+          "title": "社会インフラ業界向けシステム開発／保守運用・保守開発のプロジェクトマネージャ",
+          "title_en": "Project Manager for social infrastructure system development and maintenance",
+          "location": "愛知県名古屋市西区牛島町6-1 名古屋ルーセントタワー",
+          "salary": "未取得（応相談）",
+          "requirements": "Web系基幹システムのアプリケーション知識、10名以上のメンバーを6か月以上マネジメントしたプロジェクト経験2件以上、プライムベンダーとしてエンドユーザーと直接契約した経験（派遣のみの経験は不可）、50人月以上のプロジェクト規模、提案・要件定義・設計・開発・テスト・移行・運用の各工程経験。歓迎：PM資格、PMP、技術士（情報工学）。",
+          "requirements_en": "Knowledge of web core-system applications; at least two projects managing 10+ members for 6+ months; prime-vendor direct contract experience with end users (dispatch-only not accepted); project scale of 50+ person-months; experience across proposal, requirements, design, development, testing, migration and operations. Preferred: PM qualifications, PMP, Professional Engineer (information engineering).",
+          "url": "https://hrmos.co/pages/tissaiyo/jobs/26202201005"
+        },
+        {
+          "title": "将来プロジェクトリーダー／マネージャーを目指す、アプリケーション開発エンジニア",
+          "title_en": "Application Development Engineer aiming to become project leader/manager",
+          "location": "愛知県名古屋市西区牛島町6-1 名古屋ルーセントタワー",
+          "salary": "未取得（応相談）",
+          "requirements": "公式求人ページに必須条件の明示なし。歓迎条件は業種を問わない業務システム開発経験。業務は中部エリア重点顧客向けに、輸出入基幹システム再構築、鉄鋼・非鉄金属加工業の基幹システム、受注・輸出入・販売・在庫機能の強化、カーボンニュートラルDX、IT企画支援など。",
+          "requirements_en": "No explicit must-have requirements listed on the official posting. Desired: business-system development experience in any industry. Work includes import/export core-system rebuilds, steel/nonferrous core systems, order/sales/inventory enhancement, carbon-neutral DX and IT planning support for key Chubu customers.",
+          "url": "https://hrmos.co/pages/tissaiyo/jobs/26202350010"
+        }
+      ],
+      "sources": [
+        "https://www.tisi.jp/news/2026/tisi_news/20260729_1.html",
+        "https://www.tisi.jp/news/2026/tisi_news/20260915_1.html",
+        "https://hrmos.co/pages/tissaiyo/jobs",
+        "https://hrmos.co/pages/tissaiyo/jobs/26100400001",
+        "https://hrmos.co/pages/tissaiyo/jobs/26202201005",
+        "https://hrmos.co/pages/tissaiyo/jobs/26202350010",
+        "https://www.tisi.jp/documents/jp/ir/finance_meeting260508_1.pdf",
+        "https://www.tisi.jp/documents/jp/company/information/TISI_Corporate_Profile_JP.pdf",
+        "https://www.tisi.jp/documents/jp/news/2026/tisi_news/20260925_1.pdf",
+        "https://www.tisi.jp/documents/jp/news/2026/tis_news/20260508_2.pdf",
+        "https://www.tisi.jp/documents/jp/ir/finance/securities_report/report_2024_4.pdf",
+        "https://www.careertenshock.com/company/it-company/tis/"
+      ]
+    }
+  ],
+  "viz": {
+    "scsk": {
+      "photoLabel": "豊洲フロント（本社）",
+      "photoLabel_en": "Toyosu Front (HQ)",
+      "nagoya": true,
+      "nagoyaNote": "中部オフィス（伏見・SC伏見BLDG.）",
+      "nagoyaNote_en": "Chubu Office (Fushimi, SC Fushimi Bldg.)",
+      "salary": 797,
+      "overtime": 22,
+      "paidLeave": 88.6,
+      "employees": 21015,
+      "employeesLabel": "連結21,015名",
+      "employeesLabel_en": "21,015 consolidated",
+      "revenue": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2024年3月期",
+          "2025年3月期",
+          "2026年3月期"
+        ],
+        "labels_en": [
+          "FY2024/3",
+          "FY2025/3",
+          "FY2026/3"
+        ],
+        "values": [
+          4803,
+          5961,
+          7803
+        ]
+      },
+      "profit": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2024年3月期",
+          "2025年3月期",
+          "2026年3月期"
+        ],
+        "labels_en": [
+          "FY2024/3",
+          "FY2025/3",
+          "FY2026/3"
+        ],
+        "values": [
+          570,
+          661,
+          863
+        ]
+      },
+      "segments": [
+        [
+          "ITプラットフォーム",
+          43.0
+        ],
+        [
+          "産業IT",
+          27.0
+        ],
+        [
+          "ITマネジメント",
+          9.8
+        ],
+        [
+          "金融IT",
+          8.7
+        ],
+        [
+          "ITソリューション",
+          7.9
+        ],
+        [
+          "その他",
+          3.7
+        ]
+      ],
+      "segments_en": [
+        [
+          "IT Platform",
+          43.0
+        ],
+        [
+          "Industrial IT",
+          27.0
+        ],
+        [
+          "IT Management",
+          9.8
+        ],
+        [
+          "Financial IT",
+          8.7
+        ],
+        [
+          "IT Solutions",
+          7.9
+        ],
+        [
+          "Other",
+          3.7
+        ]
+      ],
+      "highlights": [
+        "ネットワン連結で売上7,803億円へ拡大",
+        "有給取得率88.6％・離職率3.6％",
+        "NebulaCore／AI駆動開発、2030年営業利益率15％以上目標"
+      ],
+      "highlights_en": [
+        "Revenue grew to ¥780.3bn with Net One consolidation",
+        "88.6% paid-leave usage, 3.6% turnover",
+        "NebulaCore / AI-driven development; 15%+ operating margin target by 2030"
+      ]
+    },
+    "otsuka-shokai": {
+      "photoLabel": "飯田橋本社",
+      "photoLabel_en": "Iidabashi HQ",
+      "nagoya": true,
+      "nagoyaNote": "中部支社（丸の内・HF桜通ビルディング）",
+      "nagoyaNote_en": "Chubu Branch (Marunouchi, HF Sakura-dori Building)",
+      "salary": 1028,
+      "overtime": 14.3,
+      "paidLeave": 63.9,
+      "employees": 10079,
+      "employeesLabel": "連結子会社含む10,079名",
+      "employeesLabel_en": "10,079 incl. consolidated subsidiaries",
+      "revenue": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年12月期",
+          "2024年12月期",
+          "2025年12月期"
+        ],
+        "labels_en": [
+          "FY2023/12",
+          "FY2024/12",
+          "FY2025/12"
+        ],
+        "values": [
+          9774,
+          11077,
+          13228
+        ]
+      },
+      "profit": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年12月期",
+          "2024年12月期",
+          "2025年12月期"
+        ],
+        "labels_en": [
+          "FY2023/12",
+          "FY2024/12",
+          "FY2025/12"
+        ],
+        "values": [
+          630,
+          744,
+          899
+        ]
+      },
+      "segments": [
+        [
+          "システムインテグレーション",
+          68
+        ],
+        [
+          "サービス＆サポート",
+          32
+        ]
+      ],
+      "segments_en": [
+        [
+          "System Integration",
+          68
+        ],
+        [
+          "Service & Support",
+          32
+        ]
+      ],
+      "highlights": [
+        "売上1兆3,228億円で過去最高",
+        "平均年収1,027.6万円・離職率3.0％",
+        "取引企業31.1万社、たのめーる／たよれーるのストック基盤"
+      ],
+      "highlights_en": [
+        "Record revenue of ¥1,322.8bn",
+        "¥10.28m average salary, 3.0% turnover",
+        "311,000 trading companies; Tanome-ru/Tayore-ru recurring base"
+      ]
+    },
+    "tis": {
+      "photoLabel": "住友不動産新宿グランドタワー（本社）",
+      "photoLabel_en": "Shinjuku Grand Tower (HQ)",
+      "nagoya": true,
+      "nagoyaNote": "名古屋ルーセントタワー",
+      "nagoyaNote_en": "Nagoya Lucent Tower",
+      "salary": 829,
+      "overtime": 14.0,
+      "paidLeave": 66.0,
+      "employees": 21598,
+      "employeesLabel": "連結21,598名",
+      "employeesLabel_en": "21,598 consolidated",
+      "revenue": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2024年3月期",
+          "2025年3月期",
+          "2026年3月期"
+        ],
+        "labels_en": [
+          "FY2024/3",
+          "FY2025/3",
+          "FY2026/3"
+        ],
+        "values": [
+          5490,
+          5717,
+          5965
+        ]
+      },
+      "profit": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2024年3月期",
+          "2025年3月期",
+          "2026年3月期"
+        ],
+        "labels_en": [
+          "FY2024/3",
+          "FY2025/3",
+          "FY2026/3"
+        ],
+        "values": [
+          646,
+          690,
+          762
+        ]
+      },
+      "segments": [
+        [
+          "広域ITソリューション",
+          1842
+        ],
+        [
+          "オファリングサービス",
+          1606
+        ],
+        [
+          "産業IT",
+          1334
+        ],
+        [
+          "金融IT",
+          987
+        ],
+        [
+          "BPM",
+          441
+        ]
+      ],
+      "segments_en": [
+        [
+          "Wide-area IT Solutions",
+          1842
+        ],
+        [
+          "Offering Services",
+          1606
+        ],
+        [
+          "Industrial IT",
+          1334
+        ],
+        [
+          "Financial IT",
+          987
+        ],
+        [
+          "BPM",
+          441
+        ]
+      ],
+      "highlights": [
+        "2026年7月にTIS＋インテックでTISIへ",
+        "クレジット基幹シェア約50％・ブランドデビット80％超",
+        "営業利益率12.8％、2027年3月期営業利益810億円計画"
+      ],
+      "highlights_en": [
+        "TIS + INTEC became TISI in July 2026",
+        "About 50% credit core share, over 80% brand debit",
+        "12.8% operating margin; ¥81bn operating profit plan for FY2027/3"
+      ]
+    }
+  }
+}

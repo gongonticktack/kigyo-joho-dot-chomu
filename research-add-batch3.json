@@ -1,0 +1,609 @@
+{
+  "companies": [
+    {
+      "avg_salary": "平均年間給与は2026年8月期・提出会社単体で692.3万円（平均年齢38.1歳、平均勤続3.5年、有価証券報告書の二次集計で確認）。2022年8月期605万円から上昇傾向だが、年間給与上昇率は2025年8月期5.6％と以前の10％台から鈍化した。求人例ではQAリード・AI駆動開発エンジニアで想定年収600万〜1,200万円、AIオペレーションマネージャー900万〜1,400万円と幅が広く、固定残業手当30時間分と確定拠出手当を含む月給表示が多いため、基本給との内訳確認が重要。年代別・職種別の公式平均は未取得。出典: https://kigyo-scope.jp/company/3697/#sec-performance https://herp.careers/careers/companies/shiftinc/jobs/h4-cmnklx5ah04xi2b0e9oqa2xbo",
+      "business": "ソフトウェア品質保証・テストを起点に、コンサルティング、システム開発、保守運用、AI BPaaS（AI業務代行）まで一気通貫で提供するITサービス企業。2026年8月期の外部売上構成はテスト641億円（39.7％）、開発622億円（38.5％）、コンサル189億円（11.7％）、BPaaS48億円（3.0％）、その他・投資約114億円で、テスト単独から開発・上流へ軸足が移りつつある。代表サービスはテスト管理・品質検定の仕組み、開発品質標準『SHIFT DQS』、AIでソースコードから46種類の仕様ドキュメントを生成する『SHIFT DQS for リバースエンジニアリング』、AI駆動開発、セキュリティ、官公庁DX支援等。強みは品質保証の専門性と人材育成・適性検定による大量採用・育成モデル、M&Aによるグループ拡大（ニッセイコム等）で、弱みは人月型ビジネスへの依存、平均勤続3.5年と若い組織、M&Aに伴うのれん・借入負担。競合はベリサーブ、バルテス等のテスト専業に加え、開発・コンサル領域では大手SIerやアクセンチュア等のコンサルファーム。出典: https://www.shiftinc.jp/company/outline/ https://kigyo-scope.jp/company/3697/#sec-performance顧客はエンタープライズを中心に金融・通信・製造・官公庁等へ広がっている。",
+      "business_en": "IT services company that started in software quality assurance/testing and now spans consulting, system development, operations and AI BPaaS. FY2026/8 external sales mix: testing ¥64.1bn (39.7%), development ¥62.2bn (38.5%), consulting ¥18.9bn (11.7%), BPaaS ¥4.8bn (3.0%). Flagships include the SHIFT DQS development-quality framework, AI reverse-engineering that generates 46 document types from source code, and AI-driven development. Strengths: QA expertise, aptitude-based mass hiring/training, and M&A-led group expansion (e.g. Nisseicom). Weaknesses: person-month model dependence, short average tenure (3.5 years), goodwill/debt from M&A. Competitors: QA specialists such as Veriserve and Valtes, plus major SIers and consulting firms in development/consulting.",
+      "capital": "21百万円",
+      "employees": "連結14,161名（2026年8月期・有価証券報告書、二次集計で確認）。パートナー・派遣含む連結在籍は15,270名（2025年8月期・公式非財務実績）。5000人以上を確認",
+      "financials": "連結売上高は2024年8月期1,106億円→2025年8月期1,298億円→2026年8月期1,616億円（+24.5％）と急成長が続く。営業利益は105億円→156億円→174億円（+11.6％、営業利益率10.8％）、当期純利益は51億円→89億円→74億円（-16.8％）で、2026年8月期は増収・営業増益ながら純利益は減益。自己資本比率は約38％まで低下し、M&A資金調達の影響が見える。中期成長戦略『SHIFT3000』では2028〜2030年までに売上高3,000億円を目指し、With AI・Native AI、サービス領域拡大、M&A・ファンド戦略を柱とする。2027年8月期予想は売上1,900億円・調整後営業利益250億円。AI関連売上は2026年8月期244億円まで拡大した。出典: https://www2.jpx.co.jp/disc/36970/081220261015551188_tse-acedjpsm-36970-20261015336970-ixbrl.htm https://kigyo-scope.jp/company/3697/#sec-performance",
+      "financials_en": "Consolidated sales: ¥110.6bn (FY2024/8) → ¥129.8bn → ¥161.6bn (FY2026/8, +24.5%). Operating profit ¥10.5bn → ¥15.6bn → ¥17.4bn (+11.6%, 10.8% margin); net profit ¥5.1bn → ¥8.9bn → ¥7.4bn (-16.8%), so FY2026 was revenue/operating growth but lower net profit. Equity ratio fell to about 38% after M&A financing. 'SHIFT3000' targets ¥300bn sales by 2028-2030 via With AI/Native AI, service expansion and M&A/fund strategy. FY2027/8 forecast: ¥190bn sales, ¥25bn adjusted operating profit. AI-related sales reached ¥24.4bn in FY2026/8.",
+      "founded": "2005年9月7日",
+      "hiring": "キャリア採用はQA・開発・コンサル・PM・営業・コーポレートまで幅広く、全国拠点採用も積極的。選考は書類選考→面接・適性検査（CAT検定）→内定が基本で、職種により一次・最終の2回面接となる例もある。学歴・職歴・年齢より素養と理念共感を重視する方針を掲げ、非IT人材の採用実績もある。研修は入社時研修、社内検定、キャリアUP制度『トップガン』（合格で上位職アサインと昇給に連動）、技術勉強会、サポーター制度。資格支援はスキルUP応援制度でPMP・SAP系・AWS系・Salesforce系等の受験費用・報奨金を支給（金額詳細は未取得）。出典: https://www.movin.co.jp/it/company/company06/shift.html https://www.careertenshock.com/company/it-company/shift/",
+      "hiring_en": "Mid-career hiring spans QA, development, consulting, PM, sales and corporate roles, including regional offices nationwide. Process: documents → interview/aptitude test (CAT) → offer; some roles have two interviews. SHIFT emphasizes aptitude and mission fit over education/career history and hires non-IT backgrounds. Training includes onboarding, internal certifications, the 'Top Gun' career-up program (passing links to higher-grade assignment and pay), study groups and supporters. Qualification support ('Skill UP') covers exam fees/bonuses for PMP, SAP, AWS, Salesforce etc. (amounts not obtained).",
+      "hq": "東京都港区麻布台1-3-1 麻布台ヒルズ 森JPタワー",
+      "industry": "情報・通信業（品質保証・ITサービス）",
+      "industry_en": "IT services (quality assurance)",
+      "interview_memo": "志望動機の切り口: (1)品質保証を起点にコンサル〜運用まで一気通貫で事業変革に関わりたい、(2)SHIFT3000とAI関連売上244億円の成長局面でAI駆動開発・モダナイゼーションに挑戦したい、(3)トップガン等の実力主義の育成・評価で専門性を伸ばしたい、(4)名古屋拠点で中部の自動車・製造業を支えたい。逆質問例: 配属案件の決まり方と顧客先常駐・在宅の比率、固定残業手当を含む給与内訳、トップガン合格者の昇給実績、M&A後のグループ連携、名古屋拠点の案件構成。想定質問: なぜSHIFTか（テスト専業・SIerとの違いを事業構成比で答える）、品質改善の具体事例、AI活用で自分の役割がどう変わるか、成長組織での貢献。押さえる数字: 売上1,616億円・営業利益174億円、残業7.2時間、有給77.3％、離職率7.2％。出典: https://kigyo-scope.jp/company/3697/#sec-performance",
+      "interview_memo_en": "Angles: end-to-end transformation from a QA base; joining SHIFT3000/AI growth (¥24.4bn AI sales) in AI-driven development and modernization; merit-based Top Gun development; Nagoya base serving Chubu automotive/manufacturing. Reverse questions: assignment process and on-site vs remote ratio, pay breakdown including fixed overtime, Top Gun pay outcomes, post-M&A group collaboration, Nagoya project mix. Expected questions: why SHIFT vs QA specialists/SIers (answer with segment mix), concrete quality-improvement cases, how AI changes your role. Know: ¥161.6bn sales, ¥17.4bn operating profit, 7.2h overtime, 77.3% leave usage, 7.2% turnover.",
+      "jobs": [
+        {
+          "location": "東京都港区・渋谷区",
+          "requirements": "SHIFT DQSとAIエージェントによるAI駆動開発で要件定義からテストまで担当。システム再構築・レガシー構造分析・顧客要件整理等の経験",
+          "requirements_en": "AI-driven development with SHIFT DQS and AI agents from requirements to testing; system rebuilds, legacy analysis, customer requirements work",
+          "salary": "想定年収600万〜1,200万円",
+          "title": "AI駆動開発エンジニア【AIとの伴走で磨く、人の役割】",
+          "title_en": "AI-Driven Development Engineer",
+          "url": "https://herp.careers/careers/companies/shiftinc/jobs/h4-cmnklx5ah04xi2b0e9oqa2xbo"
+        },
+        {
+          "location": "東京都港区・渋谷区",
+          "requirements": "AI BPaaSサービスのPM／サービスマネジメント経験",
+          "requirements_en": "PM/service management experience for AI BPaaS services",
+          "salary": "想定年収900万〜1,400万円",
+          "title": "AIオペレーションマネージャー（PM／サービスマネージャー）／AI BPaaSサービス部",
+          "title_en": "AI Operations Manager (PM / Service Manager), AI BPaaS",
+          "url": "https://herp.careers/careers/companies/shiftinc/jobs/h4-cmrtb3pas003m180f8oyoo67r"
+        },
+        {
+          "location": "東京都渋谷区",
+          "requirements": "プロジェクト技術リード、要件定義・アーキテクチャ設計、テスト自動化戦略、CI/CD環境構築、顧客対応",
+          "requirements_en": "Technical project leadership, requirements/architecture design, test automation strategy, CI/CD builds, customer engagement",
+          "salary": "想定年収600万〜1,500万円",
+          "title": "CI/CDアーキテクト／東京",
+          "title_en": "CI/CD Architect, Tokyo",
+          "url": "https://herp.careers/careers/companies/shiftinc/jobs/h4-cmhezh5e401rjpx07ga2v0385"
+        }
+      ],
+      "links": {
+        "corporate": "https://www.shiftinc.jp/",
+        "ir": "https://www.shiftinc.jp/ir/esg/performance/",
+        "press": "https://service.shiftinc.jp/news-index/16554",
+        "recruit": "https://recruit.shiftinc.jp/"
+      },
+      "listing": "東証プライム（3697）",
+      "name": "株式会社SHIFT",
+      "name_en": "SHIFT Inc.",
+      "overtime": "月平均残業時間は公式非財務実績で2025年8月期7.2時間（単体正社員、管理監督者・裁量労働制対象者を除く）と、併記されたIT業界平均12.3時間より短い。ただし顧客先常駐や案件により働き方は変わり、求人では固定残業手当30時間分を含む給与設計が一般的。名古屋拠点は名古屋第1オフィス（中区錦1-8-18 錦ハーモニービル）があり、自動車産業等の中部・東海顧客を対象に2017年に開設。名古屋配属の人数規模は未取得。全国採用で仙台・浜松・名古屋・大阪・広島・福岡等の拠点採用と在宅勤務の組み合わせを案内している。出典: https://www.shiftinc.jp/ir/esg/performance/ https://www.shiftinc.jp/company/outline/",
+      "paid_leave": "有給取得率は2025年8月期77.3％、取得日数9.1日（公式非財務実績）。離職率は2025年8月期6.6％、2026年8月期は有価証券報告書で7.2％と上昇したが会社目標レンジ5〜8％内とされる（二次集計で確認）。男性育休取得率73.0％（2025年8月期）、育休産休後の復職率99.5％。福利厚生は選択制確定拠出年金、従業員持株会、ESOP信託、スキルUP応援制度（指定資格の受験費用・報奨金）、提携保育園、社内公募等。出典: https://www.shiftinc.jp/ir/esg/performance/ https://job-q.me/articles/14053年間休日等の詳細条件は求人ごとに確認が必要である。",
+      "press_releases": [
+        {
+          "date": "2026-09-02",
+          "outlook": "2027年のSAPサポート終了（2027年問題）を前にERP刷新需要が急増する中、初期フェーズの工期圧縮と『アドオンゼロ』によるTCO最小化を訴求し、AIモダナイゼーション事業の拡大を狙う。",
+          "outlook_en": "Ahead of SAP's 2027 maintenance deadline, SHIFT aims to expand AI modernization by compressing the initial phase and minimizing TCO through 'zero add-on' clean-core migration.",
+          "summary": "SHIFTは2026年9月2日、AIでレガシーシステムのソースコードから仕様を可視化し、SAP標準業務プロセスへ自動マッピングする新サービスを開始した。従来6か月〜1年かかった現行可視化・構想策定を最短2か月へ短縮し、コンサルタントが業務のスリム化を検証する。累計2億Stepの解析実績と100社超のSAP支援実績が土台。",
+          "summary_en": "On Sep 2, 2026 SHIFT launched a service that visualizes legacy system specifications from source code with AI and auto-maps them to SAP standard processes, cutting the current-state/concept phase from 6-12 months to as little as 2 months, with consultants validating process slimming. It builds on 200M steps of code analysis and 100+ SAP engagements.",
+          "title": "AIを活用し、現行可視化からSAP刷新構想策定までの期間を最大1/6に短縮「SHIFT DQS for リバースエンジニアリング SAP S/4HANAオプション」の提供を開始",
+          "title_en": "AI cuts SAP renewal concept phase to as little as one-sixth: SHIFT DQS for Reverse Engineering SAP S/4HANA Option",
+          "unique_approach": "ヒアリングや古い仕様書に頼らずソースコードを直接解析して46種類以上のドキュメントを生成し、AIマッピング案をコンサルタントが標準対応・業務変革・拡張・廃止の4分類で意思決定支援する点が特徴。",
+          "unique_approach_en": "Instead of interviews and outdated documents, SHIFT analyzes source code directly to generate 46+ document types, then consultants classify processes into standard adoption, redesign, extension or abolition to support decisions.",
+          "url": "https://service.shiftinc.jp/news-index/16554"
+        },
+        {
+          "date": "2026-06-02",
+          "outlook": "IT人材不足とベテラン退職によるナレッジ断絶を背景に、可視化から次世代SRE運用までの段階モデルで保守運用市場を取り込み、AIモダナイゼーション全体の入口にする狙い。",
+          "outlook_en": "Against IT talent shortages and veteran retirements, SHIFT targets the maintenance market with a phased model from visualization to next-generation SRE operations as an entry to broader AI modernization.",
+          "summary": "SHIFTは2026年6月2日、運用中システムのソースコードをAI解析して仕様ドキュメントを継続更新し、AIOpsで一次対応・予兆検知まで自動化するサービスを開始した。ブラックボックス化・属人化した保守運用を標準化し、守りのITコストを攻めのIT投資へ転換することを目指す。無料トライアルから段階導入するモデル。",
+          "summary_en": "On Jun 2, 2026 SHIFT launched a service that uses AI to analyze production source code, continuously update specification documents, and automate first response and anomaly detection via AIOps. It standardizes black-box, person-dependent maintenance and aims to shift 'defensive IT cost' to growth investment, with phased adoption from a free trial.",
+          "title": "AIで運用システムの仕様ドキュメントを継続的に更新し、保守運用を自動化する「SHIFT DQS for メンテナンスサポート」の提供を開始",
+          "title_en": "SHIFT DQS for Maintenance Support: AI continuously updates system documents and automates operations",
+          "unique_approach": "デプロイのたびにAIが再解析してドキュメントを最新化する『継続的可視化サイクル』で再ブラックボックス化を防ぎ、松尾研究所と共同開発したAI解析技術を用いる点が差別化要素。",
+          "unique_approach_en": "A 'continuous visualization cycle' re-analyzes code at each deployment to keep documents current and prevent re-black-boxing, using AI analysis technology jointly developed with Matsuo Institute.",
+          "url": "https://service.shiftinc.jp/news-index/15763/"
+        }
+      ],
+      "representative": "代表取締役社長 丹下大",
+      "slug": "shift",
+      "sources": [
+        "https://www.shiftinc.jp/company/outline/",
+        "https://www.shiftinc.jp/ir/esg/performance/",
+        "https://kigyo-scope.jp/company/3697/#sec-performance",
+        "https://service.shiftinc.jp/news-index/16554",
+        "https://service.shiftinc.jp/news-index/15763/",
+        "https://herp.careers/careers/companies/shiftinc/jobs/h4-cmnklx5ah04xi2b0e9oqa2xbo",
+        "https://www.movin.co.jp/it/company/company06/shift.html",
+        "https://www.careertenshock.com/company/it-company/shift/",
+        "https://job-q.me/articles/14053"
+      ],
+      "tech_stack": "技術の核は品質保証メソッドと開発品質標準『SHIFT DQS』。AI活用は『生成AIネイティブカンパニー』を掲げ、AI駆動開発（Devin等のAIコーディングツール活用）、ソースコード解析による仕様可視化（松尾研究所と共同開発・精度検証）、AIOpsによる保守運用自動化、AI BPaaS、自律稼働でテスト実行期間を短縮するサービス等を展開。AI関連売上は2026年8月期244億円。対応領域はWeb・業務アプリ、ERP（SAP支援100社超）、クラウド（AWS中心、Azure・Google Cloud対応予定）、セキュリティ、官公庁DX。取得特許は24件（2025年8月期・公式非財務実績）。R&D投資額は約3億円との二次集計あり。出典: https://service.shiftinc.jp/news-index/16554 https://www.shiftinc.jp/ir/esg/performance/",
+      "tech_stack_en": "Core technology is QA methodology plus the SHIFT DQS development-quality standard. As a self-styled 'generative-AI-native company', SHIFT offers AI-driven development (using tools such as Devin), AI source-code analysis for specification visualization (jointly developed/validated with Matsuo Institute), AIOps maintenance automation, AI BPaaS and autonomous test execution. AI-related sales were ¥24.4bn in FY2026/8. Domains include web/business apps, ERP (100+ SAP engagements), cloud (mainly AWS) and security. Patents: 24 (FY2025/8, official non-financial data)."
+    },
+    {
+      "avg_salary": "平均年間給与は2026年5月期・有価証券報告書で1,298.3万円（平均年齢45.3歳、平均勤続11.6年、二次集計で確認）と外資系ITでも高水準。定期昇給・ベースアップの一律制度ではなく業績・評価連動で、営業職はインセンティブ比重が大きく個人差が大きいとされる。口コミ集計（OpenWork、二次情報）では全体平均947万円・営業職1,024万円と有報値より低く、回答者層の違いに注意。職種別・年代別の公式開示は未取得。出典: https://careerfocus.co.jp/oracle-japan-sales-job-is-tough/ https://kaisha-zukan.com/company/4716/",
+      "business": "米国Oracleの日本法人として、データベース、Oracle Cloud Infrastructure（OCI）、Fusion Cloud Applications・NetSuite等のSaaS、ハードウェア、コンサルティング・サポート・教育を提供。日本法人2026年5月期の売上構成はクラウド832億円（29.2％、+34.3％）、ソフトウェア・サポート1,137億円（39.9％）、ソフトウェア・ライセンス476億円（16.7％）、ハードウェア150億円（5.3％）、サービス255億円（9.0％）で、サポートの安定収益の上にクラウドが急伸する構造。代表製品はOracle AI Database、OCI、Fusion ERP/HCM/SCM、NetSuite、MySQL、Java。強みはミッションクリティカルDBの顧客基盤、東京・大阪リージョンとガバメントクラウド認定、ソブリンクラウド『Oracle Alloy』。弱みはAWS・Azure・Google Cloudに対するクラウドシェアと、ライセンス販売の横ばい。競合はクラウドでAWS・Microsoft・Google、ERPでSAP、DBでMicrosoft・AWS。出典: https://www.oracle.com/jp/corporate/about/ https://finance.biggo.jp/news/jpx_tdnet_140120260624579200",
+      "business_en": "Oracle's Japan subsidiary providing databases, Oracle Cloud Infrastructure (OCI), Fusion Cloud Applications/NetSuite SaaS, hardware, consulting, support and education. FY2026/5 Japan sales mix: cloud ¥83.2bn (29.2%, +34.3%), software support ¥113.7bn (39.9%), licenses ¥47.6bn (16.7%), hardware ¥15.0bn (5.3%), services ¥25.5bn (9.0%) — stable support revenue with fast cloud growth. Flagships: Oracle AI Database, OCI, Fusion ERP/HCM/SCM, NetSuite, MySQL, Java. Strengths: mission-critical DB installed base, Tokyo/Osaka regions, government-cloud certification, sovereign cloud via Oracle Alloy. Weaknesses: cloud share vs AWS/Azure/Google and flat license sales. Competitors: AWS/Microsoft/Google in cloud, SAP in ERP.",
+      "capital": "25,033百万円",
+      "employees": "日本法人2,097名（2026年5月31日時点・公式会社概要）で5000人未満。グローバルOracleは約141,000名（2026年5月31日時点、二次集計で確認）",
+      "financials": "グローバルOracleの売上高はFY2024（2024年5月期）530億ドル→FY2025 574億ドル→FY2026 674億ドル（+17.3％）、営業利益は154億ドル→177億ドル→206億ドル。FY2026はクラウド売上340億ドル（全体の50.5％、+39％）、うちクラウドインフラ181億ドル（+77％）とAI需要で急伸し、残存履行義務（RPO）は6,380億ドル（+363％）、設備投資は557億ドルとAIデータセンター投資が膨らむ。日本法人も2024年5月期2,445億円→2025年5月期2,635億円→2026年5月期2,851億円（+8.2％）、営業利益898億円（利益率31.5％）と過去最高。戦略はOCIと生成AIによるミッションクリティカル移行、ガバメントクラウド、ソブリンクラウド・ソブリンAIの推進。出典: https://corpdigest.com/company/oracle/financials https://finance.biggo.jp/news/jpx_tdnet_140120260624579200",
+      "financials_en": "Global Oracle revenue: $53.0bn (FY2024) → $57.4bn → $67.4bn (FY2026, +17.3%); operating income $15.4bn → $17.7bn → $20.6bn. FY2026 cloud revenue was $34.0bn (50.5% of total, +39%), including cloud infrastructure $18.1bn (+77%) on AI demand; remaining performance obligations reached $638bn (+363%) and capex $55.7bn for AI data centers. Oracle Japan also hit records: ¥244.5bn → ¥263.5bn → ¥285.1bn (+8.2%), operating profit ¥89.8bn (31.5% margin). Strategy: OCI/genAI mission-critical migration, government cloud, sovereign cloud/AI.",
+      "founded": "1985年10月15日",
+      "hiring": "キャリア採用は営業、プリセールス（Sales Consultant）、コンサルティング、クラウド・AI関連の事業開発等をOracle Careersで募集し、日本語流暢さに加えビジネス英語を求める求人が多い。選考フロー・面接回数の公式一律情報は未取得で、職種ごとに確認が必要。研修はOracle Universityの製品・ビジネス研修、Oracle認定資格（OCI Architect、Database Administrator、Java等）の取得支援が紹介されているが、費用負担・資格手当の現行公式条件は未取得。自走力と成果責任が前提の環境とされ、人材長期育成への評価は口コミ集計で低め。出典: https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=Marketing&location=Japan https://research.alteil.net/company/oracle-japan/career/",
+      "hiring_en": "Mid-career hiring via Oracle Careers covers sales, presales (Sales Consultant), consulting and cloud/AI business development; many roles require fluent Japanese plus business English. A uniform official selection process is not obtained and varies by role. Training includes Oracle University product/business programs and support for Oracle certifications (OCI Architect, Database Administrator, Java), though current official funding/allowance terms are not obtained. The environment assumes self-direction and results accountability.",
+      "hq": "東京都港区北青山2-5-8 オラクル青山センター",
+      "industry": "情報・通信業（ソフトウェア・クラウド）",
+      "industry_en": "Software and cloud",
+      "interview_memo": "志望動機の切り口: (1)DBの顧客基盤をOCI・AIへ移行させる日本法人の成長（クラウド+34.3％）に貢献したい、(2)ガバメントクラウド・ソブリンクラウドで日本の基幹システムとデータ主権を支えたい、(3)Fusion/NetSuiteでERPクラウド化を支援したい、(4)名古屋・豊田・刈谷拠点で中部の製造業顧客を担当したい。逆質問例: 担当テリトリーとクォータ設計、5月期末の繁忙度、英語使用比率、認定資格支援の現行条件、東海オフィス配属の可否。想定質問: なぜOracleか（AWS・SAPとの違いをDB基盤と統合スイートで答える）、大型案件の推進経験、数字責任への向き合い方、英語での協働経験。押さえる数字: 日本法人売上2,851億円・営業利益率31.5％、平均年収1,298万円、グローバルRPO6,380億ドル。出典: https://finance.biggo.jp/news/jpx_tdnet_140120260624579200",
+      "interview_memo_en": "Angles: migrating the DB installed base to OCI/AI amid Japan cloud growth (+34.3%); supporting government/sovereign cloud and data sovereignty; Fusion/NetSuite ERP cloud transformation; Nagoya/Toyota/Kariya base for Chubu manufacturing. Reverse questions: territory and quota design, May year-end workload, English usage, current certification support, Tokai office assignment. Expected questions: why Oracle vs AWS/SAP (DB foundation and integrated suite), large-deal experience, accountability for numbers, English collaboration. Know: Japan ¥285.1bn sales, 31.5% margin, ¥12.98M avg pay, $638bn global RPO.",
+      "jobs": [
+        {
+          "location": "東京",
+          "requirements": "日本でのB2B営業実績（エンタープライズソフトウェア・サブスクリプション・インフラ等）、日本語流暢・英語コミュニケーション、学士相当",
+          "requirements_en": "B2B sales success in Japan (enterprise software/subscriptions/infrastructure), fluent Japanese and English communication, bachelor's or equivalent",
+          "salary": "未取得",
+          "title": "Senior Sales Representative - Java, Linux & Virtualization",
+          "title_en": "Senior Sales Representative - Java, Linux & Virtualization",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=Marketing&location=Japan"
+        },
+        {
+          "location": "東京",
+          "requirements": "MySQL等のデータベース技術プリセールス、顧客評価・移行・モダナイゼーション支援、プレゼン・デモ・ベンチマーク対応",
+          "requirements_en": "Database (MySQL) technical presales, customer evaluation/migration/modernization support, presentations/demos/benchmarks",
+          "salary": "未取得",
+          "title": "Principal Sales Consultant - MySQL",
+          "title_en": "Principal Sales Consultant - MySQL",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=Marketing&location=Japan"
+        },
+        {
+          "location": "日本（東京）",
+          "requirements": "エンタープライズアプリケーション・SaaS・クラウド変革の販売実績、大企業顧客対応、ERP/EPM/HCM/SCM知見、日本語流暢・ビジネス英語",
+          "requirements_en": "Enterprise applications/SaaS/cloud transformation sales success, large-enterprise customers, ERP/EPM/HCM/SCM knowledge, fluent Japanese and business English",
+          "salary": "未取得",
+          "title": "Fusion Applications Sales Specialist – Life Sciences, Japan",
+          "title_en": "Fusion Applications Sales Specialist – Life Sciences, Japan",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=Marketing&location=Japan"
+        }
+      ],
+      "links": {
+        "corporate": "https://www.oracle.com/jp/",
+        "ir": "https://www.oracle.com/jp/corporate/about/",
+        "press": "https://www.oracle.com/jp/news/announcement/daikin-turns-global-customer-inquiries-into-actionable-insights-oracle-2026-12-21/",
+        "recruit": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=Marketing&location=Japan"
+      },
+      "listing": "東証スタンダード（4716）、親会社Oracle CorporationはNYSE上場（ORCL）",
+      "name": "日本オラクル株式会社（オラクル日本）",
+      "name_en": "Oracle Corporation Japan",
+      "overtime": "公式の平均残業時間・有給取得率は未取得。口コミ集計（OpenWork、二次情報）では月間残業24.1時間、有給消化率66.6％。5月決算のため4〜5月が繁忙期になりやすく、ライセンス売上は第4四半期に集中する。名古屋拠点は東海オフィス（中村区名駅3-28-12 大名古屋ビルヂング11階 Regus）があり、豊田・刈谷オフィスも公式事業所一覧に掲載。名古屋拠点の人数・配属職種の規模は未取得。出典: https://careerfocus.co.jp/oracle-japan-sales-job-is-tough/ https://www.oracle.com/jp/corporate/contact/field-offices.html",
+      "paid_leave": "公式の有給取得率・離職率は未取得。口コミ集計（OpenWork、二次情報）では有給消化率66.6％。平均勤続11.6年と外資系では長く、女性管理職比率16.1％、男性育休取得率65.0％との二次集計がある。福利厚生は確定拠出年金、カフェテリアプラン、ジョブポスティング、Oracle University研修等が紹介されているが、現行制度の公式詳細は未取得のため選考時に確認が必要。出典: https://kaisha-zukan.com/company/4716/ https://careerfocus.co.jp/oracle-japan-sales-job-is-tough/制度の現行詳細は選考時に確認が必要である。",
+      "press_releases": [
+        {
+          "date": "2026-12-21",
+          "outlook": "問い合わせデータを蓄積・分析して市場ニーズ抽出や新規用途開発へつなげる方針で、AIを既存CRM・業務プロセスへ組み込む本番活用事例として横展開が見込まれる。",
+          "outlook_en": "Daikin plans to accumulate and analyze inquiry data for market-needs extraction and new application development, serving as a production AI-in-CRM reference for wider rollout.",
+          "summary": "ダイキン工業化学事業部は、年間約4,000件の世界各地からの問い合わせ対応にOCI Enterprise AIとOracle Integrationを導入し本番稼働した。多言語の翻訳・要約と企業調査を自動化し、関連業務を月間約75時間削減。結果はCRMへ連携され、営業・用途開発・商品開発に活用される。日本オラクルのカスタマー・サクセス部門が設計・構築を支援した。",
+          "summary_en": "Daikin's chemicals division went live with OCI Enterprise AI and Oracle Integration for about 4,000 global inquiries a year, automating multilingual translation, summarization and company research to save about 75 hours a month. Results feed the CRM for sales, application development and product development, with design/build support from Oracle Japan Customer Success.",
+          "title": "ダイキン工業、オラクルのAI技術を活用し、グローバルな問い合わせ情報を事業に活かせる知見に転換",
+          "title_en": "Daikin turns global customer inquiries into actionable insights with Oracle AI",
+          "unique_approach": "新規システム構築ではなく既存のマーケティング・CRM基盤にAI自動化と連携を組み込み、標準化された要約・企業情報を日英で共有できる形にした点が特徴。",
+          "unique_approach_en": "Rather than building a new system, Daikin embedded AI automation and integration into its existing marketing/CRM foundation, sharing standardized summaries and company profiles in Japanese and English.",
+          "url": "https://www.oracle.com/jp/news/announcement/daikin-turns-global-customer-inquiries-into-actionable-insights-oracle-2026-12-21/"
+        },
+        {
+          "date": "2026-12-15",
+          "outlook": "業務効率とレジリエンス強化に加え、データドリブン経営と生成AI活用拡大を支える基盤構築を進める計画で、人材情報という機微データを扱う基幹移行の事例となる。",
+          "outlook_en": "Pasona aims to improve efficiency and resilience while building a foundation for data-driven management and broader generative AI use, as a core-system migration handling sensitive HR data.",
+          "summary": "パソナグループは20年以上利用した基幹業務システムの刷新プロジェクト『DaVinci Project』でOCIとOracle Base Database Serviceを採用し、BPO領域の新システムが稼働した。単なるクラウドリフトではなく業務プロセス改善とアプリ刷新を伴い、WAF・Vault・Data Safe・Logging等で多層セキュリティと監視を強化する。",
+          "summary_en": "Pasona Group adopted OCI and Oracle Base Database Service in its 'DaVinci Project' to renew core systems used for over 20 years, with the BPO-area system now live. It is not a simple lift-and-shift but includes process and application renewal, with layered security/monitoring via WAF, Vault, Data Safe and Logging.",
+          "title": "パソナグループ、基幹業務システムのクラウド基盤にOracle Cloud Infrastructureを採用",
+          "title_en": "Pasona Group adopts Oracle Cloud Infrastructure for core business systems",
+          "unique_approach": "信頼性・セキュリティ・拡張性を評価してOCIを選定し、グループ会社パソナデータ＆デザインが移行とAI基盤整備を支援する体制で、基幹刷新とAI活用検証を一体で進める点が特徴。",
+          "unique_approach_en": "OCI was selected for reliability, security and scalability, with group company Pasona Data & Design supporting migration and AI foundation work so core renewal and AI validation proceed together.",
+          "url": "https://www.oracle.com/jp/news/announcement/pasona-group-modernizes-core-systems-with-oracle-to-support-business-growth-and-ai-adoption-2026-12-15/"
+        }
+      ],
+      "representative": "代表執行役 内海寛子（取締役 執行役 社長 三澤智光）",
+      "slug": "oracle-japan",
+      "sources": [
+        "https://www.oracle.com/jp/corporate/about/",
+        "https://www.oracle.com/jp/corporate/contact/field-offices.html",
+        "https://www.oracle.com/jp/news/announcement/daikin-turns-global-customer-inquiries-into-actionable-insights-oracle-2026-12-21/",
+        "https://www.oracle.com/jp/news/announcement/pasona-group-modernizes-core-systems-with-oracle-to-support-business-growth-and-ai-adoption-2026-12-15/",
+        "https://finance.biggo.jp/news/jpx_tdnet_140120260624579200",
+        "https://careerfocus.co.jp/oracle-japan-sales-job-is-tough/",
+        "https://kaisha-zukan.com/company/4716/",
+        "https://corpdigest.com/company/oracle/financials",
+        "https://axis-intelligence.com/oracle-statistics/",
+        "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=Marketing&location=Japan"
+      ],
+      "tech_stack": "技術基盤はOCI（コンピュート・GPU・ネットワーク・ストレージ）、Oracle AI Database／Autonomous AI Database、Exadata、Fusion Cloud Applications、NetSuite、MySQL、Java、Oracle Integration、OCI Enterprise AI。AI活用はOCI GPUインフラのAI学習・推論基盤、データベース内AI、FusionへのAIエージェント組み込み、マルチクラウド連携が柱で、グローバルではクラウドインフラ売上がFY2026に+77％。日本では東京・大阪リージョン、ガバメントクラウド、ISMAP登録、Oracle Alloyによるソブリンクラウドを展開。R&D投資はグローバルでFY2026約103億ドルとの二次集計あり。出典: https://www.oracle.com/jp/news/announcement/daikin-turns-global-customer-inquiries-into-actionable-insights-oracle-2026-12-21/ https://axis-intelligence.com/oracle-statistics/",
+      "tech_stack_en": "Technology stack: OCI (compute/GPU/network/storage), Oracle AI Database/Autonomous AI Database, Exadata, Fusion Cloud Applications, NetSuite, MySQL, Java, Oracle Integration and OCI Enterprise AI. AI strategy centers on OCI GPU infrastructure for training/inference, in-database AI, AI agents in Fusion and multicloud; global cloud infrastructure revenue grew 77% in FY2026. In Japan: Tokyo/Osaka regions, government cloud, ISMAP registration and sovereign cloud via Oracle Alloy. Global R&D was about $10.3bn in FY2026 (secondary compilation)."
+    },
+    {
+      "avg_salary": "非上場のため公式平均年収は未取得。口コミ集計（二次情報）ではOpenWork平均約1,117万円（2026年11月時点の紹介値）、キャリコネ883万円と集計元で幅があり、営業職約1,279万円、コンサルタント約992万円、エンジニア・SE約954万円との職種別集計がある。年俸制で基本給に月30時間程度の固定残業代が含まれるとの指摘もあり、提示条件の内訳確認が重要。出典: https://tleon.co.jp/media/sap-japan-salary/ https://careerfocus.co.jp/sap-japan-salary/提示年収は職種・等級・インセンティブ有無で大きく変わるため、求人ごとの確認が欠かせない。",
+      "business": "独SAP SEの日本法人として、ERPを核に財務・人事・調達・サプライチェーン・顧客体験を統合するエンタープライズアプリケーションとクラウドサービス、導入支援・教育・コンサルティングを提供。代表製品はSAP S/4HANA／SAP Cloud ERP、SuccessFactors（人事）、Ariba（調達）、Concur（経費）、Fieldglass、BTP（開発・統合基盤）、Business Data Cloud、AIアシスタントJoule。グローバル2025年度の売上構成はクラウド210億ユーロ（57.1％）、ソフトウェアサポート105億ユーロ（28.6％）、サービス43億ユーロ（11.6％）、ライセンス10億ユーロ（2.7％）で、Cloud ERP Suiteが181億ユーロとクラウドの86％を占める。日本法人売上は2025年度15.69億ユーロとの掲載情報あり。強みは大企業の基幹業務プロセス知見とスイート統合、弱みは導入コスト・期間の重さと中堅市場での競合。競合はOracle、Microsoft（Dynamics）、Workday、Salesforce、国産ERP各社。出典: https://typeshukatsu.jp/company/1150 https://www.concord-career.com/industry/business_it/sap/国内ではパートナー企業との協業による導入・支援体制も大きい。",
+      "business_en": "SAP SE's Japan subsidiary providing enterprise applications and cloud services integrating finance, HR, procurement, supply chain and CX around ERP, plus implementation, education and consulting. Flagships: SAP S/4HANA/Cloud ERP, SuccessFactors, Ariba, Concur, Fieldglass, BTP, Business Data Cloud and Joule AI. Global FY2025 mix: cloud €21.0bn (57.1%), software support €10.5bn (28.6%), services €4.3bn (11.6%), licenses €1.0bn (2.7%); Cloud ERP Suite is €18.1bn, 86% of cloud. Japan revenue is listed as €1.569bn in 2025. Strengths: core-process expertise and suite integration; weaknesses: heavy implementation cost/time and mid-market competition from Oracle, Microsoft, Workday, Salesforce and domestic ERP vendors.",
+      "capital": "36億円",
+      "employees": "日本法人1,680名（2026年3月末）で5000人未満。グローバル111,038名（2026年3月末）。いずれも採用媒体掲載の企業情報で確認",
+      "financials": "グローバルSAPの総売上高は2023年度312億ユーロ→2024年度342億ユーロ→2025年度368億ユーロ（+7.7％）、IFRS営業利益は58億ユーロ→47億ユーロ→96億ユーロ、non-IFRS営業利益は65億ユーロ→82億ユーロ→104億ユーロ。2024年度のIFRS利益低下はリストラクチャリング費用の影響が大きく、2025年度はクラウド売上210億ユーロ（+23％）と総クラウド受注残773億ユーロで回復・拡大した。2026年度見通しはクラウド売上258億〜262億ユーロ、non-IFRS営業利益119億〜123億ユーロで、2027年の成長加速を掲げる。日本では中期変革プログラム『Japan 2026』とAIファースト戦略、ECC保守終了（2027年末）に伴うS/4HANA移行需要が柱。出典: https://www.sap.com/integrated-reports/2024/en/datahub/financial-data/five-year-summary.html https://consovation.com/sap-se%ef%bc%88sap%ef%bc%89%e4%bc%81%e6%a5%ad%e5%88%86%e6%9e%90%ef%bd%9c%e6%9c%80%e6%96%b0%e6%b1%ba%e7%ae%97%e3%83%bb%e3%83%93%e3%82%b8%e3%83%8d%e3%82%b9%e3%83%a2%e3%83%87%e3%83%ab%e3%83%bb%e5%b0%86/",
+      "financials_en": "Global SAP revenue: €31.2bn (2023) → €34.2bn → €36.8bn (2025, +7.7%); IFRS operating profit €5.8bn → €4.7bn → €9.6bn; non-IFRS €6.5bn → €8.2bn → €10.4bn. The 2024 IFRS dip reflected restructuring costs; 2025 recovered on cloud revenue €21.0bn (+23%) and total cloud backlog €77.3bn. 2026 outlook: cloud revenue €25.8-26.2bn and non-IFRS operating profit €11.9-12.3bn, with growth accelerating in 2027. In Japan, the Japan 2026 program, AI-first strategy and S/4HANA migration ahead of ECC maintenance ending in late 2027 are key drivers.",
+      "founded": "1992年10月16日",
+      "hiring": "キャリア採用は営業、コンサルティング、ソリューションアドバイザー、サービス、エンジニアリング等をSAP Careersで募集し、日本語流暢さに加えビジネス英語を求める求人が多い。選考フロー・面接回数の公式一律情報は未取得。研修は製品アカデミー、SAP認定コンサルタント資格取得、OJT、メンター（1〜2年）、ラーニングポータル、グローバル研修（Academy）が紹介されている。資格取得支援は自己啓発支援年10万円上限との紹介があるが、現行の資格手当の公式条件は未取得。出典: https://jobs.sap.com/go/Management-Jobs-in-Tokyo/842301/ https://careerforum.net/ja/contents/special/sap/07/",
+      "hiring_en": "Mid-career hiring via SAP Careers covers sales, consulting, solution advisory, services and engineering; many roles require fluent Japanese plus business English. A uniform official selection process is not obtained. Training includes product academies, SAP consultant certification, OJT, 1-2 year mentors, a learning portal and global Academy programs. Self-development support is described as up to ¥100k/year; current official qualification allowance terms are not obtained.",
+      "hq": "東京都千代田区大手町1-2-1 三井物産ビル11F・12F",
+      "industry": "情報・通信業（エンタープライズソフトウェア）",
+      "industry_en": "Enterprise software",
+      "interview_memo": "志望動機の切り口: (1)ERPを核に企業の基幹業務全体を変革するスイート戦略に共感、(2)2027年ECC保守終了を前にS/4HANA移行とクラウド化を支援したい、(3)Joule・AIエージェントで基幹業務の自律化に挑戦したい、(4)名古屋支社で中部の自動車・製造業顧客を担当したい、(5)グローバル協業と英語環境で専門性を伸ばしたい。逆質問例: 担当製品・業界とパートナーとの役割分担、名古屋配属の可否、認定資格取得の支援と更新負担、固定残業代を含む給与内訳、Japan 2026の次の重点。想定質問: なぜSAPか（Oracle・国産ERPとの違いをプロセス知見とスイートで答える）、業務知識とITの両面の経験、標準化（Fit to Standard）への考え、英語協働経験。押さえる数字: グローバル売上368億ユーロ・クラウド57％、日本法人1,680名。出典: https://typeshukatsu.jp/company/1150",
+      "interview_memo_en": "Angles: suite strategy transforming core processes around ERP; S/4HANA migration/cloud shift before ECC maintenance ends in 2027; Joule/AI agents for autonomous core operations; Nagoya branch serving Chubu automotive/manufacturing; global collaboration in English. Reverse questions: product/industry assignment and partner split, Nagoya assignment, certification support/renewal burden, pay breakdown including fixed overtime, post-Japan 2026 priorities. Expected questions: why SAP vs Oracle/domestic ERP (process expertise and suite), business+IT experience, Fit-to-Standard views, English collaboration. Know: €36.8bn global revenue, 57% cloud, 1,680 Japan employees.",
+      "jobs": [
+        {
+          "location": "東京（大手町本社）",
+          "requirements": "中堅市場でクラウド売上成長を担う営業経験、日本語流暢さ必須",
+          "requirements_en": "Sales experience driving cloud revenue growth in mid-market; fluent Japanese required",
+          "salary": "未取得",
+          "title": "Senior Account Executive（中堅市場営業）",
+          "title_en": "Senior Account Executive, Japan Mid-Market Sales",
+          "url": "http://jobs.sap.com/en/jobs/744000163821570/senior-account-executive/"
+        },
+        {
+          "location": "東京",
+          "requirements": "クラウドサービスデリバリー／カスタマーサクセス経験、SAP Private Cloud顧客の契約から更新までの統括、ネイティブ日本語・ビジネス英語",
+          "requirements_en": "Cloud delivery/customer success experience; end-to-end SAP Private Cloud engagements from signature to renewal; native Japanese and business English",
+          "salary": "未取得",
+          "title": "Client Delivery Manager in Japan",
+          "title_en": "Client Delivery Manager in Japan",
+          "url": "https://jobs.sap.com/en/jobs/744000161206671/client-delivery-manager-in-japan/"
+        },
+        {
+          "location": "日本",
+          "requirements": "ソリューションアドバイザリー経験とAI専門性、日本語流暢・ビジネス英語",
+          "requirements_en": "Solution advisory experience with AI expertise; fluent Japanese and business English",
+          "salary": "未取得",
+          "title": "Senior Solution Advisor Specialist (AI Expertise)",
+          "title_en": "Senior Solution Advisor Specialist (AI Expertise)",
+          "url": "http://jobs.sap.com/en/jobs/744000161694429/senior-solution-advisor-specialist-ai-expertise/"
+        }
+      ],
+      "links": {
+        "corporate": "https://www.sap.com/japan",
+        "ir": "https://www.sap.com/integrated-reports/2024/en/datahub/financial-data/five-year-summary.html",
+        "press": "https://news.sap.com/japan/2026/12/1201_sap-japan-launches-ai-agents-for-core-business-operations/",
+        "recruit": "https://jobs.sap.com/go/Management-Jobs-in-Tokyo/842301/"
+      },
+      "listing": "非上場（SAP SEの100％子会社。SAP SEはNYSE上場）",
+      "name": "SAPジャパン株式会社",
+      "name_en": "SAP Japan Co., Ltd.",
+      "overtime": "公式の平均残業時間は未取得。口コミ集計（OpenWork、二次情報）では月間残業22.0時間、有給消化率70.9％。プロジェクト繁忙期には残業が大きく増える事例も紹介されており、配属・案件による振れ幅に注意。名古屋拠点は名古屋支社（中村区名駅4-5-28 桜通豊田ビル14F）があり、自動車産業向けセミナー等も開催。名古屋支社の人数規模は未取得。テレワーク・フレックスタイム制度の紹介がある。出典: https://www.openwork.jp/a0910000000G8cX/compa/a0910000000G1vy/ https://www.sap.com/taiwan/about/company/office-locations/japan.html",
+      "paid_leave": "公式の有給取得率・離職率は未取得。口コミ集計（OpenWork、二次情報）では有給消化率70.9％。グローバルSAPの従業員離職率（turnover）は2025年度8.2％との統合報告書系データがあるが、日本法人単体の値ではない。制度面ではジョブポスティング、確定拠出年金、自社株割引購入、ヘルスケアセンター、無料マッサージ、自己啓発支援（年10万円上限との紹介）、セルフ・ディベロップメント休暇年5日等が紹介されている。出典: https://typeshukatsu.jp/company/1150 https://careerforum.net/ja/contents/special/sap/07/",
+      "press_releases": [
+        {
+          "date": "2026-12-01",
+          "outlook": "Knowledge GraphやEnterprise AI Gateway等の新機能は2027年第1四半期の一般提供予定で、AIエージェントを本番業務で責任ある形で運用する基盤整備を進め、全社変革への拡大を狙う。",
+          "outlook_en": "Features such as Knowledge Graph and Enterprise AI Gateway are planned for Q1 2027, building the foundation to run AI agents responsibly in production and expand to enterprise-wide transformation.",
+          "summary": "SAPジャパンは2026年12月1日、基幹業務向け標準AIエージェントの一般提供を順次開始し、UX『Joule Work』と開発基盤『Joule Studio』の一般提供も段階的に始めると発表した。SAPとパートナーが開発した40種類のAIアシスタントと300種類のAIエージェントを展開し、Business Data Cloud強化、表形式データ向けAIモデルSAP-RPT-2.0、ガバナンス機能強化も含む。",
+          "summary_en": "On Dec 1, 2026 SAP Japan began rolling out standard AI agents for core operations, plus Joule Work UX and Joule Studio development platform. It offers 40 AI assistants and 300 AI agents from SAP and partners, with Business Data Cloud enhancements, the SAP-RPT-2.0 tabular AI model and stronger governance.",
+          "title": "SAPジャパン、基幹業務向けAIエージェントを提供開始",
+          "title_en": "SAP Japan launches AI agents for core business operations",
+          "unique_approach": "汎用AIではなくSAPの業務プロセス・データ知識を活用した標準エージェントを提供し、アクセス権限・監査証跡・人の承認を組み込んで安全な業務実行を支援する点が特徴。",
+          "unique_approach_en": "Rather than generic AI, SAP provides standard agents using its process/data knowledge, with access control, audit trails and human approval for safe execution.",
+          "url": "https://news.sap.com/japan/2026/12/1201_sap-japan-launches-ai-agents-for-core-business-operations/"
+        },
+        {
+          "date": "2026-07-21",
+          "outlook": "生成AIを実証実験や個別効率化にとどめず全社変革へ広げる方針で、財務・調達・サプライチェーン・人事・CXの5領域で200以上のエージェントと50以上のアシスタント提供を予定する。",
+          "outlook_en": "SAP aims to move generative AI beyond pilots to enterprise transformation, planning 200+ agents and 50+ assistants across finance, procurement, supply chain, HR and CX.",
+          "summary": "SAPジャパンは2026年7月21日、ビジネスデータと業務プロセスに基づきAIエージェントが組織横断で業務を自律支援・遂行するビジョン『Autonomous Enterprise』を発表した。統合AIプラットフォームSAP Business AI Platform、主要SaaSへエージェントを組み込むSAP Autonomous Suite、RISE with SAP／SAP GROWによる移行支援を含む。",
+          "summary_en": "On Jul 21, 2026 SAP Japan unveiled 'Autonomous Enterprise', where AI agents autonomously support and execute cross-organization work based on business data and processes. It includes the SAP Business AI Platform, SAP Autonomous Suite embedding agents in major SaaS apps, and migration support via RISE with SAP/SAP GROW.",
+          "title": "SAPジャパン、AIエージェント時代に向けた企業変革ビジョン「Autonomous Enterprise（自律型エンタープライズ）」を発表",
+          "title_en": "SAP Japan unveils Autonomous Enterprise vision for the AI agent era",
+          "unique_approach": "50年超の業務プロセス知見とERPの業務データをAIに結び付け、Knowledge GraphやBDCで文脈を理解させ、Agent Hub・Signavio・LeanIXで統制する一体設計が差別化要素。",
+          "unique_approach_en": "SAP links 50+ years of process knowledge and ERP data to AI, using Knowledge Graph/BDC for context and Agent Hub/Signavio/LeanIX for governance in one design.",
+          "url": "https://news.sap.com/japan/2026/07/0721_sap-japan-autonomous-enterprise-ai-agent-era/"
+        }
+      ],
+      "representative": "代表取締役社長 堀川嘉朗（2026年4月1日就任）",
+      "slug": "sap-japan",
+      "sources": [
+        "https://typeshukatsu.jp/company/1150",
+        "https://news.sap.com/japan/2026/12/1201_sap-japan-launches-ai-agents-for-core-business-operations/",
+        "https://news.sap.com/japan/2026/07/0721_sap-japan-autonomous-enterprise-ai-agent-era/",
+        "https://www.sap.com/integrated-reports/2024/en/datahub/financial-data/five-year-summary.html",
+        "https://www.sap.com/taiwan/about/company/office-locations/japan.html",
+        "https://tleon.co.jp/media/sap-japan-salary/",
+        "https://careerfocus.co.jp/sap-japan-salary/",
+        "https://www.concord-career.com/industry/business_it/sap/",
+        "https://careerforum.net/ja/contents/special/sap/07/",
+        "https://jobs.sap.com/go/Management-Jobs-in-Tokyo/842301/"
+      ],
+      "tech_stack": "技術基盤はSAP HANA（インメモリDB）、S/4HANA／Cloud ERP、SAP BTP（開発・統合・拡張）、Business Data Cloud（データ統合・Knowledge Graph）、Signavio・LeanIX（プロセス／アーキテクチャ可視化）。AI活用はBusiness AIとJouleを核に、財務・調達・人事・サプライチェーン等へAIアシスタント／エージェントを組み込む『Autonomous Enterprise』構想、Joule Work／Joule Studio、表形式データ向けAIモデルSAP-RPT等を展開。2026年12月には40種類のAIアシスタントと300種類のAIエージェント提供を発表した。出典: https://news.sap.com/japan/2026/12/1201_sap-japan-launches-ai-agents-for-core-business-operations/ https://news.sap.com/japan/2026/07/0721_sap-japan-autonomous-enterprise-ai-agent-era/",
+      "tech_stack_en": "Technology foundation: SAP HANA in-memory database, S/4HANA/Cloud ERP, SAP BTP for development/integration/extension, Business Data Cloud with Knowledge Graph, and Signavio/LeanIX for process/architecture visibility. AI centers on Business AI and Joule under the 'Autonomous Enterprise' vision, embedding assistants/agents across finance, procurement, HR and supply chain, plus Joule Work/Studio and the SAP-RPT tabular AI model. In Dec 2026 SAP announced 40 AI assistants and 300 AI agents."
+    }
+  ],
+  "viz": {
+    "oracle-japan": {
+      "employees": 2097,
+      "employeesLabel": "日本法人2,097名（グローバル約141,000名）",
+      "employeesLabel_en": "2,097 in Japan (~141,000 global)",
+      "highlights": [
+        "日本法人は2,097名で5000人未満、グローバル約14.1万人",
+        "日本法人売上2,851億円・営業利益率31.5%",
+        "平均年収1,298万円、クラウド+34.3%成長"
+      ],
+      "highlights_en": [
+        "2,097 in Japan (under 5,000); ~141k global",
+        "Japan sales ¥285.1bn, 31.5% margin",
+        "¥12.98M avg pay; Japan cloud +34.3%"
+      ],
+      "nagoya": true,
+      "nagoyaNote": "東海オフィス・大名古屋ビルヂング",
+      "nagoyaNote_en": "Tokai office, Dai Nagoya Building",
+      "overtime": 24.1,
+      "paidLeave": 66.6,
+      "photoLabel": "オラクル青山センター（本社）",
+      "photoLabel_en": "Oracle Aoyama Center (HQ)",
+      "profit": {
+        "labels": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "labels_en": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "unit": "億ドル（グローバル）",
+        "unit_en": "US$100M (global)",
+        "values": [
+          154,
+          177,
+          206
+        ]
+      },
+      "revenue": {
+        "labels": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "labels_en": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "unit": "億ドル（グローバル）",
+        "unit_en": "US$100M (global)",
+        "values": [
+          530,
+          574,
+          674
+        ]
+      },
+      "salary": 1298,
+      "segments": [
+        [
+          "ソフトウェア・サポート",
+          39.9
+        ],
+        [
+          "クラウド",
+          29.2
+        ],
+        [
+          "ソフトウェア・ライセンス",
+          16.7
+        ],
+        [
+          "サービス",
+          9.0
+        ],
+        [
+          "ハードウェア",
+          5.3
+        ]
+      ],
+      "segments_en": [
+        [
+          "Software support",
+          39.9
+        ],
+        [
+          "Cloud",
+          29.2
+        ],
+        [
+          "Software licenses",
+          16.7
+        ],
+        [
+          "Services",
+          9.0
+        ],
+        [
+          "Hardware",
+          5.3
+        ]
+      ]
+    },
+    "sap-japan": {
+      "employees": 1680,
+      "employeesLabel": "日本法人1,680名（グローバル111,038名）",
+      "employeesLabel_en": "1,680 in Japan (111,038 global)",
+      "highlights": [
+        "日本法人は1,680名で5000人未満、グローバル111,038名",
+        "グローバル売上368億ユーロ、クラウド57%",
+        "Joule・AIエージェントで基幹業務の自律化を推進"
+      ],
+      "highlights_en": [
+        "1,680 in Japan (under 5,000); 111,038 global",
+        "€36.8bn global revenue, 57% cloud",
+        "Joule/AI agents for autonomous core operations"
+      ],
+      "nagoya": true,
+      "nagoyaNote": "名古屋支社・桜通豊田ビル",
+      "nagoyaNote_en": "Nagoya branch, Sakuradori Toyota Building",
+      "overtime": 22.0,
+      "paidLeave": 70.9,
+      "photoLabel": "三井物産ビル（大手町本社）",
+      "photoLabel_en": "Mitsui & Co. Building, Otemachi (HQ)",
+      "profit": {
+        "labels": [
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "labels_en": [
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "unit": "億ユーロ（グローバル・IFRS）",
+        "unit_en": "€100M (global, IFRS)",
+        "values": [
+          58,
+          47,
+          96
+        ]
+      },
+      "revenue": {
+        "labels": [
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "labels_en": [
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "unit": "億ユーロ（グローバル）",
+        "unit_en": "€100M (global)",
+        "values": [
+          312,
+          342,
+          368
+        ]
+      },
+      "salary": 1117,
+      "segments": [
+        [
+          "クラウド",
+          57.1
+        ],
+        [
+          "ソフトウェアサポート",
+          28.6
+        ],
+        [
+          "サービス",
+          11.6
+        ],
+        [
+          "ライセンス",
+          2.7
+        ]
+      ],
+      "segments_en": [
+        [
+          "Cloud",
+          57.1
+        ],
+        [
+          "Software support",
+          28.6
+        ],
+        [
+          "Services",
+          11.6
+        ],
+        [
+          "Licenses",
+          2.7
+        ]
+      ]
+    },
+    "shift": {
+      "employees": 14161,
+      "employeesLabel": "連結14,161名",
+      "employeesLabel_en": "14,161 consolidated",
+      "highlights": [
+        "売上1,616億円、SHIFT3000で3,000億円目標",
+        "残業7.2時間・有給77.3%と公式開示",
+        "AI関連売上244億円、AI駆動開発を推進"
+      ],
+      "highlights_en": [
+        "¥161.6bn sales, targeting ¥300bn (SHIFT3000)",
+        "7.2h overtime, 77.3% leave usage (official)",
+        "¥24.4bn AI-related sales"
+      ],
+      "nagoya": true,
+      "nagoyaNote": "中区錦・錦ハーモニービル",
+      "nagoyaNote_en": "Nishiki, Naka-ku",
+      "overtime": 7.2,
+      "paidLeave": 77.3,
+      "photoLabel": "麻布台ヒルズ 森JPタワー（本社）",
+      "photoLabel_en": "Azabudai Hills Mori JP Tower (HQ)",
+      "profit": {
+        "labels": [
+          "2024/8",
+          "2025/8",
+          "2026/8"
+        ],
+        "labels_en": [
+          "FY2024/8",
+          "FY2025/8",
+          "FY2026/8"
+        ],
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "values": [
+          105,
+          156,
+          174
+        ]
+      },
+      "revenue": {
+        "labels": [
+          "2024/8",
+          "2025/8",
+          "2026/8"
+        ],
+        "labels_en": [
+          "FY2024/8",
+          "FY2025/8",
+          "FY2026/8"
+        ],
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "values": [
+          1106,
+          1298,
+          1616
+        ]
+      },
+      "salary": 692,
+      "segments": [
+        [
+          "テスト",
+          39.7
+        ],
+        [
+          "開発",
+          38.5
+        ],
+        [
+          "コンサル",
+          11.7
+        ],
+        [
+          "BPaaS",
+          3.0
+        ],
+        [
+          "その他・投資",
+          7.1
+        ]
+      ],
+      "segments_en": [
+        [
+          "Testing",
+          39.7
+        ],
+        [
+          "Development",
+          38.5
+        ],
+        [
+          "Consulting",
+          11.7
+        ],
+        [
+          "BPaaS",
+          3.0
+        ],
+        [
+          "Other / investment",
+          7.1
+        ]
+      ]
+    }
+  }
+}

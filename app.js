@@ -1,14 +1,14 @@
 let lang="ja"; try{lang=localStorage.getItem("kigyo-joho-lang")==="en"?"en":"ja";}catch(e){}
 const I18N={
  ja:{sort:"並び順",addCompany:"企業を追加",edit:"編集",search:"企業を検索",notObtained:"未取得",
-  tabs:{overview:"概要",business:"事業内容",press:"プレスリリース",jobs:"求人",hiring:"採用・働き方",tech:"技術・面接対策",compare:"15社比較",links:"公式リンク"},
+  tabs:{overview:"概要",business:"事業内容",press:"プレスリリース",jobs:"求人",hiring:"採用・働き方",tech:"技術・面接対策",compare:"30社比較",links:"公式リンク"},
   overview:"会社概要",financials:"業績・財務サマリ",hq:"本社",founded:"設立",employees:"従業員数",capital:"資本金",representative:"代表",listing:"上場区分",industry:"業界",
   business:"事業内容",press:"プレスリリース一覧",jobs:"求人一覧",hiring:"採用情報",workstyle:"働き方指標",avgSalary:"平均年収",overtime:"残業",paidLeave:"有給",
   tech:"技術スタック・開発環境",memo:"面接対策メモ",links:"公式リンク集",corporate:"コーポレート",recruit:"採用",ir:"IR",pressLink:"プレスリリース",
   sortName:"名前順",sortIndustry:"業界順",sortEmployees:"従業員数順",noData:"データがありません",source:"出典",
   psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る",revenue:"売上推移",profit:"営業利益推移",segments:"事業構成",highlights:"ポイント",nagoyaYes:"名古屋拠点あり",nagoyaNo:"名古屋拠点なし",detail:"詳しく読む",compareSalary:"平均年収（万円）",compareOvertime:"月平均残業（時間）",compareEmployees:"従業員数（人）",compareNote:"年収・残業は公式値と二次集計が混在。詳細は各社ページ参照。",manYen:"万円",hours:"時間",jobSalary:"年収",jobReq:"必要条件",careerOnly:"キャリア採用（中途）のみ"},
  en:{sort:"Sort",addCompany:"Add company",edit:"Edit",search:"Search companies",notObtained:"Not obtained",
-  tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",compare:"Compare 15",links:"Official links"},
+  tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",compare:"Compare 30",links:"Official links"},
   overview:"Company profile",financials:"Financial summary",hq:"Headquarters",founded:"Founded",employees:"Employees",capital:"Capital",representative:"Representative",listing:"Listing",industry:"Industry",
   business:"Business",press:"Press releases",jobs:"Job listings",hiring:"Hiring",workstyle:"Work-style indicators",avgSalary:"Average salary",overtime:"Overtime",paidLeave:"Paid leave",
   tech:"Tech stack / development environment",memo:"Interview preparation memo",links:"Official links",corporate:"Corporate",recruit:"Recruiting",ir:"IR",pressLink:"Press releases",

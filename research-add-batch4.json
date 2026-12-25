@@ -1,0 +1,591 @@
+{
+  "companies": [
+    {
+      "slug": "salesforce-japan",
+      "name": "セールスフォース・ジャパン",
+      "name_en": "Salesforce Japan",
+      "industry": "情報・通信業（CRM・SaaS）",
+      "industry_en": "IT / CRM SaaS",
+      "hq": "東京都千代田区丸の内1-1-3 日本生命丸の内ガーデンタワー（Salesforce Tower）",
+      "founded": "2000年4月（日本法人。米国本社は1999年創業）",
+      "employees": "日本法人約3,500名（2026年イベント登壇者発言・二次情報）、グローバル83,334名（2026年1月31日、10-K）で5,000人以上を確認",
+      "capital": "1億円",
+      "representative": "代表取締役会長 兼 社長 小出伸一",
+      "listing": "日本法人は非上場（米国Salesforce, Inc.はNYSE: CRM）",
+      "business": "米国Salesforceの日本法人で、クラウドアプリケーションとプラットフォームを提供する。グローバル売上構成（FY2026、2026年1月期）はService 23.6％（顧客対応・ITサービス）、Sales 21.7％（営業支援CRM）、Platform・Slack・その他21.4％（アプリ開発、Slack、2025年11月買収のInformatica）、Integration and Analytics 15.0％（MuleSoft連携、Tableau分析）、Marketing and Commerce 13.1％、プロフェッショナルサービス5.1％で、サブスクリプションが94.9％を占める。代表製品はSales/Service/Marketing/Commerce Cloud、Agentforce、Data 360、Slack、Tableau、MuleSoft。強みはCRMデータ・業務フロー・AIエージェントを一つの基盤に統合し、導入パートナー網も厚い点。弱みは製品群が広くライセンス体系が複雑で、価格・定着支援の負担が大きいこと、成長率が過去の高成長から1割前後へ鈍化したこと。競合はMicrosoft Dynamics 365、SAP、Oracle、HubSpot、ServiceNow、Adobe（マーケティング領域）。日本では製造・金融・流通など大企業向けに、Agentforceの実務導入とパートナーFDE育成を前面に出している。",
+      "business_en": "Japanese subsidiary of Salesforce, providing cloud applications and platform services. Global FY2026 revenue mix: Service 23.6%, Sales 21.7%, Platform/Slack/Other 21.4% (including Informatica, acquired Nov 2025), Integration and Analytics (MuleSoft/Tableau) 15.0%, Marketing and Commerce 13.1%, professional services 5.1%; subscriptions were 94.9%. Key products: Sales/Service/Marketing/Commerce Cloud, Agentforce, Data 360, Slack, Tableau and MuleSoft. Strength: unifying CRM data, workflows and AI agents on one platform with a deep partner ecosystem. Weaknesses: broad, complex licensing, high price/adoption burden, and growth slowing to around 10%. Competitors include Microsoft Dynamics 365, SAP, Oracle, HubSpot, ServiceNow and Adobe in marketing. In Japan it pushes production Agentforce deployments for large manufacturers, finance and retail, plus partner FDE enablement.",
+      "financials": "グローバル売上高／営業利益はFY2024（2024年1月期）348.6億ドル／50.1億ドル、FY2025 378.9億ドル／72.1億ドル、FY2026 415.3億ドル（+9.6％）／83.3億ドル（営業利益率約20％）、純利益74.6億ドル、残存履行義務724億ドル。FY2027第2四半期（2026年7月期）売上は113億ドル（+11％、Informatica寄与4.56億ドル）、AgentforceとData 360のARRは約39億ドル（+210％超）、Agentforce単体ARRは15億ドル超。FY2027通期ガイダンスは売上461〜464億ドル（+11〜12％）へ引き上げ、FY2030売上目標は630億ドル。戦略はCRMの席数課金から、データ・業務ルールを保持したままAIエージェントが実行する「エージェンティック・エンタープライズ」への移行で、消費量・成果連動課金の定着が焦点。日本法人の売上・利益は公式未公表（未取得）。",
+      "financials_en": "Global revenue/operating income: FY2024 $34.86B/$5.01B, FY2025 $37.90B/$7.21B, FY2026 $41.53B (+9.6%)/$8.33B (~20% margin), net income $7.46B, RPO $72.4B. Q2 FY2027 revenue was $11.3B (+11%, including $456M from Informatica); Agentforce + Data 360 ARR approached $3.9B (+210%+), Agentforce ARR exceeded $1.5B. FY2027 guidance was raised to $46.1-46.4B (+11-12%); FY2030 revenue target is $63B. Strategy shifts from seat-based CRM to agentic enterprises where AI agents execute on trusted data and rules; consumption/outcome pricing adoption is key. Japan subsidiary financials are not officially disclosed.",
+      "avg_salary": "公式平均年収は未取得。二次集計（OpenWork、2026年時点）では平均年収約1,187万円（正社員投稿566件）、別集計では1,193万円と幅がある。営業職は基本給＋目標達成連動の変動報酬（OTE型）が中心とされ、達成度で振れ幅が大きい。株式報酬（RSU）やボーナスの有無・比率は職種・グレードで異なり公式一律開示は未取得。名古屋拠点は名古屋ルーセントタワー40F（Servcorp内）で、大阪・福岡にも拠点がある。日本法人約3,500名という規模に対し営業・SE・カスタマーサクセス比率が高く、製品開発の中心は海外である点は転職時に確認したい。営業職では達成率による変動が大きく、固定給だけでは比較できないため、OTEの内訳と達成率分布の確認が欠かせない。",
+      "overtime": "公式の月平均残業時間は未取得。二次集計（OpenWork）では月33.7時間、有給消化率65.8％。求人・採用情報では週3日出社のハイブリッド勤務・フルフレックスの例があり、公式採用ページもハイブリッド柔軟性、合理的な労働時間、ウェルビーイング支援を掲げる。四半期末の営業目標や顧客対応局面では負荷が上がりやすい。離職率の公式値は未取得で、新卒離職者数は2024〜2026年度とも0人との掲載がある一方、中途の入れ替わりを指摘する口コミもある。勤務地は東京本社が中心で、名古屋・大阪・福岡は営業・SE中心の小規模拠点とみられる。成果主義の評価と四半期ごとの目標管理が前提になるため、繁忙期の働き方はチーム単位で確認したい。",
+      "paid_leave": "有給は初年度入社時期按分、次年度20日付与・最大40日繰り越し可、年間休日120日、完全週休2日制との求人掲載がある。有給平均取得日数は13.9日（2025年度実績との掲載）、二次集計の消化率は65.8％。年間最大7日の有給ボランティア休暇、慶弔休暇、最大26週間のグローバル有給育児休暇（給与最大85％保証との求人掲載）、ウェルビーイング手当、メンタルヘルス支援、就業不能所得補償などが挙がる。福利厚生は手厚い一方、営業職は目標達成圧力との両立が実態確認のポイントになる。休暇制度そのものは充実しているが、顧客対応と目標達成の局面で実際に取得できるかは配属チーム次第である。年間休日と有給付与日数は求人掲載ベースのため、応募職種の雇用条件で最終確認が必要である。",
+      "hiring": "キャリア採用はアカウントエグゼクティブ（営業）、ソリューションエンジニア、カスタマーサクセス、AIエージェントアーキテクト、マーケティング、コーポレート等が中心。公式の流れはExplore→Learn→Apply→Interview→Offerで、面接は複数回・原則オンライン、行動・能力・状況型質問が中心とされる。応募は12か月で最大3職種までが推奨される。英語要件は職種差が大きく、日本語流暢＋日常会話英語の求人もあれば高度な英語を要する職種もある。資格手当の公式一律開示は未取得だが、Trailheadでの学習とSalesforce認定資格は学習意欲の裏付けになる。研修はTrailhead、製品・営業イネーブルメント、メンター制度、女性リーダー育成やキャリア復帰支援が公式に挙がる。",
+      "hiring_en": "Mid-career hiring centers on account executives, solution engineers, customer success, AI agent architects, marketing and corporate roles. The official flow is Explore, Learn, Apply, Interview, Offer, with multiple mostly virtual interviews covering behavioral, competency and situational questions; applying to at most three roles in 12 months is recommended. English requirements vary widely by role. No uniform certification allowance was found, but Trailhead learning and Salesforce certifications evidence motivation. Training includes Trailhead, product/sales enablement, mentoring, women-in-leadership and career re-entry programs.",
+      "tech_stack": "技術基盤はマルチテナントSaaSのSalesforce Platform（Apex、Flow、Lightning）、Data 360（ゼロコピー連携、ベクトル検索）、Agentforce（推論ベースのLLMとルールベースの業務フロー・権限制御の組み合わせ）、MuleSoft（API連携）、Tableau（分析）、Slack（業務インターフェース）、Informatica（データ管理）。AI活用はAgentforceによる営業・顧客対応・IT/人事の自動化、Agent Optimizerによるエージェント改善、Slack/Claude等外部インターフェースからSalesforceのデータとワークフローを呼び出すAIforce構想が軸。日本ではAgentforce・Data 360関連資格のパートナー累計取得が約8,000（2026年11月発表）と、実装人材育成も技術戦略の一部になっている。",
+      "tech_stack_en": "Stack: multi-tenant Salesforce Platform (Apex, Flow, Lightning), Data 360 (zero-copy integration, vector search), Agentforce (LLM reasoning combined with rule-based workflows and permissions), MuleSoft APIs, Tableau analytics, Slack as work interface, and Informatica data management. AI use centers on Agentforce automation for sales, service and IT/HR, Agent Optimizer for agent improvement, and AIforce exposing Salesforce data/workflows through Slack, Claude and other interfaces. In Japan, partner Agentforce/Data 360 certifications reached about 8,000 by Nov 2026, making implementation talent part of the tech strategy.",
+      "interview_memo": "志望動機の切り口: (1)CRMデータと業務ルールを基盤にAIエージェントを実務投入する転換期に当事者として関わりたい、(2)製造・金融など日本の大企業の業務変革を、製品販売でなく成果（パイプライン創出、問い合わせ解決、工数削減）で語れる、(3)Trust・Customer Successなどコアバリューへの共感と、Trailhead学習・資格取得の実績。想定質問: なぜSalesforceか／競合（Microsoft・SAP等）との違いをどう説明するか／目標未達の局面をSTARで語れ／AIエージェントの誤動作・権限・監査をどう担保するか／英語で顧客・本社とどう協働するか。逆質問例: Agentforceの本番稼働率と消費課金の定着度、日本法人の意思決定権限、名古屋拠点の役割と配属可能性、評価における新規・更新・消費の比重、入社後90日の成功定義。",
+      "interview_memo_en": "Angles: joining the shift to production AI agents on CRM data and business rules; selling outcomes (pipeline, case resolution, hours saved) to large Japanese enterprises rather than licenses; alignment with Trust/Customer Success values backed by Trailhead study. Likely questions: Why Salesforce? How do you differentiate vs Microsoft/SAP? Tell a missed-target story in STAR format. How do you govern agent errors, permissions and audit? How will you work in English with customers/HQ? Reverse questions: Agentforce production rate and consumption-pricing adoption, Japan decision rights, Nagoya office role, new vs renewal vs consumption weighting in evaluation, and the 90-day success definition.",
+      "links": {
+        "corporate": "https://www.salesforce.com/jp/company/salesforce-japan",
+        "recruit": "https://www.salesforce.com/company/careers/locations/japac/japan",
+        "ir": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx",
+        "press": "https://www.salesforce.com/jp/news/?bc=OTH"
+      },
+      "press_releases": [
+        {
+          "title": "Salesforce、Salesforce World Tour Tokyoを開催",
+          "title_en": "Salesforce Holds Salesforce World Tour Tokyo",
+          "date": "2026-11-18",
+          "url": "https://www.salesforce.com/jp/news/press-releases/2026/11/18/salesforce-world-tour-tokyo-2026/",
+          "summary": "2026年11月18〜19日に東京で開催し、高付加価値業務向けAIエージェント「Piper」「Fin」「Paige」の日本提供開始、Slack/Claude等から使うライブインターフェース「AIforce」、三菱電機とのグローバル包括契約とAgentforce採用、パートナーFDE網の拡大（1年で約8.9倍、認定FDE約80人）を発表した。140超のセッションと95の展示ブースで、日本企業のAI導入が実証からROI・ガバナンスの段階へ移ったと位置づけた。",
+          "summary_en": "Held Nov 18-19, 2026 in Tokyo, announcing Japan launch of job-ready agents Piper, Fin and Paige, the AIforce live interface via Slack/Claude, a global agreement with Mitsubishi Electric adopting Agentforce, and partner FDE network growth (about 8.9x in a year, ~80 certified FDEs), with 140+ sessions and 95 booths.",
+          "outlook": "日本市場の成長軸がCRM席数の拡大から、AIエージェントの本番稼働と消費量へ移ることを示す。三菱電機のような製造大手の包括契約が増えれば、営業・SE・FDE採用とパートナー育成が加速する一方、成果測定とガバナンス説明力が受注条件になる。",
+          "outlook_en": "Signals Japan growth shifting from CRM seats to production agents and consumption. More global agreements like Mitsubishi Electric would accelerate sales/SE/FDE hiring and partner enablement, while outcome measurement and governance become buying criteria.",
+          "unique_approach": "単一製品発表でなく、製品・大口顧客事例・パートナー資格/FDE数・イベントを束ねて「エージェンティック・エンタープライズ」への移行を演出する点。AIforceで自社画面に閉じずSlackやClaudeから使わせる開放戦略も特徴的である。",
+          "unique_approach_en": "Bundles product launches, a flagship customer, partner certification/FDE counts and the event itself to frame the agentic-enterprise shift, plus an open AIforce strategy letting users work from Slack or Claude instead of only Salesforce screens."
+        },
+        {
+          "title": "Salesforce、高付加価値業務に特化したAIエージェント「Piper」「Fin」「Paige」を日本市場で提供開始",
+          "title_en": "Salesforce Launches Job-Ready AI Agents Piper, Fin and Paige in Japan",
+          "date": "2026-11-18",
+          "url": "https://www.salesforce.com/jp/news/stories/agentforce-job-ready-ai-agents-japan-news",
+          "summary": "Agentforceの「Job-Ready Agents」として、Webと受信ボックスを横断して見込み顧客を選別し営業へつなぐPiper、全チャネルで顧客体験ワークフローを解決するFin、Slack/Teams等からIT・人事依頼を解決するPaigeを日本で提供開始した。あわせて、他のAIエージェントを継続改善するAgent Optimizerのオープンベータも開始。Piperは平均45日で導入され、日本ではパイロット提供中の機能もある。",
+          "summary_en": "Launched in Japan three job-ready Agentforce agents: Piper qualifying inbound leads across web/inbox, Fin resolving customer-experience workflows across channels, and Paige handling IT/HR requests via Slack/Teams, plus Agent Optimizer open beta to continuously improve other agents. Piper deploys in about 45 days on average; some features are pilot in Japan.",
+          "outlook": "汎用チャットボットから、収益拡大・コスト削減に直結する職務特化エージェントへ製品が具体化した。導入期間の短さが売りになる反面、日本語品質、既存業務フローへの組み込み、誤回答時の責任分界が普及の鍵になる。",
+          "outlook_en": "Products are moving from generic chatbots to role-specific agents tied to revenue and cost. Short deployment is a selling point, but Japanese quality, workflow integration and accountability for errors will decide adoption.",
+          "unique_approach": "エージェント自体を改善するAgent Optimizerを併せて出し、構築だけでなく運用・評価・改善のライフサイクル全体をプラットフォームで囲い込む点が独自的である。",
+          "unique_approach_en": "Pairing the agents with Agent Optimizer extends the platform from building agents to evaluating and improving them across the lifecycle."
+        }
+      ],
+      "jobs": [
+        {
+          "title": "Account Executive, Agentforce Marketing",
+          "title_en": "Account Executive, Agentforce Marketing",
+          "location": "東京（リモート可）",
+          "salary": "未取得",
+          "requirements": "エンタープライズIT業界5年以上、大手向け複雑なソリューション営業経験、四半期・年間目標へのコミットメント、交渉力と論理的思考、日本語での円滑なコミュニケーション。Cレベル折衝、AI・データ活用への知的好奇心は歓迎",
+          "requirements_en": "5+ years enterprise IT, complex solution sales to large companies, commitment to quarterly/annual targets, negotiation and logical thinking, fluent professional Japanese; C-level engagement and curiosity about AI/data preferred",
+          "url": "https://www.salesforce.com/company/careers/jobs/JR359300/account-executive-agentforce-marketing"
+        },
+        {
+          "title": "Senior / Lead Solution Engineer - 製造 / MFG",
+          "title_en": "Senior / Lead Solution Engineer - Manufacturing",
+          "location": "東京",
+          "salary": "未取得",
+          "requirements": "コンサルティング・SI・ソフトウェア企業で5年以上のプリセールス／ソリューション提案／PM／コンサルティング経験、製造業顧客への提案・デリバリ経験、アーキテクチャ検討スキル、日本語流暢＋日常会話英語、CS・情報学系等の学士以上",
+          "requirements_en": "5+ years presales/solution/PM/consulting at a consultancy, SIer or software firm; manufacturing customer delivery experience; architecture skills; fluent Japanese plus conversational English; bachelor's in CS/informatics or related field",
+          "url": "https://www.salesforce.com/company/careers/jobs/JR346280/senior-lead-solution-engineer-mfg"
+        },
+        {
+          "title": "Salesforce AI Agent Architect（Multiple Levels）",
+          "title_en": "Salesforce AI Agent Architect (Multiple Levels)",
+          "location": "東京（顧客先リモート）",
+          "salary": "未取得",
+          "requirements": "業務分析・要件定義から設計・構築・テスト・本番移行までの実務経験（Consultant 5年以上、Architect 6年以上、Senior/Director Architect 11年以上）、LLMとルールベース双方の理解、AI/LLMソリューション構築・デプロイ経験、AIツールによる業務効率化経験",
+          "requirements_en": "End-to-end business analysis and system delivery experience (5+ years Consultant, 6+ Architect, 11+ Senior/Director Architect), understanding of both LLM and rule-based approaches, AI/LLM solution build/deploy experience, and using AI tools to improve work",
+          "url": "https://www.salesforce.com/company/careers/jobs/JR335020/salesforce-architect-salesforce-architect-trail-architect"
+        }
+      ],
+      "sources": [
+        "https://www.salesforce.com/jp/company/salesforce-japan",
+        "https://www.salesforce.com/eu/company/nagoya-office-accessibility/?bc=OTH",
+        "https://www.openwork.jp/company.php?m_id=a0910000002WZ8v",
+        "https://www.salesforce.com/jp/news/press-releases/2026/11/18/salesforce-world-tour-tokyo-2026/",
+        "https://www.salesforce.com/jp/news/stories/agentforce-job-ready-ai-agents-japan-news",
+        "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx",
+        "https://www.salesforce.com/company/careers/locations/japac/japan",
+        "https://www.motivation-cloud.com/hr2048/c631",
+        "https://www.salesforce.com/company/careers/jobs/JR359300/account-executive-agentforce-marketing",
+        "https://www.salesforce.com/company/careers/jobs/JR346280/senior-lead-solution-engineer-mfg"
+      ]
+    },
+    {
+      "slug": "adobe",
+      "name": "アドビ",
+      "name_en": "Adobe",
+      "industry": "情報・通信業（クリエイティブ／文書／CXソフトウェア）",
+      "industry_en": "IT / creative, document and CX software",
+      "hq": "東京都品川区大崎1-11-2 ゲートシティ大崎イーストタワー（日本法人）",
+      "founded": "1992年3月（日本法人。米国本社は1982年12月創業）",
+      "employees": "日本法人約550名（二次情報）、グローバル31,360名（2025年11月28日、10-K）で5,000人以上を確認",
+      "capital": "1億8,000万円（日本法人）",
+      "representative": "社長 ベン・グッドマン（APAC／Japan担当。米国本社は2026年12月1日からCEOアニル・チャクラヴァルティ）",
+      "listing": "日本法人は非上場（米国Adobe Inc.はNASDAQ: ADBE）",
+      "business": "Photoshop、Illustrator、Premiere Pro等のCreative Cloud、Acrobat等のDocument Cloud、Experience Manager・Experience Platform・Marketo・Commerce等のExperience Cloudを提供する米国Adobeの日本法人。グローバルFY2025売上構成はDigital Media 74.3％（176.5億ドル、Creative＋Document）、Digital Experience 24.7％（58.6億ドル）、Publishing and Advertising 1.1％で、サブスクリプションが96％を占める。代表製品はCreative Cloud、Firefly、Express、Acrobat、Experience Platform、GenStudio、2026年4月買収のSemrush。強みはクリエイティブ標準としてのブランド・ファイル形式・ワークフロー占有と、商用利用に配慮したFireflyの権利処理、企業向けCX基盤の厚み。弱みは生成AIによる単体ツール代替・価格圧力、FigmaやCanva、Microsoft、Salesforceとの競合、FY2027のARR成長鈍化見通し。日本法人は営業・マーケティング・コンサルティング中心で開発拠点は限定的とみられる。日本市場ではクリエイター向け販売に加え、製造・金融・流通の大企業向けにコンテンツ供給網と顧客体験基盤の提案が成長領域になっている。",
+      "business_en": "Japanese subsidiary of Adobe, offering Creative Cloud (Photoshop, Illustrator, Premiere Pro), Document Cloud (Acrobat) and Experience Cloud (Experience Manager/Platform, Marketo, Commerce). Global FY2025 mix: Digital Media 74.3% ($17.65B), Digital Experience 24.7% ($5.86B), Publishing/Advertising 1.1%; subscriptions were 96%. Key products include Firefly, Express, GenStudio and Semrush (acquired Apr 2026). Strengths: creative-standard brand, file formats and workflows, commercially safer Firefly rights handling, and enterprise CX depth. Weaknesses: GenAI substitution and pricing pressure, competition from Figma, Canva, Microsoft and Salesforce, and slowing FY2027 ARR growth. Japan is mainly sales, marketing and consulting, with limited R&D.",
+      "financials": "グローバル売上高はFY2024（2024年11月期）215.1億ドル、FY2025 237.7億ドル（+11％）、FY2026 266.4億ドル（+12％、2026年12月9日発表）。営業利益はFY2024 67.4億ドル、FY2025 87.1億ドル（営業利益率36.6％）、FY2025純利益71.3億ドル、営業キャッシュフロー100.3億ドル。FY2026末ARRは281.0億ドル（+9.5％）で目標10.2％に届かず、FY2027売上見通しは279〜281億ドル（53週）、ARR成長約3％と鈍化が見込まれる。AI-first売上はFY2026に4.5億ドル超でFY2027目標8.5億ドル超。戦略はフリーミアムで裾野を広げ、Firefly・Acrobat AI・CX Enterpriseのエージェント機能で有料転換と企業単価を上げること。日本法人の売上・利益は公式未公表（未取得）。高利益率の背景にはサブスクリプション比率の高さと価格改定、株式報酬を含む費用構造があり、AI推論コストの増加が今後の粗利率を左右する。",
+      "financials_en": "Global revenue: FY2024 $21.51B, FY2025 $23.77B (+11%), FY2026 $26.64B (+12%, reported Dec 9, 2026). Operating income was $6.74B in FY2024 and $8.71B in FY2025 (36.6% margin); FY2025 net income $7.13B and operating cash flow $10.03B. FY2026 ending ARR was $28.10B (+9.5%), missing the 10.2% target; FY2027 guidance is $27.90-28.10B revenue (53 weeks) with ARR growth around 3%. AI-first revenue exceeded $450M in FY2026, targeting over $850M in FY2027. Strategy: widen the freemium funnel and monetize Firefly, Acrobat AI and CX Enterprise agents. Japan financials are not officially disclosed.",
+      "avg_salary": "公式平均年収は未取得。二次集計（OpenWork、2026年時点）では平均年収約1,438万円（正社員投稿61件）とサンプルが小さく、別集計では1,354万円（56件）と幅が大きい。報酬は基本給＋業績連動インセンティブ＋株式報酬（リフレッシュ付与の機会）＋ESPP（最低15％割引）で構成される公式説明がある。名古屋拠点は確認できず未取得で、日本の中心は東京・大崎。2008年に大阪・西日本営業本部が開設されたが現行体制は未確認。日本法人約550名と小規模なため、職種・グレードで年収差が大きい点に注意したい。株式報酬の比率が高い職種では株価変動の影響も受けるため、現金給与と株式を分けて条件を確認したい。",
+      "overtime": "公式の月平均残業時間は未取得。二次集計（OpenWork）では月26.1時間、有給消化率67.1％。公式報酬ページはハイブリッド型ワークプレイス（オフィスと自宅、チームごとに最適な働き方を決定）を掲げるが、出社日数の公式一律基準は未取得。離職率は日本法人公式未公表で、グローバルFY2025のattrition rate 9.9％との二次情報がある。営業職は四半期目標、コンサルティング職は顧客プロジェクト局面で負荷が変動する。名古屋在住で応募する場合は、東京勤務・出張頻度・リモート可否を求人ごとに確認する必要がある。グローバル会議が入る職種では時差対応が発生しやすく、勤務時間帯の実態も確認ポイントになる。",
+      "paid_leave": "公式報酬ページでは年次有給休暇12日（5年間毎年2日ずつ増加）、祝日、グローバルウェルビーイングデー4日、年末年始・ゴールデンウィークの会社休暇が挙がる。二次集計の有給消化率は67.1％。勤続5年ごとに15日のサバティカル休暇、産前産後26週間・父親向け16週間の有給休暇、ウェルネス補助年92,220円、生命保険3,000万円、退職金制度（RAP）＋確定拠出年金（会社が基本給2％拠出）などが公式に示される。年間休日総数の公式一律開示は未取得。サバティカルやウェルビーイングデーなど外資系らしい休暇が揃い、長期休暇を取りやすい文化がうかがえる。有給付与は勤続年数で増える設計のため、入社直後と中長期では取得可能日数に差が出る点も踏まえたい。",
+      "hiring": "キャリア採用はエンタープライズ営業、パートナー営業、リニューアル営業、ソリューションコンサルティング、エンタープライズアーキテクト、カスタマーサクセス、マーケティング等が中心で、公開求人では5〜8年以上の専門経験と日本語・英語両方が入口になる例が多い。公式選考は応募→Talentメンバー面談→採用マネージャー面接→スキルアセスメントとチーム面接→内定・入社手続きの5段階（全社向け説明）。資格手当の名称での開示は未取得だが、学位・資格取得費用補助153.7万円、短期学習補助15.37万円、LinkedIn Learning・Harvard ManageMentor、英会話支援が公式に挙がる。社内公募で開缺の3分の1が埋まり、毎年5人に1人が昇進するとの公式説明もある。",
+      "hiring_en": "Mid-career roles center on enterprise/partner/renewal sales, solution consulting, enterprise architecture, customer success and marketing; public postings often require 5-8+ years of specialist experience plus Japanese and English. The official process has five stages: application, Talent conversation, hiring-manager interview, skills assessment/team interviews, then offer/onboarding. No named certification allowance was found, but Adobe officially offers ¥1,537,000 for degrees/credentials, ¥153,700 for short-term learning, LinkedIn Learning/Harvard ManageMentor and English support. One-third of openings are filled internally and one in five employees is promoted each year, per Adobe.",
+      "tech_stack": "技術基盤はCreative Cloudアプリ群、Firefly（自社モデル＋Google・OpenAI・Runway等25超のパートナーモデル）、Express、Acrobat AI Assistant、Experience Platform（顧客データ基盤）、Experience Manager、GenStudio、Marketo、Commerce、Semrush／LLM Optimizer。AI活用はFirefly AIアシスタントによる複数アプリ横断のワークフロー実行、Creative Agent、AcrobatのチャットによるPDF操作・ポッドキャスト生成、CX Enterprise Coworkerによるマーケティング業務のエージェント化が軸。Content Credentialsによる来歴表示や商用利用時の権利配慮が、生成AI競合との差別化要素になっている。日本では日本語対応のAcrobat AI機能やFirefly無料体験の展開が進む。",
+      "tech_stack_en": "Stack: Creative Cloud apps, Firefly (proprietary plus 25+ partner models from Google, OpenAI, Runway and others), Express, Acrobat AI Assistant, Experience Platform, Experience Manager, GenStudio, Marketo, Commerce and Semrush/LLM Optimizer. AI centers on Firefly AI Assistant orchestrating multi-app workflows, Creative Agent, chat-based PDF operations and podcast generation in Acrobat, and CX Enterprise Coworker agents for marketing. Content Credentials provenance and commercial-rights care differentiate it from GenAI rivals. Japanese Acrobat AI features and Firefly trials are rolling out in Japan.",
+      "interview_memo": "志望動機の切り口: (1)クリエイティブ標準を生成AI時代にも「人の主導権」を残して進化させる姿勢への共感、(2)コンテンツ制作から配信・分析・最適化までの全工程を一社で担える点、(3)日本企業のブランド・コンテンツ供給網（content supply chain）の課題を、Firefly・GenStudio・Experience Cloudで解きたいという具体案。想定質問: なぜAdobeか／Figma・Canva・生成AI単体ツールとの違い／価格改定やARR鈍化をどう説明するか／著作権・商用利用のリスクを顧客にどう説明するか／英語でグローバルチームとどう協働するか。逆質問例: 日本法人の意思決定権限とAPAC体制、フリーミアムから有料転換のKPI、名古屋・大阪など地方顧客の担当体制、評価における新規・更新・AI製品の比重。",
+      "interview_memo_en": "Angles: evolving the creative standard for the GenAI era while keeping humans in control; covering creation through delivery, analytics and optimization in one company; concrete ideas for Japanese brands' content supply chains using Firefly, GenStudio and Experience Cloud. Likely questions: Why Adobe? Differentiation vs Figma/Canva/standalone GenAI? How do you explain pricing and ARR slowdown? How do you explain copyright/commercial-use risk? Working in English globally? Reverse questions: Japan decision rights under APAC, freemium-to-paid KPIs, coverage of Nagoya/Osaka customers, and new vs renewal vs AI weighting in evaluation.",
+      "links": {
+        "corporate": "https://www.adobe.com/jp/",
+        "recruit": "https://careers.adobe.com/us/en/job/R173823/Enterprise-Sales-Account-Manager-Creativity-Productivity-C-P",
+        "ir": "https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results.html",
+        "press": "https://news.adobe.com/ja/news/downloads/pdfs/2026/09/20260910-acrobat-podcast-edit-pdf.pdf"
+      },
+      "press_releases": [
+        {
+          "title": "アドビ、Adobe Acrobatの新機能「チャットによるPDF操作」と「ポッドキャストを生成」の日本語版を提供開始",
+          "title_en": "Adobe Launches Japanese Chat-Based PDF Operations and Podcast Generation in Acrobat",
+          "date": "2026-09-10",
+          "url": "https://news.adobe.com/ja/news/downloads/pdfs/2026/09/20260910-acrobat-podcast-edit-pdf.pdf",
+          "summary": "Acrobatに自然言語指示でページ削除・テキスト置換・署名・パスワード追加等を行う「チャットによるPDF操作」と、PDFからポッドキャスト形式の音声要約を生成する機能の日本語版を提供開始した。アドビ調査（PDF利用者158名）では約8割がチャット操作に利用意向を示し、OCRやWord変換への期待が高かった。チャット操作はAcrobat Standard/Pro/Studio、ポッドキャスト生成はAI Assistant PlusまたはStudioで利用できる。",
+          "summary_en": "Launched Japanese versions of chat-based PDF operations (delete pages, replace text, sign, add passwords by natural language) and podcast generation from PDFs in Acrobat. In Adobe's survey of 158 PDF users, about 80% were interested in chat operations, especially OCR and Word conversion. Available in Acrobat Standard/Pro/Studio and AI Assistant Plus/Studio respectively.",
+          "outlook": "PDFという地味だが全社員が使う業務接点をAI化することで、Creative Cloud以外の生産性領域でも席数と単価を伸ばす狙いが明確。日本語品質と社内文書の機密性・正確性が企業導入の判断材料になる。",
+          "outlook_en": "AI-enabling PDFs, a mundane but universal work surface, aims to grow seats and price beyond Creative Cloud. Japanese quality, confidentiality and accuracy will drive enterprise adoption.",
+          "unique_approach": "生成AIを「作る」だけでなく「読む・操作する・聞く」へ広げ、通勤時間の音声要約のような生活文脈まで提案する点。調査データを添えて日本市場向けにローカライズ発表している。",
+          "unique_approach_en": "Extends GenAI from creating to reading, operating and listening, including commute-time audio summaries, localized for Japan with survey data."
+        },
+        {
+          "title": "アドビ、Adobe FireflyにクリエイティブAIエージェントを導入、新たな生成AI機能とともに創造性の新時代を切り拓く",
+          "title_en": "Adobe Introduces Creative AI Agent in Firefly",
+          "date": "2026-04-16",
+          "url": "https://news.adobe.com/ja/news/downloads/pdfs/2026/04/20260416-firefly-innovations.pdf",
+          "summary": "独自のクリエイティブAIエージェントを搭載した「Adobe Firefly AIアシスタント」を発表し、言葉で指示するだけでFirefly、Photoshop、Premiere、Lightroom、Express、Illustrator等を横断する複雑な多段階ワークフローを調整・実行できるようにした。あわせてFirefly動画・画像エディターを拡張し、スタジオ品質のサウンド、Precision Flow、AIマークアップ、Google・Runway・Kling等のパートナーモデル追加を発表した。",
+          "summary_en": "Announced Adobe Firefly AI Assistant with a proprietary creative AI agent that orchestrates multi-step workflows across Firefly, Photoshop, Premiere, Lightroom, Express and Illustrator from natural-language direction, plus expanded Firefly video/image editors, studio-quality sound, Precision Flow, AI Markup and more partner models from Google, Runway, Kling and others.",
+          "outlook": "単機能の生成から、アプリ横断のエージェント実行へ競争軸が移ることを示す。クリエイターの主導権を残す設計が受け入れられれば、Creative Cloudの解約防止と上位プラン移行につながるが、他社モデル併載による自社モデル価値の希薄化も論点になる。",
+          "outlook_en": "Competition is shifting from single-feature generation to cross-app agent execution. If human-in-control design resonates, it can reduce churn and drive upgrades, though hosting rival models may dilute proprietary-model value.",
+          "unique_approach": "自社モデルに閉じず30超のサードパーティモデルを取り込みつつ、ワークフロー調整と権利配慮でAdobeの価値を出す「モデル中立＋実行基盤」戦略が特徴的である。",
+          "unique_approach_en": "A model-neutral plus execution-platform strategy: hosting 30+ third-party models while Adobe provides workflow orchestration and rights care."
+        }
+      ],
+      "jobs": [
+        {
+          "title": "Enterprise Sales Account Manager - Creativity & Productivity (C&P)",
+          "title_en": "Enterprise Sales Account Manager - Creativity & Productivity (C&P)",
+          "location": "東京",
+          "salary": "未取得",
+          "requirements": "エンタープライズソフトウェア／SaaS／クラウド営業または戦略アカウントマネジメント7年以上（クロージング・クォータ保有経験が望ましい）、日本語流暢＋ビジネス英語（読み書き）、Creative Cloud・Document Cloud・Firefly等の拡販",
+          "requirements_en": "7+ years enterprise software/SaaS/cloud sales or strategic account management, preferably closing/quota-carrying; fluent Japanese and business English reading/writing; expanding Creative Cloud, Document Cloud and Firefly",
+          "url": "https://careers.adobe.com/us/en/job/R173823/Enterprise-Sales-Account-Manager-Creativity-Productivity-C-P"
+        },
+        {
+          "title": "Renewal Sales Specialist",
+          "title_en": "Renewal Sales Specialist",
+          "location": "東京",
+          "salary": "未取得",
+          "requirements": "B2B営業、アカウントマネジメント、カスタマーサクセス、契約更新等の顧客対応経験、優れた日本語ビジネスコミュニケーション、SMB顧客の更新機会管理と解約リスク対応、アップグレード・拡張機会の発掘",
+          "requirements_en": "Experience in B2B sales, account management, customer success or renewals; excellent Japanese business communication; managing SMB renewal opportunities, retention risk, upgrades and expansion",
+          "url": "https://careers.adobe.com/us/en/job/R174135/Renewal-Sales-Specialist"
+        },
+        {
+          "title": "Senior Partner Sales Manager",
+          "title_en": "Senior Partner Sales Manager",
+          "location": "東京",
+          "salary": "未取得",
+          "requirements": "クォータ保有のエンタープライズ営業またはチャネル営業3年以上、デジタルマーケティング／MarTech／デジタル体験等の営業・プリセールス5年以上、日本語流暢、コンサルティング・SI・デジタル代理店との戦略提携構築",
+          "requirements_en": "3+ years quota-bearing enterprise or channel sales; 5+ years sales/presales in digital marketing, MarTech or digital experience; fluent Japanese; building alliances with consultancies, SIers and digital agencies",
+          "url": "https://careers.adobe.com/us/en/job/R173552/Senior-Partner-Sales-Manager"
+        }
+      ],
+      "sources": [
+        "https://www.openwork.jp/a0910000000GVZe/compa/a0910000000FrjX/",
+        "https://www.weeklybcn.com/journal/keyperson/detail/20240902_205868.html",
+        "https://news.adobe.com/ja/news/downloads/pdfs/2026/09/20260910-acrobat-podcast-edit-pdf.pdf",
+        "https://news.adobe.com/ja/news/downloads/pdfs/2026/04/20260416-firefly-innovations.pdf",
+        "https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results.html",
+        "https://rewards.adobe.com/japan/",
+        "https://careers.adobe.com/us/en/job/R173823/Enterprise-Sales-Account-Manager-Creativity-Productivity-C-P",
+        "https://careers.adobe.com/us/en/job/R174135/Renewal-Sales-Specialist",
+        "https://careers.adobe.com/us/en/job/R173552/Senior-Partner-Sales-Manager",
+        "https://www.sec.gov/Archives/edgar/data/796343/000079634325000135/adbeex991q425.htm"
+      ]
+    },
+    {
+      "slug": "ntt-docomo",
+      "name": "NTTドコモ",
+      "name_en": "NTT DOCOMO",
+      "industry": "情報・通信業（移動体通信・スマートライフ・法人ICT）",
+      "industry_en": "Telecommunications / smart life / enterprise ICT",
+      "hq": "東京都千代田区永田町2-11-1 山王パークタワー",
+      "founded": "1991年8月14日設立（1992年7月1日営業開始）",
+      "employees": "単体9,876名、ドコモグループ53,780名（2026年3月31日）で5,000人以上を確認",
+      "capital": "949,680百万円（2026年3月31日）",
+      "representative": "代表取締役社長（CEO） 前田義晃",
+      "listing": "非上場（NTT完全子会社）",
+      "business": "NTTグループの総合ICT中核会社で、コンシューマ通信（携帯・光回線・端末）、スマートライフ（dカード・d払い等の金融、コンテンツ、マーケティング、あんしん系サポート）、法人事業（NTTドコモビジネス経由の通信・クラウド・システム開発・IoT）を担う。2025年度営業収益構成はコンシューマ通信3兆2,846億円、スマートライフ1兆4,327億円、法人2兆246億円（セグメント間取引含む）。代表サービスはahamo・eximo等の料金プラン、ドコモ光、dカード、d払い、住信SBIネット銀行連携の金融、docomo MEC、法人向けNaaS。強みは1億超の会員基盤、全国ネットワーク・販売網、金融との結合。弱みは料金競争と販促費増でコンシューマ通信利益が圧迫されること、ネットワーク品質投資の負担。競合はKDDI、ソフトバンク、楽天モバイル、金融ではPayPay・楽天グループ、法人ICTではNTTデータや大手SIer。顧客基盤は携帯契約だけでなくdアカウント会員として金融・コンテンツ・マーケティングへ横展開され、通信料金の競争で目減りする収益を、決済・銀行・広告・法人ソリューションで補う構造へ移行している。2026年7月には金融事業の再編とNTTドコモ・フィナンシャルグループ体制への移行が予定され、住信SBIネット銀行の連結化も含めて、通信会社から生活・金融プラットフォームへの性格が強まっている。法人ではモバイル回線の販売にとどまらず、クラウド、セキュリティ、IoT、データセンター、AIソリューションを束ねる提案が求められ、NTTデータやドコモソリューションズとの連携範囲が競争力を左右する。",
+      "business_en": "Core integrated-ICT company of the NTT Group: consumer communications (mobile, fiber, devices), smart life (d Card/d Payment finance, content, marketing, support) and enterprise business via NTT DOCOMO Business (connectivity, cloud, systems, IoT). FY2025 segment revenue: consumer communications ¥3,284.6B, smart life ¥1,432.7B, enterprise ¥2,024.6B (including intersegment). Key services include ahamo/eximo plans, Docomo Hikari, d Card, d Payment, banking-linked finance, docomo MEC and enterprise NaaS. Strengths: 100M+ member base, nationwide network/sales channels and finance integration. Weaknesses: price competition and promotion costs pressuring consumer profit, plus network quality investment. Competitors: KDDI, SoftBank, Rakuten Mobile; PayPay/Rakuten in finance; NTT DATA and major SIers in enterprise ICT.",
+      "financials": "ドコモグループ営業収益／営業利益は2023年度6兆1,400億円／1兆1,444億円、2024年度6兆2,131億円／1兆205億円、2025年度6兆4,581億円（+3.9％）／9,421億円（-7.7％）、当期利益6,602億円、EBITDA1兆7,431億円。2025年度はスマートライフ営業利益3,027億円（+29.6％、金融が牽引）、法人3,347億円（+6.0％）に対し、コンシューマ通信は販促・ネットワーク投資で3,046億円（-35.3％）。2026年度予想は営業収益6兆8,210億円、営業利益9,430億円。中期目標（2026年5月発表）は2030年度にスマートライフ・法人事業収益5兆円、EBITDA2兆円、ROIC11.4％（金融除く）で、データ基盤とAI、次世代エージェント「SyncMe」、AIネイティブインフラが軸になる。利益構造の転換が進む一方、コンシューマ通信の販促費とネットワーク品質投資が続けば、スマートライフ・法人の増益で相殺できるかが中期の焦点になる。",
+      "financials_en": "Docomo Group revenue/operating profit: FY2023 ¥6,140.0B/¥1,144.4B, FY2024 ¥6,213.1B/¥1,020.5B, FY2025 ¥6,458.1B (+3.9%)/¥942.1B (-7.7%), net income ¥660.2B, EBITDA ¥1,743.1B. In FY2025 smart-life operating profit rose 29.6% to ¥302.7B (finance-led) and enterprise rose 6.0% to ¥334.7B, while consumer communications fell 35.3% to ¥304.6B on promotions and network investment. FY2026 forecast: revenue ¥6,821.0B, operating profit ¥943.0B. Mid-term targets for FY2030: smart-life + enterprise revenue ¥5 trillion, EBITDA ¥2 trillion, ROIC 11.4% ex-finance, built on data, AI, the SyncMe agent and AI-native infrastructure.",
+      "avg_salary": "平均給与額は2025年度921.2万円（平均年齢39.3歳、平均勤続14.0年、サステナビリティレポート2026の人事データに基づく二次集計）。2023年度904.2万円→2024年度934.5万円→2025年度921.2万円と推移し、ドコモグループ全体は912.6万円。報酬は基本給＋残業代＋賞与年2回で、2023年4月導入の専門性軸グレード制度により専門性の獲得・発揮度で昇給・昇格する。名古屋拠点は東海支社（名古屋市東区東桜1-1-10 アーバンネット名古屋ビル）で、法人営業・エリア品質等の職種が想定される。住宅補助や社宅等の福利厚生を含めた実質待遇は、配属地と世帯状況で差が出るため条件提示時に確認したい。",
+      "overtime": "2025年度の平均年間所定外労働時間は296.5時間（月換算約24.7時間）、有給休暇取得率85.6％（人事データに基づく二次集計）。所定労働7時間30分（9:30〜18:00）、コアタイムなしのスーパーフレックス、リモートワークを基本とし国内居住地を問わないリモートスタンダード組織と、オフィスベース組織が併存する。自己都合離職率は2024年度1.84％と低く、平均勤続14年台で定着度が高い。ネットワーク障害対応・販売繁忙期・プロジェクト局面では残業が増えるため、配属組織の平均残業とリモート可否の確認が重要である。リモートスタンダード組織では国内居住地の自由度が高く、名古屋在住のまま東京組織で働ける可能性も職種次第である。",
+      "paid_leave": "有給休暇取得率は2025年度85.6％で、ライフプラン休暇を含めるとほぼ100％との説明もある。有給は入社時から付与され、完全週休2日制、年末年始、慶弔・育児・介護等の特別休暇がある。福利厚生は住宅補助費（要件あり）、交通費全額、リモートワーク手当200円×在宅日数（3時間以上）、社宅、各種研修・資格挑戦支援制度などが求人掲載に挙がる。年間休日日数の公式一律開示は未取得だが、休暇取得率と低離職率から、制度面の働きやすさは大手通信でも上位とみられる。育児・介護との両立支援も含め、長期就業を前提とした制度設計になっている点は外資系SaaSとの違いである。有給取得率の高さは組織文化の裏付けでもあり、面接ではチームの取得実績を具体的に聞くとよい。",
+      "hiring": "キャリア採用はインフラエンジニア（コアネットワーク、無線、インフラデザイン、資材調達）、法人営業・ソリューション、スマートライフ（金融・マーケティング・エンタメ）、新規事業等を公式採用サイトで職種別に募集し、応募はエージェントサイト経由が案内される。選考は適性試験＋面接2〜3回が求人掲載の目安。2025年度の中途採用者数は343名、ドコモグループ経験者採用率は31％。資格手当の金額は未取得だが、各種研修・資格挑戦支援制度があり、電気通信主任技術者、工事担任者、AWS認定、G検定等が求人で望ましい資格として挙がる。専門性グレード制度と社内公募・異動で、通信×金融×AIの横断キャリアが描きやすい。",
+      "hiring_en": "Mid-career hiring covers infrastructure engineers (core network, radio, infrastructure design, procurement), enterprise sales/solutions, smart life (finance, marketing, entertainment) and new businesses, listed by position on the official site with applications via agent sites. Selection is typically an aptitude test plus 2-3 interviews. FY2025 mid-career hires were 343; the group experienced-hire ratio was 31%. Certification allowance amounts were not found, but training and certification support exist; desirable credentials include telecom chief engineer, AWS certifications and G-test. The expertise-based grade system enables careers across telecom, finance and AI.",
+      "tech_stack": "技術基盤は5G/LTE無線・コアネットワーク（AWS上に構築した商用5Gコア、Agentic AIとGitOpsによる設計・構築自動化で構築期間約80％短縮）、IOWN APN、docomo MEC、NaaS、データ基盤とAIエージェント「SyncMe」、Physical AI連携基盤（パーソナルエージェントとロボットの連携・制御・配慮技術）。AI活用はネットワーク自動構築・運用、基地局のワークロードシフトとエネルギー管理の協調制御、推薦・予測モデル、法人向けAIソリューションとデータセンター提供まで広がる。NTT研究所・NTTデータ・ドコモソリューションズとの分担が大きく、社内では企画・設計・品質・プロジェクト推進の比重が高い職種も多い。",
+      "tech_stack_en": "Stack: 5G/LTE radio and core networks (commercial 5G core on AWS; Agentic AI + GitOps automation cutting build time by about 80%), IOWN APN, docomo MEC, NaaS, data platform and SyncMe AI agent, and a Physical AI platform linking personal agents with robots (connection, control and consideration technologies). AI use spans network build/operations automation, coordinated base-station workload shifting and energy management, recommendation/prediction models, enterprise AI solutions and data centers. Work is shared with NTT labs, NTT DATA and Docomo Solutions, so many roles emphasize planning, design, quality and project leadership.",
+      "interview_memo": "志望動機の切り口: (1)1億超の会員基盤と通信・金融・エンタメの接点データを活かすSyncMe型エージェントに、自分の専門性（ネットワーク／クラウド／データ／金融）をどう接続するか、(2)コンシューマ通信の利益圧迫を直視し、スマートライフ・法人成長でどう貢献するか、(3)東海支社など地域課題（製造業DX、防災、エネルギーマネジメント）への具体案。想定質問: なぜドコモか／KDDI・ソフトバンクとの違い／料金競争とARPU反転の見立て／ネットワーク品質とコストの両立／個人データ活用のプライバシー配慮。逆質問例: 配属組織のリモートスタンダード適用と平均残業、専門性グレードの評価基準、資格支援の範囲、東海支社配属の可能性と異動範囲、2030年目標に対する当該組織のKPI。",
+      "interview_memo_en": "Angles: connecting your expertise (network/cloud/data/finance) to SyncMe-style agents using the 100M+ member base and telecom/finance/entertainment touchpoints; facing consumer-profit pressure and contributing to smart-life/enterprise growth; concrete ideas for Tokai regional issues (manufacturing DX, disaster prevention, energy). Likely questions: Why Docomo? Differentiation vs KDDI/SoftBank? Price competition and ARPU recovery? Balancing network quality and cost? Privacy in personal-data use? Reverse questions: remote-standard applicability and average overtime in the team, expertise-grade evaluation, certification support scope, Tokai assignment/transfer range, and team KPIs toward FY2030 targets.",
+      "links": {
+        "corporate": "https://www.docomo.ne.jp/corporate/about/",
+        "recruit": "https://information.nttdocomo-fresh.jp/career/position/it/CND009-2026.html",
+        "ir": "https://www.docomo.ne.jp/corporate/ir/library/presentation",
+        "press": "https://www.docomo.ne.jp/info/news_release/2026/10/27_02.html"
+      },
+      "press_releases": [
+        {
+          "title": "AIとロボットが人と安全・快適に共存する世界へ、Physical AI連携基盤を開発",
+          "title_en": "DOCOMO Develops Physical AI Platform for Safe Human-Robot Coexistence",
+          "date": "2026-10-27",
+          "url": "https://www.docomo.ne.jp/info/news_release/2026/10/27_02.html",
+          "summary": "日常で使うAI（パーソナルエージェント）とさまざまなロボットをつなぎ、同じ空間で安全・快適に動作させる「Physical AI連携基盤」を開発した。連携技術、ロボットが行ってよい動作かを判断して停止させる制御技術、周囲状況に応じて動作を変える配慮技術の3つが特徴で、A2Aプロトコル接続に権限制御・動作履歴追跡・状況に応じた振る舞い生成を独自開発した。NTT R&D FORUM 2026でデモ展示された。",
+          "summary_en": "Developed a Physical AI platform connecting personal AI agents with various robots for safe, comfortable operation in shared spaces, featuring connection technology, control technology that judges and stops impermissible robot actions, and consideration technology adapting behavior to surroundings, with proprietary permission control, action-history tracking and context-aware behavior on A2A protocol. Demonstrated at NTT R&D FORUM 2026.",
+          "outlook": "通信会社の役割が回線提供から、エージェントと物理世界をつなぐ安全・権限・履歴管理の基盤へ広がる可能性を示す。ロボットメーカーや施設運営者との連携、事故責任・安全基準の整備が商用化の鍵になる。",
+          "outlook_en": "Suggests carriers expanding from connectivity to safety, permission and history infrastructure linking agents and the physical world. Partnerships with robot makers/facility operators and safety standards will be key to commercialization.",
+          "unique_approach": "ロボット単体の性能でなく、権限制御・動作履歴追跡・配慮行動という「共存のための統治」側を基盤化した点が、会員基盤と信頼を資産とするドコモらしい切り口である。",
+          "unique_approach_en": "Instead of robot performance alone, it platforms the governance of coexistence: permissions, action history and considerate behavior, fitting Docomo's member-base and trust assets."
+        },
+        {
+          "title": "国内で初めてAWS上に構築した5Gコアの商用サービス展開を開始するとともに、世界で初めてのAIを用いたコアネットワークの自動構築に成功",
+          "title_en": "First Commercial 5G Core on AWS in Japan and World-First AI-Automated Core Network Build",
+          "date": "2026-03-02",
+          "url": "https://www.docomo.ne.jp/info/news_release/2026/03/02_00.html",
+          "summary": "NECとAWS上に商用5Gコアネットワークを構築し2026年2月26日から国内初の商用サービスを開始、トラフィック急増時に容量を柔軟に拡大できるようにした。あわせてNTTドコモビジネス・ドコモソリューションズと、ハイブリッドクラウド環境でAgentic AIとGitOpsを用いた5Gコア設計・構築自動化に世界で初めて成功し、人為ミス防止と構築期間約80％短縮を実現した。今後は5Gコア運用の完全自動化を目指す。",
+          "summary_en": "Built a commercial 5G core on AWS with NEC, launching Japan's first such commercial service on Feb 26, 2026 for flexible capacity scaling, and with NTT DOCOMO Business/Solutions achieved world-first Agentic AI + GitOps automation of 5G core design/build in hybrid cloud, cutting build time by about 80% and preventing human error, aiming for fully automated operations.",
+          "outlook": "通信インフラのクラウド化・AI自動化は、設備投資と運用人員の構造を変え、法人向けAIネイティブインフラ販売の実績にもなる。AWS依存と障害時切り分け、国内ベンダーとの役割分担が継続論点になる。",
+          "outlook_en": "Cloud-native, AI-automated telecom infrastructure changes capex and operations staffing and becomes a reference for selling AI-native infrastructure to enterprises. AWS dependence, fault isolation and vendor roles remain issues.",
+          "unique_approach": "自社ネットワークの構築自動化をAgentic AIの実証場にし、構築期間80％短縮という定量成果まで示した点。MCPやAmazon Bedrock AgentCore等の最新基盤を取り込む速度も特徴的である。",
+          "unique_approach_en": "Uses its own network build as an Agentic AI proving ground with a quantified 80% build-time reduction, rapidly adopting MCP and Amazon Bedrock AgentCore."
+        }
+      ],
+      "jobs": [
+        {
+          "title": "インフラエンジニア（コアネットワークデザイン部 ネットワークAPI担当）",
+          "title_en": "Infrastructure Engineer (Core Network Design, Network API)",
+          "location": "東京・ドコモ品川ビル（リモートスタンダード）",
+          "salary": "未取得",
+          "requirements": "IT・通信・インフラ・システム開発プロジェクト通算2年以上、IPネットワークとソフトウェア開発の基礎知識で担当工程を独力遂行、会議ファシリテーション・関係者調整・文書作成経験。AWS認定、NW設計・構築スキルは歓迎",
+          "requirements_en": "2+ years in IT/telecom/infrastructure/system projects; independently executing work using IP network and software basics; facilitation, stakeholder coordination and documentation; AWS certifications and NW design/build skills preferred",
+          "url": "https://information.nttdocomo-fresh.jp/career/position/it/CND009-2026.html"
+        },
+        {
+          "title": "インフラエンジニア（インフラデザイン部 トランスポートデザイン室）",
+          "title_en": "Infrastructure Engineer (Infrastructure Design, Transport Design)",
+          "location": "東京・山王パークタワー（リモートスタンダード）",
+          "salary": "未取得",
+          "requirements": "所外（線路）設備の設計・構築・保守いずれか3年以上、またはプロジェクトマネジメント経験。電気通信主任技術者（線路）、電気通信工事施工管理技士、工事担任者等、TOEIC650以上は望ましい",
+          "requirements_en": "3+ years in outside-plant (line) facility design/build/maintenance, or project management experience; telecom chief engineer (line), construction management or工事担任者 credentials and TOEIC 650+ preferred",
+          "url": "https://information.nttdocomo-fresh.jp/career/position/it/IDB004-2026.html"
+        },
+        {
+          "title": "新規開拓セールス（エンターテイメントプラットフォーム部 ベニュービジネス担当）",
+          "title_en": "New Business Sales (Entertainment Platform, Venue Business)",
+          "location": "東京・山王パークタワー（静岡出向可能性あり）",
+          "salary": "未取得",
+          "requirements": "音楽興行・プロモーター・施設管理で大規模（1万人以上）興行経験、商業・エンタメ施設の運営・開発PM経験、スポーツ・音楽・広告での施設運営・バリューアップ経験、PFI提案・受託後運営経験のいずれか目安3年以上",
+          "requirements_en": "About 3+ years in large-scale (10,000+) music/event promotion or venue management, commercial/entertainment facility operations or development PM, sports/music/advertising venue value-up, or PFI proposal/operations",
+          "url": "https://information.nttdocomo-fresh.jp/career/position/sales/EPB004-2026.html"
+        }
+      ],
+      "sources": [
+        "https://www.docomo.ne.jp/corporate/about/",
+        "https://www.docomo.ne.jp/corporate/about/branch/",
+        "https://www.docomo.ne.jp/corporate/ir/binary/pdf/library/finance/highlight/highlight.pdf?ver=1779152231",
+        "https://www.docomo.ne.jp/corporate/philosophy_vision/strategy",
+        "https://www.docomo.ne.jp/info/news_release/2026/10/27_02.html",
+        "https://www.docomo.ne.jp/info/news_release/2026/03/02_00.html",
+        "https://information.nttdocomo-fresh.jp/career/position/it/CND009-2026.html",
+        "https://information.nttdocomo-fresh.jp/career/position/it/IDB004-2026.html",
+        "https://information.nttdocomo-fresh.jp/career/position/sales/EPB004-2026.html",
+        "https://offers.jp/media/articles/docomo-salary"
+      ]
+    }
+  ],
+  "viz": {
+    "salesforce-japan": {
+      "photoLabel": "日本生命丸の内ガーデンタワー（Salesforce Tower）",
+      "photoLabel_en": "Nihon Seimei Marunouchi Garden Tower (Salesforce Tower)",
+      "nagoya": true,
+      "nagoyaNote": "名古屋ルーセントタワー40F",
+      "nagoyaNote_en": "Nagoya Lucent Tower 40F",
+      "salary": 1187,
+      "overtime": 33.7,
+      "paidLeave": 65.8,
+      "employees": 83334,
+      "employeesLabel": "グローバル83,334名（日本約3,500名）",
+      "employeesLabel_en": "83,334 global (~3,500 Japan)",
+      "revenue": {
+        "unit": "億ドル",
+        "unit_en": "US$100M",
+        "labels": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "labels_en": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "values": [
+          348.6,
+          378.9,
+          415.3
+        ]
+      },
+      "profit": {
+        "unit": "億ドル",
+        "unit_en": "US$100M",
+        "labels": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "labels_en": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "values": [
+          50.1,
+          72.1,
+          83.3
+        ]
+      },
+      "segments": [
+        [
+          "Service",
+          23.6
+        ],
+        [
+          "Sales",
+          21.7
+        ],
+        [
+          "Platform・Slack他",
+          21.4
+        ],
+        [
+          "連携・分析",
+          15.0
+        ],
+        [
+          "マーケティング・コマース",
+          13.1
+        ],
+        [
+          "専門サービス他",
+          5.1
+        ]
+      ],
+      "segments_en": [
+        [
+          "Service",
+          23.6
+        ],
+        [
+          "Sales",
+          21.7
+        ],
+        [
+          "Platform/Slack/Other",
+          21.4
+        ],
+        [
+          "Integration/Analytics",
+          15.0
+        ],
+        [
+          "Marketing/Commerce",
+          13.1
+        ],
+        [
+          "Professional services",
+          5.1
+        ]
+      ],
+      "highlights": [
+        "Agentforce ARR15億ドル超、AI・データARR約39億ドル",
+        "平均年収約1,187万円（二次集計）・残業33.7時間",
+        "名古屋ルーセントタワーに拠点あり"
+      ],
+      "highlights_en": [
+        "Agentforce ARR over $1.5B; AI/data ARR ~$3.9B",
+        "~¥11.87M avg salary (secondary data), 33.7h overtime",
+        "Nagoya office in Lucent Tower"
+      ]
+    },
+    "adobe": {
+      "photoLabel": "ゲートシティ大崎イーストタワー（日本法人）",
+      "photoLabel_en": "Gate City Osaki East Tower (Japan HQ)",
+      "nagoya": false,
+      "nagoyaNote": "名古屋拠点は確認できず",
+      "nagoyaNote_en": "No Nagoya office confirmed",
+      "salary": 1438,
+      "overtime": 26.1,
+      "paidLeave": 67.1,
+      "employees": 31360,
+      "employeesLabel": "グローバル31,360名（日本約550名）",
+      "employeesLabel_en": "31,360 global (~550 Japan)",
+      "revenue": {
+        "unit": "億ドル",
+        "unit_en": "US$100M",
+        "labels": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "labels_en": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "values": [
+          215.1,
+          237.7,
+          266.4
+        ]
+      },
+      "profit": {
+        "unit": "億ドル",
+        "unit_en": "US$100M",
+        "labels": [
+          "FY2024",
+          "FY2025"
+        ],
+        "labels_en": [
+          "FY2024",
+          "FY2025"
+        ],
+        "values": [
+          67.4,
+          87.1
+        ]
+      },
+      "segments": [
+        [
+          "Digital Media",
+          74.3
+        ],
+        [
+          "Digital Experience",
+          24.7
+        ],
+        [
+          "Publishing・広告",
+          1.1
+        ]
+      ],
+      "segments_en": [
+        [
+          "Digital Media",
+          74.3
+        ],
+        [
+          "Digital Experience",
+          24.7
+        ],
+        [
+          "Publishing/Advertising",
+          1.1
+        ]
+      ],
+      "highlights": [
+        "営業利益率36.6％（FY2025）の高収益SaaS",
+        "平均年収約1,438万円（二次集計・小サンプル）",
+        "FY2027はARR成長約3％へ鈍化見通し"
+      ],
+      "highlights_en": [
+        "36.6% operating margin in FY2025",
+        "~¥14.38M avg salary (secondary, small sample)",
+        "FY2027 ARR growth seen slowing to ~3%"
+      ]
+    },
+    "ntt-docomo": {
+      "photoLabel": "山王パークタワー（本社）",
+      "photoLabel_en": "Sanno Park Tower (HQ)",
+      "nagoya": true,
+      "nagoyaNote": "東海支社・アーバンネット名古屋ビル",
+      "nagoyaNote_en": "Tokai branch, Urbannet Nagoya Building",
+      "salary": 921,
+      "overtime": 24.7,
+      "paidLeave": 85.6,
+      "employees": 53780,
+      "employeesLabel": "グループ53,780名（単体9,876名）",
+      "employeesLabel_en": "53,780 group (9,876 standalone)",
+      "revenue": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年度",
+          "2024年度",
+          "2025年度"
+        ],
+        "labels_en": [
+          "FY2023",
+          "FY2024",
+          "FY2025"
+        ],
+        "values": [
+          61400,
+          62131,
+          64581
+        ]
+      },
+      "profit": {
+        "unit": "億円",
+        "unit_en": "¥100M",
+        "labels": [
+          "2023年度",
+          "2024年度",
+          "2025年度"
+        ],
+        "labels_en": [
+          "FY2023",
+          "FY2024",
+          "FY2025"
+        ],
+        "values": [
+          11444,
+          10205,
+          9421
+        ]
+      },
+      "segments": [
+        [
+          "コンシューマ通信",
+          32846
+        ],
+        [
+          "法人",
+          20246
+        ],
+        [
+          "スマートライフ",
+          14327
+        ]
+      ],
+      "segments_en": [
+        [
+          "Consumer communications",
+          32846
+        ],
+        [
+          "Enterprise",
+          20246
+        ],
+        [
+          "Smart life",
+          14327
+        ]
+      ],
+      "highlights": [
+        "平均年収921万円・有給取得率85.6％",
+        "スマートライフ営業利益+29.6％、金融が牽引",
+        "2030年度 EBITDA2兆円目標、SyncMeが軸"
+      ],
+      "highlights_en": [
+        "¥9.21M avg salary, 85.6% paid-leave usage",
+        "Smart-life operating profit +29.6%, finance-led",
+        "FY2030 EBITDA ¥2T target, centered on SyncMe"
+      ]
+    }
+  }
+}
