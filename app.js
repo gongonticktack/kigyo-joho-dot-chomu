@@ -6,14 +6,14 @@ const I18N={
   business:"事業内容",press:"プレスリリース一覧",jobs:"求人一覧",hiring:"採用情報",workstyle:"働き方指標",avgSalary:"平均年収",overtime:"残業",paidLeave:"有給",
   tech:"技術スタック・開発環境",memo:"面接対策メモ",links:"公式リンク集",corporate:"コーポレート",recruit:"採用",ir:"IR",pressLink:"プレスリリース",
   sortSales:"売上順",sortName:"名前順",sortIndustry:"業界順",sortEmployees:"従業員数順",noData:"データがありません",source:"出典",
-  psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る",revenue:"売上推移",profit:"営業利益推移",segments:"事業構成",highlights:"ポイント",kantoYes:"関東拠点あり",kantoNo:"関東拠点なし",detail:"詳しく読む",compareSalary:"平均年収 万円",compareOvertime:"月平均残業 時間",compareEmployees:"従業員数 人",compareNote:"年収・残業は公式値と二次集計が混在。詳細は各社ページ参照。",manYen:"万円",hours:"時間",jobSalary:"年収",jobReq:"必要条件",formal:"正式名称",salaryRef:"30代同職務の公開集計",salaryOfficial:"公式求人の年収"},
+  psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る",revenue:"売上推移",profit:"営業利益推移",segments:"事業構成",highlights:"ポイント",kantoYes:"関東拠点あり",kantoNo:"関東拠点なし",detail:"詳しく読む",compareSalary:"平均年収 万円",compareOvertime:"月平均残業 時間",compareEmployees:"従業員数 人",compareNote:"詳細は各社ページ参照。",manYen:"万円",hours:"時間",jobSalary:"年収",jobReq:"必要条件",formal:"正式名称",salaryRef:"30代同職務の公開集計",salaryOfficial:"公式求人の年収"},
  en:{sort:"Sort",addCompany:"Add company",edit:"Edit",search:"Search companies",notObtained:"Not obtained",
   tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",compare:"Compare 43",links:"Official links"},
   overview:"Company profile",financials:"Financial summary",hq:"Headquarters",founded:"Founded",employees:"Employees",capital:"Capital",representative:"Representative",listing:"Listing",industry:"Industry",
   business:"Business",press:"Press releases",jobs:"Job listings",hiring:"Hiring",workstyle:"Work-style indicators",avgSalary:"Average salary",overtime:"Overtime",paidLeave:"Paid leave",
   tech:"Tech stack / development environment",memo:"Interview preparation memo",links:"Official links",corporate:"Corporate",recruit:"Recruiting",ir:"IR",pressLink:"Press releases",
   sortSales:"By revenue",sortName:"By name",sortIndustry:"By industry",sortEmployees:"By employees",noData:"No data",source:"Source",
-  psSummary:"Summary",psOutlook:"Outlook",psUnique:"Unique approach",psSource:"View official page",revenue:"Revenue trend",profit:"Operating profit trend",segments:"Business mix",highlights:"Key points",kantoYes:"Kanto office",kantoNo:"No Kanto office",detail:"Read details",compareSalary:"Avg salary (¥10k)",compareOvertime:"Overtime (h/month)",compareEmployees:"Employees",compareNote:"Salary/overtime mix official and secondary data. See each company page.",manYen:"×¥10k",hours:"h",jobSalary:"Salary",jobReq:"Requirements",formal:"Formal name",salaryRef:"Public data, same role in 30s",salaryOfficial:"Official listing salary"}
+  psSummary:"Summary",psOutlook:"Outlook",psUnique:"Unique approach",psSource:"View official page",revenue:"Revenue trend",profit:"Operating profit trend",segments:"Business mix",highlights:"Key points",kantoYes:"Kanto office",kantoNo:"No Kanto office",detail:"Read details",compareSalary:"Avg salary (¥10k)",compareOvertime:"Overtime (h/month)",compareEmployees:"Employees",compareNote:"See each company page.",manYen:"×¥10k",hours:"h",jobSalary:"Salary",jobReq:"Requirements",formal:"Formal name",salaryRef:"Public data, same role in 30s",salaryOfficial:"Official listing salary"}
 };
 const t=()=>I18N[lang];
 const loc=(o,f)=>lang==="en"&&o[f+"_en"]?o[f+"_en"]:(o[f]||"");
@@ -31,7 +31,7 @@ function sourceLabel(u,i){
   else if(/\/ir\/|investor|financial|securities|10-k|annual/.test(x))label=lang==="en"?"IR material":"IR資料";
   else if(/press|news|release/.test(x))label=lang==="en"?"Press release":"プレスリリース";
   else if(/\.pdf/.test(x))label=lang==="en"?"Official document":"公式資料";
-  else if(/openwork|en-hyouban|vorkers|doda|rikunabi|mynavi|levtech|jac-recruitment|offers\.jp|axxis/.test(x))label=lang==="en"?"Secondary source":"二次集計・参考記事";
+  else if(/openwork|en-hyouban|vorkers|doda|rikunabi|mynavi|levtech|jac-recruitment|offers\.jp|axxis/.test(x))label=lang==="en"?"Reference article":"参考記事";
   return label+" "+(i+1);
 }
 let companies=(window.FALLBACK_COMPANIES||[]).slice();
