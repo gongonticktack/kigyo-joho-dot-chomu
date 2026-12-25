@@ -57,6 +57,7 @@ function sorted(){
   if(mode==="sales")list.sort((a,b)=>salesYen(b)-salesYen(a));
   else if(mode==="industry")list.sort((a,b)=>(a.industry||"").localeCompare(b.industry||"","ja"));
   else if(mode==="employees")list.sort((a,b)=>num(b.employees)-num(a.employees));
+  else if(mode==="salary")list.sort((a,b)=>((window.VIZ||{})[b.slug]?.salary??-1)-((window.VIZ||{})[a.slug]?.salary??-1));
   else list.sort((a,b)=>(a.name||"").localeCompare(b.name||"","ja"));
   return list;
 }
