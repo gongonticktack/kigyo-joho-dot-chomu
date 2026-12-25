@@ -1,0 +1,78 @@
+{
+  "amazon": {
+    "business": "アマゾンジャパン合同会社（2000年7月設立、本社・東京都目黒区下目黒1-8-1）はAmazon.co.jpのEC（直販＋マーケットプレイス）、Prime会員、Prime Video等のデジタルコンテンツ、Echo等のデバイス、広告、物流（全国25超のFC・51超のDS）を担う。クラウドは別法人のAWSジャパンが担う点に注意。グローバル構成（2024年）では北米60.7%・海外22.4%・AWS16.9%で、品目別はオンラインストア、サードパーティ販売手数料、AWS、広告、サブスクリプションが柱。強みは品揃え・Prime・物流速度・データ活用とAWSの利益創出力、弱みは小売の薄利、国内では楽天のポイント経済圏・Yahoo!ショッピング等との競争、労働・独禁法等の規制リスク。競合の楽天が金融・通信含む経済圏型なのに対しAmazonは物流と会員制で囲い込む。最近は生成AI（Bedrock、Anthropic出資）、2025年1月からの原則出社回帰、物流自動化が話題。出典: https://www.jac-recruitment.jp/search/NJB2123330/ https://www.amazon.jobs/jp/jobs/10617555/ https://maseconomics.com/amazons-economics/",
+    "business_en": "Amazon Japan G.K. (est. 2000, Meguro, Tokyo) runs Amazon.co.jp e-commerce, Prime, digital content, devices, advertising and logistics (25+ FCs, 51+ delivery stations); AWS Japan is a separate entity. Globally AWS is ~17% of sales but ~58% of operating profit. Strengths: selection, Prime, delivery speed; weaknesses: thin retail margins and regulation.",
+    "financials": "日本法人単体の営業利益は未取得（非上場・合同会社）。売上高は2022年3.20兆円→2023年3.67兆円→2024年4.14兆円とされる。グローバルAmazon.com, Inc.は2023年売上5,748億ドル・営業利益369億ドル→2024年6,380億ドル・686億ドル→2025年7,169億ドル・800億ドル。2024年セグメント営業利益は北米250億ドル、海外38億ドル、AWS398億ドル（営業利益率37%）でAWSが利益の58%。中期計画の数値目標は未取得で、生成AI・データセンターへの巨額CapExと物流効率化が投資の軸。出典: https://syukatsu-kaigi.jp/companies/116149 https://last10k.com/sec-filings/amzn/0001018724-25-000004.htm https://beancount.io/blog/2026/07/13/amazon-fy2025-earnings-analysis",
+    "financials_en": "Japan entity sales ~JPY 3.20tn (2022) to 4.14tn (2024); operating profit undisclosed. Global Amazon: sales $574.8bn (2023), $638.0bn (2024), $716.9bn (2025); operating income $36.9bn, $68.6bn, $80.0bn. AWS supplied 58% of 2024 operating profit at a 37% margin.",
+    "avg_salary": "公式の平均年収は未取得。OpenWork集計では平均約905〜913万円、エンジニア・SE職約931〜940万円（投稿1,182〜1,233件）。別集計では平均約728万円、ITエンジニア752万円と幅があり、職種・ジョブレベル（L1〜L12）・RSU（株式報酬）・サイニングボーナスで大きく変わる。基本給＋RSU中心で賞与は小さめという構造が一般的とされる。離職率は未取得。勤務地は東京本社が中心で、名古屋市内は笠寺のデリバリーステーション、愛知県東海市の物流拠点などオペレーション職が主で、エンジニア・本社機能の名古屋拠点は未取得（確認できず）。出典: https://www.openwork.jp/a0910000000GWbg/compa/a0C1000000bqPDj/ https://www.movin.co.jp/it/company/company09/amazon/salary.html https://www.amazon.jobs/jp/jobs/10617555/",
+    "overtime": "OpenWork集計の月平均残業は約22.1〜22.2時間、別集計25.2時間。成果重視で長時間労働自体は評価されにくい一方、繁忙期・物流部門・障害対応では増える。2025年1月から原則出社（週5日）へ回帰し、リモートは例外扱いが基本。フレックス・副業の公式条件は未取得のため募集要項で要確認。出典: https://www.openwork.jp/a0910000000GWbg/compa/a0C30000002xHnw/ https://www.movin.co.jp/it/company/company09/amazon/salary.html",
+    "paid_leave": "OpenWork集計の有給消化率は76.8%。年次有給に加え傷病・家族看護のパーソナル休暇、産休・育休・介護休暇、健康診断・24時間カウンセリング等の福利厚生があるとされる。年間休日120日・有給最大14日という二次情報もあるが公式確認は未取得で雇用形態・職種により異なる。出典: https://www.openwork.jp/a0910000000GWbg/compa/a0C1000000bqPDj/ https://www.movin.co.jp/it/company/company09/amazon/salary.html",
+    "hiring": "中途が採用の大半を占める即戦力型。職種はSDE（ソフトウェア開発）、ソリューションアーキテクト（AWS）、プロダクトマネージャー、オペレーション、物流設備保全、営業など幅広い。人数感の公式開示は未取得。選考は書類→電話/ビデオ面談1〜2回→職種別アセスメント→インタビューループ（面接官2〜7名、Bar Raiser参加）→結果連絡で、期間は未取得。求める人物像は16のLeadership Principlesを体現し定量成果で語れる人。資格手当・報奨金の公式情報は未取得。研修は入社時研修、社内異動・学習支援等があるとされるが詳細は未取得。出典: https://corp-research.jp/articles/4835 https://www.movin.co.jp/it/company/company09/amazon/salary.html",
+    "hiring_en": "Mid-career hiring dominates: SDEs, solution architects, PMs, operations. Process: screening, phone/video interviews, assessment, interview loop with a Bar Raiser, judged on the 16 Leadership Principles with STAR stories.",
+    "tech_stack": "AWSはEC2/S3等の基盤、Amazon Bedrock（Claude・Nova等の基盤モデルAPI）、SageMaker、独自AIチップTrainium/Inferentia、Gravitonが柱。EC側は推薦・検索・需要予測・物流ロボティクス・配送最適化に機械学習を全面活用。AWSは2023〜2027年に日本へ2兆2,600億円を投資し東京・大阪リージョンを増強、生成AI実用化推進プログラムに270社超が参加。特許件数・R&D投資額の日本法人分は未取得。AI活用例はBedrockによる顧客の生成AI導入、Alexa、倉庫自動化。出典: https://sellwell.jp/column/data-center-construction-industry-2026/ https://xtech.nikkei.com/atcl/nxt/column/18/00001/11395/?i_cid=nbpnxt_ranking_com_allp_c_05 https://research.alteil.net/company/aws-japan/growth-strategy/",
+    "tech_stack_en": "AWS stack: EC2/S3, Bedrock foundation-model APIs, SageMaker, Trainium/Inferentia AI chips, Graviton. ML drives recommendations, forecasting and warehouse robotics. AWS is investing JPY 2.26tn in Japan (2023-2027).",
+    "interview_memo": "志望動機の切り口: (1)Customer Obsessionを体現した顧客起点の改善経験、(2)大規模システム・物流・AIを当事者として動かしたい、(3)Dive Deepで数値から原因を掘る仕事の進め方。想定質問はLP×STAR形式で『最大の失敗』『意見が対立した時』『期限が厳しい中で結果を出した経験』等、各LPに定量結果付きエピソードを2つ用意。逆質問例: チームのKPIと直近の課題、Bar Raiserが見る水準、入社後90日の期待、生成AI投資がチームに与える変化。押さえるニュース: 原則出社回帰、Bedrock/Anthropic投資、日本2.26兆円投資、AWS利益率。出典: https://corp-research.jp/articles/4835 https://gci-inc.co.jp/candidate/column/amazon%e8%bb%a2%e8%81%b7-%e3%83%ab%e3%83%bc%e3%83%97%e9%9d%a5%e6%8e%a5-%e3%81%a8%e3%81%af%e4%bd%95%e3%81%8b%ef%bc%9folp%e8%b3%aa%e5%95%8f30%e9%81%b8%e3%81%a8star%e6%9c%80%e9%80%9f/",
+    "interview_memo_en": "Prepare STAR stories mapped to the 16 Leadership Principles with quantified results. Angles: customer obsession, ownership at scale, dive-deep problem solving. Ask about team KPIs, 90-day expectations and GenAI investment impact.",
+    "sources": [
+      "https://www.jac-recruitment.jp/search/NJB2123330/",
+      "https://syukatsu-kaigi.jp/companies/116149",
+      "https://last10k.com/sec-filings/amzn/0001018724-25-000004.htm",
+      "https://www.openwork.jp/a0910000000GWbg/compa/a0C1000000bqPDj/",
+      "https://www.movin.co.jp/it/company/company09/amazon/salary.html",
+      "https://www.amazon.jobs/jp/jobs/10617555/",
+      "https://corp-research.jp/articles/4835",
+      "https://sellwell.jp/column/data-center-construction-industry-2026/",
+      "https://maseconomics.com/amazons-economics/"
+    ]
+  },
+  "deloitte": {
+    "business": "デロイト トーマツ グループは総人員約22,000名（2025年5月末）・国内30都市超の日本最大級プロフェッショナルグループ。事業は監査・保証、コンサルテイティブ（ストラテジー・リスク・トランザクション／テクノロジー・トランスフォーメーション）、税務・法務の3領域で、2025年12月1日にコンサルティング・ファイナンシャルアドバイザリー・リスクアドバイザリー各社が合同会社デロイト トーマツへ統合された。主要顧客は多国籍企業・主要日本企業・行政。強みはBig4最大規模と監査の信頼基盤＋コンサル一体のMDM（Multi-Disciplinary Model）、弱みは組織が大きく専門の深さが法人・ユニットでばらつく点、独立系戦略ファーム比のブランド。競合PwC・EY・KPMGとの違いは規模とテクノロジー・エンジニアリングの厚み。出典: https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/organizational-structure.html https://www.movin.co.jp/gyoukai/firmlist/general/dtc/reputation.html",
+    "business_en": "Deloitte Tohmatsu Group: ~22,000 people, Japan's largest professional-services group across audit & assurance, consultative (strategy/risk/transaction and technology transformation), and tax/legal. In Dec 2025 its consulting/advisory firms merged into Deloitte Tohmatsu LLC.",
+    "financials": "グループ総業務収入はFY24（2023年6月〜2024年5月）3,627億5百万円（前年比約8%増）→FY25 3,907億91百万円（約8%増）→FY26 4,196億62百万円（約7%増）。FY25内訳は監査法人約1,297億円（約9%減、組織再編の影響）、コンサルティング・アドバイザリー等2,324億74百万円（20%増）、税理士法人等285億29百万円（8%増）。営業利益はパートナー出資型のため未取得（非開示）。中期計画の数値目標は未取得で、インダストリー・セクター制導入とグローバル連携強化が方針。グローバルDeloitteは2025年705億ドル・約47万人。出典: https://www.deloitte.com/content/dam/assets-zone1/jp/ja/docs/about/2025/dt-group-impact-report-2025.pdf https://www.deloitte.com/jp/ja/about/governance/impact-report.html https://en.wikipedia.org/wiki/Deloitte",
+    "financials_en": "Group revenue JPY 362.7bn (FY24), 390.8bn (FY25, +8%), 419.7bn (FY26, +7%). FY25: audit ~129.7bn, consulting/advisory 232.5bn (+20%), tax/legal 28.5bn. Operating profit is not disclosed (partner-owned).",
+    "avg_salary": "公式平均年収は未取得。OpenWork集計では合同会社デロイト トーマツ（旧コンサルティング）平均約944万円、有限責任監査法人トーマツ約786万円、税理士法人約787万円。求人例ではエンジニア系800万〜2,000万円、名古屋の税務マネジャー想定1,038万円〜など職位で幅が大きい。離職率は未取得。名古屋拠点あり: 名古屋事務所は名駅1-1-1 JPタワー名古屋37F等で、拠点は東京・札幌・名古屋・大阪・福岡など15拠点とされるが名古屋の人員規模は未取得。出典: https://www.openwork.jp/a0910000000G7bd/compa/a0910000000G8f2/ https://megasearch.openwork.jp/job/ea0b42db785c53c4 https://techoffer.jp/rikeishukatsu/corporate-research-deloitte-tohmatsu/",
+    "overtime": "OpenWork集計の月平均残業は合同会社デロイト トーマツ48.1時間、監査法人トーマツ39.6時間。一方で公式系の月平均24.3時間という数字もあり法人・部門差が大きい。フレックスタイム（コアタイム無の例）、在宅勤務相談可の求人が多い。副業可否の公式情報は未取得。出典: https://www.openwork.jp/a0910000000G7bd/compa/a0910000000G8f2/ https://megasearch.openwork.jp/job/7e8d38310ad71760",
+    "paid_leave": "OpenWork集計の有給消化率は合同会社64.6%、監査法人71.5%。求人例では有給初年度15日・最大25日、年間休日124日、受験有給最大5日、消化率98%と記載する法人もある。福利厚生の詳細は法人により異なる。出典: https://www.openwork.jp/a0910000000G7bd/compa/a0910000000G8f2/ https://megasearch.openwork.jp/job/7e8d38310ad71760",
+    "hiring": "中途はAI&Data、Engineering（クラウド・SaaS・生成AI）、戦略、リスク、税務、監査など幅広く、5名以上採用の求人も多い。人数感の公式開示は未取得（新卒/中途採用人数はImpact Report掲載指標）。選考は一般に書類→面接複数回（ケース面接含む場合あり）→オファーで、期間は未取得。求める人物像は専門性＋クライアント課題を構想から実装まで担える人、エンジニア経験者も歓迎。資格手当・報奨金の公式情報は未取得。研修はコンサル未経験者向け教育体制、グローバル研修等がうたわれる。出典: https://www.bizreach.jp/job-feed/public-advertising/ixrawq3/ https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016356854/ https://www.deloitte.com/jp/ja/about/governance/impact-report.html",
+    "hiring_en": "Broad mid-career hiring in AI & Data, Engineering, strategy, risk, tax and audit. Engineers welcome. Process typically document screening and multiple interviews, sometimes case interviews.",
+    "tech_stack": "注力は生成AI・AIエージェント、クラウド（AWS/Azure/GCP/OCI）、SaaS（Salesforce、Zuora等）、データ基盤、サイバー。AI&DataユニットがAI戦略・CoE構築からPoC・本格開発・運用までEnd-to-End支援し、Engineeringユニットがシステム構想〜実装・運用を担う。サブスクビジネスプラットフォーム（Zuora）や生成AIソリューション導入が代表事例。人材育成投資額等の数値はImpact Reportに掲載されるが本調査では未取得。特許・R&D投資は未取得。出典: https://www.bizreach.jp/job-feed/public-advertising/ixrawq3/ https://www.movin.co.jp/it/recruit/jobdetailITCONSUL.php?id=ITCONSUL-2737",
+    "tech_stack_en": "Focus: GenAI/AI agents, cloud (AWS/Azure/GCP/OCI), SaaS (Salesforce, Zuora), data platforms, cyber. AI & Data unit covers strategy to implementation; Engineering unit builds and runs systems.",
+    "interview_memo": "志望動機の切り口: (1)Big4最大規模で監査・税務・法務と連携した変革支援、(2)AI&Data/Engineeringで構想から実装まで担いたい、(3)名古屋・東海の製造業クライアント支援。想定質問: なぜコンサルか、専門性の深掘り、ケース（売上向上・新規事業）、プロジェクトの困難と対処、クライアント折衝経験。逆質問例: ユニットの案件ポートフォリオ、2025年12月統合後の組織運営、評価・昇進基準、名古屋拠点の案件比率。押さえるニュース: 合同会社デロイト トーマツ統合、FY25業務収入3,907億円、生成AI浸透支援。出典: https://www.movin.co.jp/gyoukai/firmlist/general/dtc/reputation.html https://www.bizreach.jp/job-feed/public-advertising/ixrawq3/",
+    "interview_memo_en": "Angles: largest Big Four scale, end-to-end AI/engineering, Tokai manufacturing clients. Expect motivation, expertise deep-dives and case questions. Ask about the Dec 2025 merger, portfolio and promotion criteria.",
+    "sources": [
+      "https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/organizational-structure.html",
+      "https://www.deloitte.com/content/dam/assets-zone1/jp/ja/docs/about/2025/dt-group-impact-report-2025.pdf",
+      "https://www.deloitte.com/jp/ja/about/governance/impact-report.html",
+      "https://www.openwork.jp/a0910000000G7bd/compa/a0910000000G8f2/",
+      "https://megasearch.openwork.jp/job/ea0b42db785c53c4",
+      "https://www.bizreach.jp/job-feed/public-advertising/ixrawq3/",
+      "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016356854/",
+      "https://www.movin.co.jp/gyoukai/firmlist/general/dtc/reputation.html"
+    ]
+  },
+  "pwc": {
+    "business": "PwC Japanグループは監査・ブローダーアシュアランス、コンサルティング（Strategy&含む）、ディールアドバイザリー、税務、法務の各法人が連携するグループで、総人員約13,500人（2025年6月末）。経営目標はTrust and Transformation（信頼と変革）、2025年4月にグローバルで14年ぶりのブランド刷新。主要顧客は大企業・金融・自動車・行政等。強みは監査の信頼基盤と戦略〜実行の一体支援、グローバルネットワーク（136カ国超・36.4万人）。弱みはデロイト比の国内規模、法人ごとの壁。競合との違いはStrategy&の戦略機能とTrust領域の打ち出し。2026年7月にPwCアドバイザリー名古屋オフィス開設が発表された。出典: https://www.pwc.com/jp/en/press-room/2025/annual-review2511.html https://www.pwc.com/jp/ja/press-room/2026/deal-advisory-nagoya.html https://careerinsight.jp/company/pwc-japan",
+    "business_en": "PwC Japan Group (~13,500 people) spans audit/assurance, consulting incl. Strategy&, deals, tax and legal under 'Trust and Transformation'. Strength: trust foundation plus strategy-to-execution; smaller in Japan than Deloitte.",
+    "financials": "業務収益（グループ単純合計）は2023年度2,506億円→2024年度2,642億円（5.0%増）→2025年度3,086億円（16.8%増、過去最高）。人員は約11,500人→約12,700人→約13,500人と純増が続く。セグメント別収益・営業利益は未取得（パートナー型で非開示）。中期計画の数値目標は未取得。グローバルPwCは2025年度569億ドル（2.9%増）。出典: https://www.pwc.com/jp/en/press-room/2025/annual-review2511.html https://www.pwc.com/jp/ja/press-room/2024/annual-review2411.html https://mbb-tenshoku.com/pwc-consulting-guide/",
+    "financials_en": "Revenue JPY 250.6bn (FY23), 264.2bn (FY24, +5%), 308.6bn (FY25, +16.8%, record). Headcount ~13,500. Segment profit not disclosed. Global PwC FY25 revenue $56.9bn.",
+    "avg_salary": "公式平均年収は未取得。OpenWork集計ではPwCコンサルティング合同会社平均約1,020万円（投稿948件）でBig4コンサルでも高水準。職位・法人で幅が大きい。離職率は未取得。名古屋拠点あり: 監査法人・コンサルティング・アドバイザリー・税理士法人がいずれも名駅1-1-4 JRセントラルタワーズ38Fに名古屋事務所を置き、自動車セクターが中核。名古屋の人員規模は未取得。出典: https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/ https://www.pwc.com/jp/ja/about-us/office.html https://www.pwc.com/jp/ja/careers/assurance/cpa/nagoya/message.html",
+    "overtime": "OpenWork集計の月平均残業はPwCコンサルティング約42.5〜42.6時間。プロジェクト繁忙期に偏るコンサル型の働き方で、リモート・フレックスの公式条件は法人・職種により異なり詳細は未取得。副業可否も未取得。出典: https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/",
+    "paid_leave": "OpenWork集計の有給消化率はPwCコンサルティング62.1%。有給付与日数・福利厚生の公式詳細は未取得のため募集要項で要確認。出典: https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/",
+    "hiring": "中途はコンサルティング（戦略・テクノロジー&デジタル・トラスト等）、監査、税務、ディールアドバイザリーで幅広く採用。人数感の公式開示は未取得だが人員は年約1,000人規模の純増が続いた。選考は一般に書類→面接複数回（ケース含む場合あり）→オファーで期間は未取得。求める人物像は信頼構築と変革を両立できる専門性と実行力。資格手当・報奨金の公式情報は未取得。研修は生成AIハンズオン『Touch & Try』、Prompt Design Workshop等が公表されている。出典: https://www.pwc.com/jp/ja/about-us/member/consulting.html https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/202412/53-02.html https://www.pwc.com/jp/ja/press-room/2024/annual-review2411.html",
+    "hiring_en": "Broad hiring across consulting, audit, tax and deals; headcount grew ~1,000/year. GenAI training such as 'Touch & Try' workshops is offered.",
+    "tech_stack": "注力は生成AI・AIエージェント、クラウド、データ、サイバー、GRC。社内対話型生成AI『ChatPwC』、AIエージェント搭載監査プラットフォーム、AI CoE設置、生成AIガバナンス支援が具体例。世界CEO意識調査や生成AI実態調査など調査発信も強い。特許・R&D投資額は未取得。出典: https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/202412/53-02.html https://www.pwc.com/jp/ja/knowledge/column/awareness-cyber-security/ai-agent-cyber-security/ai-agent-cyber-security01.html",
+    "tech_stack_en": "Focus: GenAI/AI agents, cloud, data, cyber, GRC. Internal ChatPwC, AI-agent audit platform, AI CoE and GenAI governance services.",
+    "interview_memo": "志望動機の切り口: (1)Trust and Transformationへの共感と信頼を前提にした変革支援、(2)Strategy&〜実行までの一体支援、(3)名古屋・自動車産業の変革支援。想定質問: なぜPwCか（他Big4との違い）、専門性の深掘り、ケース面接、生成AIの業務活用とガバナンスの考え方。逆質問例: 法人横断プロジェクトの実態、名古屋オフィスの案件構成、評価基準、AI投資の優先領域。押さえるニュース: 2025年度業務収益3,086億円（16.8%増）、ブランド刷新、アドバイザリー名古屋開設。出典: https://www.pwc.com/jp/en/press-room/2025/annual-review2511.html https://www.pwc.com/jp/ja/press-room/2026/deal-advisory-nagoya.html",
+    "interview_memo_en": "Angles: Trust and Transformation, Strategy& to execution, Nagoya automotive transformation. Expect why-PwC vs other Big Four, case and GenAI governance questions.",
+    "sources": [
+      "https://www.pwc.com/jp/en/press-room/2025/annual-review2511.html",
+      "https://www.pwc.com/jp/ja/press-room/2024/annual-review2411.html",
+      "https://www.pwc.com/jp/ja/about-us/office.html",
+      "https://www.pwc.com/jp/ja/press-room/2026/deal-advisory-nagoya.html",
+      "https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/",
+      "https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/202412/53-02.html",
+      "https://www.pwc.com/jp/ja/about-us/member/consulting.html",
+      "https://careerinsight.jp/company/pwc-japan"
+    ]
+  }
+}
