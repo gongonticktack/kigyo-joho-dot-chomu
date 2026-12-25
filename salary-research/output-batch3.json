@@ -1,0 +1,317 @@
+[
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/005155/",
+  "range": "650万〜800万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "プリセールス系。営業職平均681万円・技術職777万円、全社30歳654万円・40歳777万円から30代レンジを構成。"
+ },
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/005023/",
+  "range": "700万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "企画職平均750万円（全社平均701万円より高水準）。30歳654万円・40歳777万円の年齢カーブを企画職水準に合わせて構成。"
+ },
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/004915/",
+  "range": "700万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "データサイエンティスト単独集計はなく開発職平均768万円を近接職種として使用。30歳654万円・40歳777万円から構成。"
+ },
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/005162/",
+  "range": "700万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "研究開発系として開発職平均768万円・技術職777万円を使用。30歳654万円・40歳777万円から構成。"
+ },
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/004960/",
+  "range": "700万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "AI/ML開発として開発職平均768万円を使用。30歳654万円・40歳777万円から構成。"
+ },
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/005163/",
+  "range": "650万〜800万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "エンジニア・SE職平均693万円。30歳654万円・40歳777万円から構成。"
+ },
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/005148/",
+  "range": "700万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "AIプラットフォーム開発として開発職平均768万円・技術職777万円を使用。30歳654万円・40歳777万円から構成。"
+ },
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/005161/",
+  "range": "700万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "放送/5Gソリューションの技術職平均777万円を使用。30歳654万円・40歳777万円から構成。"
+ },
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/005014/",
+  "range": "700万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "コアネットワークの技術職平均777万円を使用。30歳654万円・40歳777万円から構成。"
+ },
+ {
+  "url": "https://www.softbank.jp/recruit/career/positions/detail/005035/",
+  "range": "650万〜800万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G1So/compa/a0910000000GsR2/",
+  "note": "セールスエンジニアとして営業職681万円とエンジニア・SE職693万円の中間水準。30歳654万円・40歳777万円から構成。"
+ },
+ {
+  "url": "https://careers.ibm.com/ja_JP/careers/JobDetail?jobId=121535",
+  "range": "1,000万〜1,200万円",
+  "source_name": "シンシアード（OpenWork集計）",
+  "source_url": "https://sincereed-agent.com/interview/ibm-salary/",
+  "note": "Sr. Manager職。管理職平均1,107万円、Band8（マネージャー級）目安1,000万〜1,200万円、マネージャー以上1,200万円〜との記載から構成。"
+ },
+ {
+  "url": "https://careers.ibm.com/ja_JP/careers/JobDetail?jobId=148473",
+  "range": "750万〜1,000万円",
+  "source_name": "シンシアード（OpenWork集計）",
+  "source_url": "https://sincereed-agent.com/interview/ibm-salary/",
+  "note": "Delivery Consultant。コンサルタント職平均879万円、30代の多くが目指すBand7目安750万〜1,000万円、年齢別30歳718万円・35歳855万円から構成。"
+ },
+ {
+  "url": "https://careers.ibm.com/ja_JP/careers/JobDetail?jobId=148474",
+  "range": "750万〜1,000万円",
+  "source_name": "シンシアード（OpenWork集計）",
+  "source_url": "https://sincereed-agent.com/interview/ibm-salary/",
+  "note": "Delivery Consultant。コンサルタント職平均879万円、Band7目安750万〜1,000万円、年齢別30歳718万円・35歳855万円から構成。"
+ },
+ {
+  "url": "https://careers.ibm.com/ja_JP/careers/JobDetail?jobId=148469",
+  "range": "750万〜1,000万円",
+  "source_name": "シンシアード（OpenWork集計）",
+  "source_url": "https://sincereed-agent.com/interview/ibm-salary/",
+  "note": "法務職種別の集計は確認できず、専門職としてBand7目安750万〜1,000万円と年齢別30歳718万円・35歳855万円から構成。"
+ },
+ {
+  "url": "https://careers.ibm.com/ja_JP/careers/JobDetail?jobId=148468",
+  "range": "900万〜1,200万円",
+  "source_name": "シンシアード（OpenWork集計）",
+  "source_url": "https://sincereed-agent.com/interview/ibm-salary/",
+  "note": "Senior Attorneyとして上位専門職寄り。法務職種別集計は確認できず、Band7上限〜Band8（1,000万〜1,200万円）目安から構成。"
+ },
+ {
+  "url": "https://careers.ibm.com/ja_JP/careers/JobDetail?jobId=149848",
+  "range": "750万〜1,000万円",
+  "source_name": "シンシアード（OpenWork集計）",
+  "source_url": "https://sincereed-agent.com/interview/ibm-salary/",
+  "note": "コンプライアンス専門職。職種別集計は確認できず、Band7目安750万〜1,000万円と年齢別30歳718万円・35歳855万円から構成。"
+ },
+ {
+  "url": "https://careers.ibm.com/ja_JP/careers/JobDetail?jobId=149055",
+  "range": "750万〜1,000万円",
+  "source_name": "シンシアード（OpenWork集計）",
+  "source_url": "https://sincereed-agent.com/interview/ibm-salary/",
+  "note": "渉外・規制対応の専門職。職種別集計は確認できず、Band7目安750万〜1,000万円と年齢別30歳718万円・35歳855万円から構成。"
+ },
+ {
+  "url": "https://careers.ibm.com/ja_JP/careers/JobDetail?jobId=148377",
+  "range": null,
+  "source_name": "シンシアード（OpenWork集計）",
+  "source_url": "https://sincereed-agent.com/interview/ibm-salary/",
+  "note": "産業医は医師免許を要する特殊専門職で、同社・同職務の公開集計（OpenWork等）を確認できなかったため未取得。"
+ },
+ {
+  "url": "https://ibmglobal.avature.net/fr_CA/careers/JobDetail?jobId=74328",
+  "range": "700万〜900万円",
+  "source_name": "シンシアード（OpenWork集計）",
+  "source_url": "https://sincereed-agent.com/interview/ibm-salary/",
+  "note": "ITスペシャリスト職平均721万円、年齢別30歳718万円・35歳855万円、Band7目安750万〜1,000万円を踏まえ構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0C5F00001qB9UkUAK",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/",
+  "note": "PwCコンサルティング合同会社。コンサルタント職平均1,031万円、30歳881万円・40歳1,294万円から30代レンジを構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0C5F000011ZX1oUAG",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/",
+  "note": "PwCコンサルティング合同会社。コンサルタント職平均1,031万円、30歳881万円・40歳1,294万円から構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0CQ90000CNs2KnMQJ",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/",
+  "note": "PwCコンサルティング合同会社。コンサルタント職平均1,031万円、30歳881万円・40歳1,294万円から構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0CQ900007xskpIMAQ",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/",
+  "note": "PwCコンサルティング合同会社。コンサルタント職平均1,031万円、30歳881万円・40歳1,294万円から構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/consulting/job/detail?job_code=a0CQ900004AICpMMAX",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/",
+  "note": "PwCコンサルティング合同会社。コンサルタント職平均1,031万円、30歳881万円・40歳1,294万円から構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/pwcjapan/job/detail?job_code=a0CQ900007uGZ3cMAG",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0C30000003Llud/compa/a0C300000044WsL/",
+  "note": "AIプロダクトエンジニア単独集計はなく、PwCコンサルティングのコンサルタント職平均1,031万円と30歳881万円・40歳1,294万円から構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/assurance/job/detail?job_code=a0CQ90000EgR5jEMQS",
+  "range": "700万〜900万円",
+  "source_name": "転職会議",
+  "source_url": "https://jobtalk.jp/companies/54896",
+  "note": "PwC Japan有限責任監査法人（アシュアランス/GRC）。30代中央値800万円・40代中央値900万円、法律・会計職平均772万円から構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/assurance/job/detail?job_code=a0CQ90000EgNnp5MQC",
+  "range": "700万〜900万円",
+  "source_name": "転職会議",
+  "source_url": "https://jobtalk.jp/companies/54896",
+  "note": "PwC Japan有限責任監査法人（GRC）。30代中央値800万円・40代中央値900万円、法律・会計職平均772万円から構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/assurance/job/detail?job_code=a0C5F00001lQSrhUAG",
+  "range": "700万〜900万円",
+  "source_name": "転職会議",
+  "source_url": "https://jobtalk.jp/companies/54896",
+  "note": "PwC Japan有限責任監査法人（フィナンシャルクライム/GRC）。30代中央値800万円・40代中央値900万円、法律・会計職平均772万円から構成。"
+ },
+ {
+  "url": "https://jobs.jp.pwc.com/recruit/advisory/job/detail?job_code=a0C5F00001ZiIVyUAN",
+  "range": "950万〜1,450万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0CIh000001bGiW/compa/a0910000000GVzG/",
+  "note": "PwCアドバイザリー合同会社。コンサルタント職平均1,099万円、30歳954万円・40歳1,480万円から30代レンジを構成。"
+ },
+ {
+  "url": "https://hrmos.co/pages/biprogy/jobs/26EN-13",
+  "range": "600万〜800万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000FrhM/compa/a0C1000000sitno/",
+  "note": "エンジニア・SE職平均659万円、30歳615万円・40歳786万円から構成。"
+ },
+ {
+  "url": "https://hrmos.co/pages/biprogy/jobs/26EN-22",
+  "range": "650万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000FrhM/compa/a0C1000000sitno/",
+  "note": "リーダー候補。エンジニア・SE職平均659万円・40歳786万円を基準に、リーダー層として上位寄りに構成。"
+ },
+ {
+  "url": "https://hrmos.co/pages/biprogy/jobs/26EN-24",
+  "range": "650万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000FrhM/compa/a0C1000000sitno/",
+  "note": "開発リーダー。エンジニア・SE職平均659万円・40歳786万円を基準に、リーダー層として上位寄りに構成。"
+ },
+ {
+  "url": "https://hrmos.co/pages/biprogy/jobs/26EN-25",
+  "range": "650万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000FrhM/compa/a0C1000000sitno/",
+  "note": "開発リーダー。エンジニア・SE職平均659万円・40歳786万円を基準に、リーダー層として上位寄りに構成。"
+ },
+ {
+  "url": "https://hrmos.co/pages/biprogy/jobs/26EN-27",
+  "range": "650万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000FrhM/compa/a0C1000000sitno/",
+  "note": "エンジニア・PM候補。エンジニア・SE職平均659万円・40歳786万円を基準に、PM候補層として上位寄りに構成。"
+ },
+ {
+  "url": "https://hrmos.co/pages/biprogy/jobs/26EN-29",
+  "range": "650万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000FrhM/compa/a0C1000000sitno/",
+  "note": "リーダー候補。エンジニア・SE職平均659万円・40歳786万円を基準に、リーダー層として上位寄りに構成。"
+ },
+ {
+  "url": "https://hrmos.co/pages/biprogy/jobs/26EN-31",
+  "range": "650万〜850万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000FrhM/compa/a0C1000000sitno/",
+  "note": "リーダー・PM候補。エンジニア・SE職平均659万円・40歳786万円を基準に、PM候補層として上位寄りに構成。"
+ },
+ {
+  "url": "https://hrmos.co/pages/biprogy/jobs/26EN-34",
+  "range": "600万〜800万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000FrhM/compa/a0C1000000sitno/",
+  "note": "インフラエンジニア（PL候補）。エンジニア・SE職平均659万円、30歳615万円・40歳786万円から構成。"
+ },
+ {
+  "url": "https://hrmos.co/pages/biprogy/jobs/26EN-34#job2",
+  "range": "600万〜800万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000FrhM/compa/a0C1000000sitno/",
+  "note": "インフラエンジニア（PL候補）。エンジニア・SE職平均659万円、30歳615万円・40歳786万円から構成。"
+ },
+ {
+  "url": "https://careers.adobe.com/us/en/job/R173823/Enterprise-Sales-Account-Manager-Creativity-Productivity-C-P",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G2be/compa/a0910000000GVZe/",
+  "note": "営業職平均1,371万円（61件集計でサンプル小）、30歳925万円・35歳1,149万円・40歳1,393万円から30代レンジを構成。"
+ },
+ {
+  "url": "https://careers.adobe.com/us/en/job/R171025/Director-HR-Business-Partner-Japan-EX-Lead",
+  "range": null,
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G2be/compa/a0910000000GVZe/",
+  "note": "人事ディレクター兼日本EXリードは上級管理職で、同社・同職務（人事/管理職）の公開集計を確認できなかったため未取得。全体平均1,438万円（61件）は職務が異なるため流用しない。"
+ },
+ {
+  "url": "https://careers.adobe.com/us/en/job/R173552/Senior-Partner-Sales-Manager",
+  "range": "1,100万〜1,450万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G2be/compa/a0910000000GVZe/",
+  "note": "シニアパートナーセールスマネージャーとして営業職平均1,371万円を基準に上位寄り。35歳1,149万円・40歳1,393万円から構成（管理職単独集計はなし、61件集計）。"
+ },
+ {
+  "url": "https://careers.adobe.com/us/en/job/R174135/Renewal-Sales-Specialist",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G2be/compa/a0910000000GVZe/",
+  "note": "リニューアル営業として営業職平均1,371万円、30歳925万円・35歳1,149万円・40歳1,393万円から構成（61件集計）。"
+ },
+ {
+  "url": "https://careers.adobe.com/us/en/job/R173823/Enterprise-Sales-Account-Manager-Creativity-Productivity-C-P#job2",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G2be/compa/a0910000000GVZe/",
+  "note": "営業職平均1,371万円、30歳925万円・35歳1,149万円・40歳1,393万円から構成（61件集計）。"
+ },
+ {
+  "url": "https://careers.adobe.com/us/en/job/R174135/Renewal-Sales-Specialist#job2",
+  "range": "900万〜1,300万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G2be/compa/a0910000000GVZe/",
+  "note": "リニューアル営業として営業職平均1,371万円、30歳925万円・35歳1,149万円・40歳1,393万円から構成（61件集計）。"
+ },
+ {
+  "url": "https://careers.adobe.com/us/en/job/R173552/Senior-Partner-Sales-Manager#job2",
+  "range": "1,100万〜1,450万円",
+  "source_name": "OpenWork",
+  "source_url": "https://www.openwork.jp/a0910000000G2be/compa/a0910000000GVZe/",
+  "note": "シニアパートナーセールスマネージャーとして営業職平均1,371万円を基準に上位寄り。35歳1,149万円・40歳1,393万円から構成（管理職単独集計はなし）。"
+ }
+]

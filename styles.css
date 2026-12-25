@@ -215,28 +215,12 @@ dialog{border-radius:34px;background:#f4fafd;box-shadow:var(--clay)}
 .form-grid input,.form-grid textarea{border:0;border-radius:16px;background:#eef7fc;box-shadow:inset 4px 4px 9px rgba(15,76,117,.18),inset -3px -3px 8px rgba(255,255,255,.35)}
 @media(max-width:768px){.sidebar{border-radius:0 0 30px 30px}.panel{border-radius:26px}.hero{border-radius:28px}}
 
-/* --- clay shiba walker --- */
-.shiba-walker{position:fixed;left:0;bottom:6px;z-index:30;pointer-events:none;animation:shiba-roam 46s ease-in-out infinite;will-change:transform}
-.shiba{filter:drop-shadow(4px 6px 8px rgba(15,76,117,.28));animation:shiba-bob .55s ease-in-out infinite alternate}
-.shiba img{width:96px;height:auto;display:block}
-.shiba .leg{transform-origin:center top;animation:shiba-step .55s ease-in-out infinite alternate}
-.shiba .leg-b{animation-delay:-.275s}
-@keyframes shiba-bob{from{transform:translateY(0) rotate(-1deg)}to{transform:translateY(-3px) rotate(1deg)}}
-@keyframes shiba-step{from{transform:rotate(-13deg)}to{transform:rotate(13deg)}}
-@keyframes shiba-roam{
- 0%{transform:translateX(-110px) scaleX(1)}
- 16%{transform:translateX(38vw) scaleX(1)}
- 21%{transform:translateX(38vw) scaleX(1)}
- 24%{transform:translateX(38vw) scaleX(-1)}
- 42%{transform:translateX(6vw) scaleX(-1)}
- 47%{transform:translateX(6vw) scaleX(-1)}
- 50%{transform:translateX(6vw) scaleX(1)}
- 72%{transform:translateX(calc(100vw - 100px)) scaleX(1)}
- 78%{transform:translateX(calc(100vw - 100px)) scaleX(1)}
- 81%{transform:translateX(calc(100vw - 100px)) scaleX(-1)}
- 100%{transform:translateX(-110px) scaleX(-1)}}
-@media(max-width:768px){.shiba img{width:70px}}
-@media(prefers-reduced-motion:reduce){.shiba-walker,.shiba,.shiba .leg{animation:none}}
+/* --- photoreal shiba GIF roamer --- */
+.shiba-walker{position:fixed;left:0;top:0;z-index:30;pointer-events:none;will-change:transform}
+.shiba{filter:drop-shadow(4px 6px 8px rgba(15,76,117,.28))}
+.shiba img{width:110px;height:auto;display:block}
+@media(max-width:768px){.shiba img{width:80px}}
+@media(prefers-reduced-motion:reduce){.shiba-walker{display:none}}
 
 .sidebar .brand-mark,.sidebar .add-button{box-shadow:5px 6px 12px rgba(0,0,0,.35),inset 2px 2px 5px rgba(255,255,255,.18),inset -4px -4px 8px rgba(0,0,0,.25)}
 .bullets{margin:8px 0;padding-left:1.2em;line-height:1.65}
@@ -248,3 +232,7 @@ dialog{border-radius:34px;background:#f4fafd;box-shadow:var(--clay)}
 .bullets li{margin:10px 0;padding:10px 12px;background:rgba(187,225,250,.35);border-radius:16px;list-style:none}
 .bullets{padding-left:0}
 .icon-card .bullets li,.press-summary .bullets li{margin:8px 0}
+
+.job-salary.ref{background:linear-gradient(145deg,#fdf3e3,#f7e3c2);color:#6b4a12;border:2px dashed #d9a94e;box-shadow:inset 3px 3px 7px rgba(255,255,255,.5),inset -4px -4px 8px rgba(180,130,40,.25)}
+.job-salary.ref small{opacity:.9;font-weight:700}
+.salary-source{display:block;margin-top:4px;font-size:12px;font-weight:700;color:#8a5f14;text-decoration:underline}

@@ -8,3 +8,5 @@
 !assets/
 !assets/*.svg
 !assets/*.png
+!assets/*.gif
+!shiba-gif.js

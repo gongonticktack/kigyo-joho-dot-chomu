@@ -6,14 +6,14 @@ const I18N={
   business:"事業内容",press:"プレスリリース一覧",jobs:"求人一覧",hiring:"採用情報",workstyle:"働き方指標",avgSalary:"平均年収",overtime:"残業",paidLeave:"有給",
   tech:"技術スタック・開発環境",memo:"面接対策メモ",links:"公式リンク集",corporate:"コーポレート",recruit:"採用",ir:"IR",pressLink:"プレスリリース",
   sortSales:"売上順",sortName:"名前順",sortIndustry:"業界順",sortEmployees:"従業員数順",noData:"データがありません",source:"出典",
-  psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る",revenue:"売上推移",profit:"営業利益推移",segments:"事業構成",highlights:"ポイント",kantoYes:"関東拠点あり",kantoNo:"関東拠点なし",detail:"詳しく読む",compareSalary:"平均年収 万円",compareOvertime:"月平均残業 時間",compareEmployees:"従業員数 人",compareNote:"年収・残業は公式値と二次集計が混在。詳細は各社ページ参照。",manYen:"万円",hours:"時間",jobSalary:"年収",jobReq:"必要条件"},
+  psSummary:"要約",psOutlook:"今後の展開",psUnique:"独自アプローチ",psSource:"公式ページを見る",revenue:"売上推移",profit:"営業利益推移",segments:"事業構成",highlights:"ポイント",kantoYes:"関東拠点あり",kantoNo:"関東拠点なし",detail:"詳しく読む",compareSalary:"平均年収 万円",compareOvertime:"月平均残業 時間",compareEmployees:"従業員数 人",compareNote:"年収・残業は公式値と二次集計が混在。詳細は各社ページ参照。",manYen:"万円",hours:"時間",jobSalary:"年収",jobReq:"必要条件",formal:"正式名称",salaryRef:"30代同職務の公開集計",salaryOfficial:"公式求人の年収"},
  en:{sort:"Sort",addCompany:"Add company",edit:"Edit",search:"Search companies",notObtained:"Not obtained",
   tabs:{overview:"Overview",business:"Business",press:"Press releases",jobs:"Jobs",hiring:"Hiring & work style",tech:"Tech & interview",compare:"Compare 30",links:"Official links"},
   overview:"Company profile",financials:"Financial summary",hq:"Headquarters",founded:"Founded",employees:"Employees",capital:"Capital",representative:"Representative",listing:"Listing",industry:"Industry",
   business:"Business",press:"Press releases",jobs:"Job listings",hiring:"Hiring",workstyle:"Work-style indicators",avgSalary:"Average salary",overtime:"Overtime",paidLeave:"Paid leave",
   tech:"Tech stack / development environment",memo:"Interview preparation memo",links:"Official links",corporate:"Corporate",recruit:"Recruiting",ir:"IR",pressLink:"Press releases",
   sortSales:"By revenue",sortName:"By name",sortIndustry:"By industry",sortEmployees:"By employees",noData:"No data",source:"Source",
-  psSummary:"Summary",psOutlook:"Outlook",psUnique:"Unique approach",psSource:"View official page",revenue:"Revenue trend",profit:"Operating profit trend",segments:"Business mix",highlights:"Key points",kantoYes:"Kanto office",kantoNo:"No Kanto office",detail:"Read details",compareSalary:"Avg salary (¥10k)",compareOvertime:"Overtime (h/month)",compareEmployees:"Employees",compareNote:"Salary/overtime mix official and secondary data. See each company page.",manYen:"×¥10k",hours:"h",jobSalary:"Salary",jobReq:"Requirements"}
+  psSummary:"Summary",psOutlook:"Outlook",psUnique:"Unique approach",psSource:"View official page",revenue:"Revenue trend",profit:"Operating profit trend",segments:"Business mix",highlights:"Key points",kantoYes:"Kanto office",kantoNo:"No Kanto office",detail:"Read details",compareSalary:"Avg salary (¥10k)",compareOvertime:"Overtime (h/month)",compareEmployees:"Employees",compareNote:"Salary/overtime mix official and secondary data. See each company page.",manYen:"×¥10k",hours:"h",jobSalary:"Salary",jobReq:"Requirements",formal:"Formal name",salaryRef:"Public data, same role in 30s",salaryOfficial:"Official listing salary"}
 };
 const t=()=>I18N[lang];
 const loc=(o,f)=>lang==="en"&&o[f+"_en"]?o[f+"_en"]:(o[f]||"");
@@ -44,7 +44,8 @@ async function loadFromSupabase(){
     if(!res.ok)throw new Error(res.status);
     const data=await res.json();
     if(Array.isArray(data.companies)&&data.companies.length){
-      companies=data.companies;
+      const fb={};(window.FALLBACK_COMPANIES||[]).forEach(f=>fb[f.slug]=f);
+      companies=data.companies.map(c=>({...c,formal_name:(fb[c.slug]||{}).formal_name}));
       document.getElementById("source-name").textContent="Supabase (job_post)";
     }
   }catch(e){document.getElementById("source-name").textContent="公式サイト調査データ";}
@@ -157,7 +158,7 @@ function renderContent(){
       +donut(t().segments,lang==="en"?v.segments_en:v.segments)
       +marginPanel(c)
       +panel(t().overview,`<div class="grid">
-      ${kv(t().industry,loc(c,"industry"))}${kv(t().hq,c.hq)}${kv(t().founded,c.founded)}
+      ${c.formal_name?kv(t().formal,c.formal_name):""}${kv(t().industry,loc(c,"industry"))}${kv(t().hq,c.hq)}${kv(t().founded,c.founded)}
       ${kv(t().employees,c.employees)}${kv(t().capital,c.capital)}${kv(t().representative,c.representative)}
       ${kv(t().listing,c.listing)}</div>`)
       +panel(t().financials,fold(loc(c,"financials"))||`<p class="empty">${t().notObtained}</p>`);
@@ -180,9 +181,18 @@ function renderContent(){
   }else if(currentTab==="jobs"){
     const seenJob=new Set();
     const items=(c.jobs||[]).filter(j=>{const loc=j.location||"";if(loc.includes("名古屋"))return false;const k=j.url.split("#")[0]+"|"+j.title;if(seenJob.has(k))return false;seenJob.add(k);return true;});
+    const salaryHtml=j=>{
+      const official=cleanText(j.salary);
+      const ref=(window.JOB_SALARY_REF||{})[j.url];
+      if(official&&official!==t().notObtained&&official!=="未取得")
+        return `<div class="job-salary"><small>${t().salaryOfficial}</small><strong>${esc(official)}</strong></div>`;
+      if(ref&&ref.range)
+        return `<div class="job-salary ref"><small>${t().salaryRef}</small><strong>${esc(ref.range)}</strong><a class="salary-source" href="${esc(ref.source_url)}" target="_blank" rel="noopener">出典 ${esc(ref.source_name)} ↗</a></div>`;
+      return `<div class="job-salary"><small>${t().jobSalary}</small><strong>${t().notObtained}</strong></div>`;
+    };
     el.innerHTML=hero(c)+panel(t().jobs+" "+items.length+"件",items.length?`<div class="card-grid">${items.map(j=>
       `<article class="job-card"><h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(loc(j,"title"))}</a></h3>
-       <div class="job-salary"><small>${t().jobSalary}</small><strong>${esc(cleanText(j.salary)||t().notObtained)}</strong></div>
+       ${salaryHtml(j)}
        <div class="job-req"><small>${t().jobReq}</small>${bullets(loc(j,"requirements")||loc((window.JOB_REQ||{})[j.url]||{},"requirements")||t().notObtained)}</div>
        <div class="chips">${j.location?`<span class="chip">📍 ${esc(cleanText(j.location))}</span>`:""}</div></article>`).join("")}</div>`
       :`<p class="empty">${t().noData}</p>`);
@@ -272,3 +282,38 @@ form.addEventListener("submit",async e=>{
 });
 loadFromSupabase().then(render);
 render();
+
+/* --- shiba roamer: runs all over the viewport --- */
+(function(){
+  const walker=document.querySelector(".shiba-walker");
+  if(!walker||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const img=walker.querySelector("img");
+  if(window.SHIBA_GIF)img.src=window.SHIBA_GIF;
+  let x=40,y=innerHeight-140,vx=0,vy=0,tx=x,ty=y,speed=140,pauseUntil=0,last=performance.now(),facing=1;
+  function pickTarget(now){
+    const w=img.clientWidth||110,h=img.clientHeight||76;
+    tx=Math.random()*Math.max(10,innerWidth-w-8);
+    ty=Math.random()*Math.max(10,innerHeight-h-8);
+    speed=90+Math.random()*260; /* walk to dash */
+    if(Math.random()<0.22)pauseUntil=now+700+Math.random()*1800;
+  }
+  pickTarget(performance.now());
+  function frame(now){
+    const dt=Math.min(0.05,(now-last)/1000);last=now;
+    if(now>=pauseUntil&&!document.hidden){
+      const dx=tx-x,dy=ty-y,dist=Math.hypot(dx,dy);
+      if(dist<14){pickTarget(now);}
+      else{
+        const want=dist<90?speed*Math.max(0.35,dist/90):speed;
+        vx+=(dx/dist*want-vx)*Math.min(1,dt*3.2);
+        vy+=(dy/dist*want-vy)*Math.min(1,dt*3.2);
+        x+=vx*dt;y+=vy*dt;
+        if(Math.abs(vx)>18)facing=vx>0?1:-1;
+      }
+    }else{vx*=0.9;vy*=0.9;}
+    const tilt=Math.max(-10,Math.min(10,vy*0.045))*facing;
+    walker.style.transform=`translate(${x}px,${y}px) scaleX(${facing}) rotate(${tilt}deg)`;
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
