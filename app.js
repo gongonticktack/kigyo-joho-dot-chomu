@@ -45,7 +45,7 @@ async function loadFromSupabase(){
     const data=await res.json();
     if(Array.isArray(data.companies)&&data.companies.length){
       const fb={};(window.FALLBACK_COMPANIES||[]).forEach(f=>fb[f.slug]=f);
-      companies=data.companies.map(c=>({...c,formal_name:(fb[c.slug]||{}).formal_name}));
+      companies=data.companies.map(c=>{const f=fb[c.slug]||{};const m={...f,...c,formal_name:f.formal_name};for(const k of Object.keys(f))if(k.endsWith("_en")&&!m[k])m[k]=f[k];return m;});
       document.getElementById("source-name").textContent="Supabase (job_post)";
     }
   }catch(e){document.getElementById("source-name").textContent="公式サイト調査データ";}
@@ -113,7 +113,7 @@ function statCards(c){
   const v=viz(c);
   const cards=[
     [t().employees,v.employeesLabel?(lang==="en"?v.employeesLabel_en:v.employeesLabel):c.employees],
-    [t().avgSalary,v.salary?fmt(v.salary)+t().manYen:null],
+    [v.salaryNote?(lang==="en"?"Average salary (company median)":"平均年収（全社中央値）"):t().avgSalary,v.salary?fmt(v.salary)+t().manYen:null],
     [t().overtime,v.overtime?v.overtime+t().hours:null],
     [t().paidLeave,v.paidLeave?v.paidLeave+"%":null],
     [t().capital,c.capital],[t().founded,c.founded]
@@ -199,11 +199,11 @@ function renderContent(){
       :`<p class="empty">${t().noData}</p>`);
   }else if(currentTab==="hiring"){
     el.innerHTML=hero(c)+panel(t().workstyle,`<div class="gauge-grid">
-      ${gauge(t().avgSalary,v.salary,v.salary?fmt(v.salary)+t().manYen:"",1400)}
+      ${gauge(v.salaryNote?(lang==="en"?"Average salary (company median)":"平均年収（全社中央値）"):t().avgSalary,v.salary,v.salary?fmt(v.salary)+t().manYen:"",Math.max(1400,v.salary||0))}
       ${gauge(t().overtime,v.overtime,v.overtime?v.overtime+t().hours:"",50)}
       ${gauge(t().paidLeave,v.paidLeave,v.paidLeave?v.paidLeave+"%":"",100)}</div>
       <div class="icon-cards" style="margin-top:14px">
-      <div class="icon-card"><h3>${esc(t().avgSalary)}</h3>${bullets(c.avg_salary,3)}</div>
+      <div class="icon-card"><h3>${esc(t().avgSalary)}</h3>${bullets(loc(c,"avg_salary"),3)}</div>
       <div class="icon-card"><h3>${esc(t().overtime)}</h3>${bullets(c.overtime,3)}</div>
       <div class="icon-card"><h3>${esc(t().paidLeave)}</h3>${bullets(c.paid_leave,3)}</div></div>`)
       +`<div class="icon-cards">${iconCard("hiring",t().hiring,loc(c,"hiring"))}</div>`;
