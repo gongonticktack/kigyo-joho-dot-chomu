@@ -61,7 +61,7 @@ function sorted(){
   else list.sort((a,b)=>(a.name||"").localeCompare(b.name||"","ja"));
   return list;
 }
-const salesYen=c=>{const r=(window.VIZ||{})[c.slug]?.revenue;if(!r||!r.values?.length)return -1;const v=r.values[r.values.length-1];return String(r.unit).includes("ドル")?v*150:v;};
+const salesYen=c=>{const r=(window.VIZ||{})[c.slug]?.revenue;if(!r||!r.values?.length)return -1;const v=r.values[r.values.length-1];const u=String(r.unit);return u.includes("ドル")?v*161.87:u.includes("ユーロ")?v*173.68:v;};
 const num=s=>{const m=String(s||"").replace(/,/g,"").match(/[\d.]+/);return m?parseFloat(m[0]):0;};
 function current(){return companies.find(c=>c.slug===currentSlug)||companies[0];}
 function renderList(){
@@ -122,7 +122,7 @@ function statCards(c){
 }
 function marginPanel(c){
   const v=viz(c);
-  if(!v.revenue||!v.profit||v.revenue.unit!==v.profit.unit)return "";
+  if(!v.revenue||!v.profit||v.marginOk===false||v.revenue.unit!==v.profit.unit)return "";
   const rev=v.revenue.values[v.revenue.values.length-1],pro=v.profit.values[v.profit.values.length-1];
   if(!rev||pro==null)return "";
   const margin=Math.round(pro/rev*1000)/10;
